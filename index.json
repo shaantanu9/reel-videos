@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-18T14:24:56+05:30",
+  "updated": "2026-12-18T14:25:37+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "kaabil": {
       "name": "Kaabil.ai",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "post_to": {
+        "instagram": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "10:00",
+            "19:00"
+          ]
+        },
+        "youtube": {
+          "handle": null,
+          "daily_cap": 1,
+          "times": [
+            "18:00"
+          ]
+        }
+      }
+    },
+    "vyblyst": {
+      "name": "VybLyst",
       "language": "en",
       "timezone": "Asia/Kolkata",
       "post_to": {
