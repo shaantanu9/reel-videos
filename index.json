@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:40:42+05:30",
+  "updated": "2026-12-18T14:41:27+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "kaabil": {
@@ -275,6 +275,48 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-18_39-topic-drishan-myind-ai-en/video.json"
+    },
+    "vyblyst-2026-12-18-39-topic-drishan-myind-ai-mr": {
+      "channel": "vyblyst",
+      "title": "The app that reads comics aloud",
+      "language": "mr",
+      "created": "2026-12-18T14:39:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-18-39-topic-drishan-myind-ai-mr.mp4",
+      "sha256": "5ba0b53cd5910ffca9320a7558eb68dcdf7e7e28bee375f15079d2bb64761cbb",
+      "bytes": 26186271,
+      "duration_s": 61.25,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "तुमचं कॉमिक आता स्वतःच वाचतं! 📖🔊\nद्रिशान एआय स्क्रोल करताना स्पीच बबल्स वाचतं.\nकमेंटमध्ये MORE लिहा, सेव्ह करा आणि शेअर करा.\n\n#मराठी #कॉमिक्स #द्रिशानएआय #ॲप #आयफोन #तंत्रज्ञान #VybLyst"
+        },
+        "youtube": {
+          "title": "The app that reads comics aloud",
+          "description": "तुमचं कॉमिक आता स्वतःच वाचतं! 📖🔊\nद्रिशान एआय स्क्रोल करताना स्पीच बबल्स वाचतं.\nकमेंटमध्ये MORE लिहा, सेव्ह करा आणि शेअर करा.\n\n#मराठी #कॉमिक्स #द्रिशानएआय #ॲप #आयफोन #तंत्रज्ञान #VybLyst"
+        }
+      },
+      "hashtags": [
+        "#मराठी",
+        "#कॉमिक्स",
+        "#द्रिशानएआय",
+        "#ॲप",
+        "#आयफोन",
+        "#तंत्रज्ञान",
+        "#VybLyst"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-18_39-topic-drishan-myind-ai-mr/video.json"
     },
     "vyblyst-2026-12-18-web-rooveai-com-en": {
       "channel": "vyblyst",
