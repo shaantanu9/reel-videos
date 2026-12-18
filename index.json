@@ -1,3 +1,13 @@
 {
-  "videos": {}
+  "videos": {
+    "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr": {
+      "channel": "kaabil",
+      "title": "Energy Nerd / Developer - Freiburg im Breisgau at greenventory GmbH",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr.mp4",
+      "sha256": "91c58275499691428e989e45bccf40fbf33b95994b4bca7759264d22834632a9",
+      "bytes": 7967447,
+      "duration_s": 54.9,
+      "created": "2026-12-18T13:56:06+05:30"
+    }
+  }
 }
