@@ -1,40 +1,215 @@
 {
+  "updated": "2026-12-18T14:24:56+05:30",
+  "library": "https://github.com/shaantanu9/reel-library",
+  "channels": {
+    "kaabil": {
+      "name": "Kaabil.ai",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "post_to": {
+        "instagram": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "10:00",
+            "19:00"
+          ]
+        },
+        "youtube": {
+          "handle": null,
+          "daily_cap": 1,
+          "times": [
+            "18:00"
+          ]
+        }
+      }
+    }
+  },
   "videos": {
     "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr": {
       "channel": "kaabil",
       "title": "Energy Nerd / Developer - Freiburg im Breisgau at greenventory GmbH",
+      "language": null,
+      "created": "2026-12-18T13:56:06+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr.mp4",
       "sha256": "91c58275499691428e989e45bccf40fbf33b95994b4bca7759264d22834632a9",
       "bytes": 7967447,
       "duration_s": 54.9,
-      "created": "2026-12-18T13:56:06+05:30"
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Project Engineer at greenventory GmbH – hiring now! 🚀\nDesign scalable Python algorithms for city‑wide heating networks.\nBuild modular simulation models and automate analyses.\n3+ years Python, energy system modelling, German or English fluency required.\nComment JOB to get the link – Kaabil.ai will tailor your ATS‑ready resume.\n\n#ProjectEngineer #greenventory #PythonJobs #Hiring #Jobs #RemoteJobs #Resume #ATSResume #JobSearch #EngineeringJobs #EnergyModelling #Kaabil #kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Project Engineer at greenventory GmbH – Apply Now",
+          "description": "Project Engineer at greenventory GmbH – hiring now! 🚀\nDesign scalable Python algorithms for city‑wide heating networks.\nBuild modular simulation models and automate analyses.\n3+ years Python, energy system modelling, German or English fluency required.\nComment JOB to get the link – Kaabil.ai will tailor your ATS‑ready resume.\n\n#ProjectEngineer #greenventory #PythonJobs #Hiring #Jobs #RemoteJobs #Resume #ATSResume #JobSearch #EngineeringJobs #EnergyModelling #Kaabil #kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#ProjectEngineer",
+        "#greenventory",
+        "#PythonJobs",
+        "#Hiring",
+        "#Jobs",
+        "#RemoteJobs",
+        "#Resume",
+        "#ATSResume",
+        "#JobSearch",
+        "#EngineeringJobs",
+        "#EnergyModelling",
+        "#Kaabil",
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "On screen: role card for Project Engineer at greenventory GmbH, checklist of requirements, Python and energy modelling icons, and closing card prompting to comment JOB.",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_energy-nerd-developer-freiburg-im-breisgau-at-gr/video.json"
     },
     "kaabil-2026-12-18-founding-product-engineer-at-clera": {
       "channel": "kaabil",
       "title": "Founding Product Engineer at Clera",
+      "language": null,
+      "created": "2026-12-18T13:56:07+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-founding-product-engineer-at-clera.mp4",
       "sha256": "d490706538f93e068f46cbe95b399f3a55ced049b80c28a6113265965511348b",
       "bytes": 11226127,
       "duration_s": 53.1,
-      "created": "2026-12-18T13:56:07+05:30"
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Founding Product Engineer at Clera – Munich, remote‑friendly role. Build end‑to‑end features that ingest live market data, forecast demand, and optimise procurement pipelines. 5+ years with TypeScript, Kubernetes, streaming data, and AI‑driven products. Comment JOB for the link.\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume #kaabilai"
+        },
+        "youtube": {
+          "title": "Founding Product Engineer at Clera – Munich",
+          "description": "Founding Product Engineer at Clera – Munich, remote‑friendly role. Build end‑to‑end features that ingest live market data, forecast demand, and optimise procurement pipelines. 5+ years with TypeScript, Kubernetes, streaming data, and AI‑driven products. Comment JOB for the link.\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#hiring",
+        "#remotejobs",
+        "#jobsearch",
+        "#reactjobs",
+        "#typescript",
+        "#kubernetes",
+        "#clera",
+        "#kaabil",
+        "#resume",
+        "#atsresume",
+        "#kaabilai"
+      ],
+      "alt_text": "Video shows a job card for Founding Product Engineer at Clera, a checklist of requirements, a tech stack list, and a closing card with a call to comment 'JOB'.",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_founding-product-engineer-at-clera/video.json"
     },
     "kaabil-2026-12-18-sales-leader-enterprise-germany-at-deepl": {
       "channel": "kaabil",
       "title": "Sales Leader (Enterprise) | Germany at Deepl",
+      "language": null,
+      "created": "2026-12-18T13:56:09+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-sales-leader-enterprise-germany-at-deepl.mp4",
       "sha256": "c319fbeed2ea9f36e8f0b0cd1e14028ff5f146d81c9564d0ea19999024af345b",
       "bytes": 9594554,
       "duration_s": 55.37,
-      "created": "2026-12-18T13:56:09+05:30"
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Sales Leader (Enterprise) at DeepL – remote work available\n\nOwn the enterprise sales pipeline, build C‑level relationships, close multi‑million‑euro deals, shape GTM for Germany’s biggest accounts, mentor junior reps, report to senior leadership.\n\n5+ years selling complex software to enterprises, proven €200k+ deals, fluent German & English, deep AI‑driven solutions knowledge, travel across Europe.\n\nComment JOB for the link – Kaabil.ai tailors your resume for this role.\n\n#salesleader #enterprise #deepl #remotejobs #hiring #jobsearch #kaabil #resume #atsresume #kaabilai"
+        },
+        "youtube": {
+          "title": "Sales Leader (Enterprise) at DeepL – Remote Opportunity",
+          "description": "Sales Leader (Enterprise) at DeepL – remote work available\n\nOwn the enterprise sales pipeline, build C‑level relationships, close multi‑million‑euro deals, shape GTM for Germany’s biggest accounts, mentor junior reps, report to senior leadership.\n\n5+ years selling complex software to enterprises, proven €200k+ deals, fluent German & English, deep AI‑driven solutions knowledge, travel across Europe.\n\nComment JOB for the link – Kaabil.ai tailors your resume for this role.\n\n#salesleader #enterprise #deepl #remotejobs #hiring #jobsearch #kaabil #resume #atsresume #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#salesleader",
+        "#enterprise",
+        "#deepl",
+        "#remotejobs",
+        "#hiring",
+        "#jobsearch",
+        "#kaabil",
+        "#resume",
+        "#atsresume",
+        "#kaabilai"
+      ],
+      "alt_text": "Video shows a job card for Sales Leader (Enterprise) at DeepL, a checklist of requirements, a tech stack placeholder, and a closing card with a call to comment 'JOB'.",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_sales-leader-enterprise-germany-at-deepl/video.json"
     },
     "kaabil-2026-12-18-senior-systems-engineer-at-spire": {
       "channel": "kaabil",
       "title": "Senior Systems Engineer at spire",
+      "language": null,
+      "created": "2026-12-18T13:56:10+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-senior-systems-engineer-at-spire.mp4",
       "sha256": "a691a8645fe1d83a1a3ef9e421b3f91096a1a333a43bf1d76ffe65bcc54ede95",
       "bytes": 8787821,
       "duration_s": 52.53,
-      "created": "2026-12-18T13:56:10+05:30"
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Senior Systems Engineer at Spire – remote tech lead role. Lead hardware & software for space missions, own system requirements, manage budgets, coordinate interfaces. Comment JOB for the link and let Kaabil.ai tailor your resume.\n\n#SeniorSystemsEngineer #Spire #remotejobs #hiring #jobsearch #ATS #kaabil #resume #reactjobs #kaabilai"
+        },
+        "youtube": {
+          "title": "Senior Systems Engineer at Spire – Remote Tech Lead",
+          "description": "Senior Systems Engineer at Spire – remote tech lead role. Lead hardware & software for space missions, own system requirements, manage budgets, coordinate interfaces. Comment JOB for the link and let Kaabil.ai tailor your resume.\n\n#SeniorSystemsEngineer #Spire #remotejobs #hiring #jobsearch #ATS #kaabil #resume #reactjobs #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#SeniorSystemsEngineer",
+        "#Spire",
+        "#remotejobs",
+        "#hiring",
+        "#jobsearch",
+        "#ATS",
+        "#kaabil",
+        "#resume",
+        "#reactjobs",
+        "#kaabilai"
+      ],
+      "alt_text": "Video shows a job card for Senior Systems Engineer at Spire, a checklist of responsibilities, and a call to comment 'JOB' for the link.",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_senior-systems-engineer-at-spire/video.json"
     }
   }
 }
