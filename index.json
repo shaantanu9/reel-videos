@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:25:37+05:30",
+  "updated": "2026-12-18T14:27:08+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "kaabil": {
@@ -232,6 +232,56 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_senior-systems-engineer-at-spire/video.json"
+    },
+    "vyblyst-2026-12-18-web-rooveai-com-en": {
+      "channel": "vyblyst",
+      "title": "AI agents for real estate that work on your systems",
+      "language": "en",
+      "created": "2026-12-18T14:25:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-18-web-rooveai-com-en.mp4",
+      "sha256": "57efdc2eec0b69a953a05834fcca1b425875cf56a60ff306996ffd987906e397",
+      "bytes": 25860747,
+      "duration_s": 37.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Which job eats your week? Comment ROOVE for the link.\nRoove answers, follows up and reports.\nIt works on top of the systems you already use.\nhttps://rooveai.com/\nMore: vyblyst.com\n\n#realestate #proptech #propertymanagement #aiagents #leasing #buildtorent #studenthousing #automation"
+        },
+        "youtube": {
+          "title": "AI agents for real estate that work on your systems",
+          "description": "Which job eats your week? Comment ROOVE for the link.\nRoove answers, follows up and reports.\nIt works on top of the systems you already use.\nhttps://rooveai.com/\nMore: vyblyst.com\n\nSource: https://rooveai.com/\nSetup steps + AI prompt: https://vyblyst.com/saas/roove\n\n#realestate #proptech #propertymanagement #aiagents #leasing #buildtorent #studenthousing #automation"
+        }
+      },
+      "hashtags": [
+        "#realestate",
+        "#proptech",
+        "#propertymanagement",
+        "#aiagents",
+        "#leasing",
+        "#buildtorent",
+        "#studenthousing",
+        "#automation"
+      ],
+      "alt_text": "",
+      "links": {
+        "source": "https://rooveai.com/",
+        "listing": "https://vyblyst.com/saas/roove"
+      },
+      "engagement": {
+        "keyword": "ROOVE",
+        "pinned_comment": "Comment ROOVE for the link. Which job eats your week?",
+        "dm_reply": "Thanks for commenting! Here's Roove: https://rooveai.com/ It answers, follows up and reports on top of the systems you already use. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-18_web-rooveai-com-en/video.json"
     }
   }
 }
