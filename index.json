@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:38:51+05:30",
+  "updated": "2026-12-25T17:39:20+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -94,6 +94,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-christmas/video.json"
+    },
+    "drishan-2026-12-25-ad-stop-squinting": {
+      "channel": "drishan",
+      "title": "Manga translator + read aloud, right on the page | Free to try",
+      "language": "en",
+      "created": "2026-12-25T17:39:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-ad-stop-squinting.mp4",
+      "sha256": "64a42c74230acdefde098931b79bf0466af0567b016b8560d3e9ff517009f3f7",
+      "bytes": 4119022,
+      "duration_s": 30.98,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Manga translator + read aloud, right on the page | Free to try",
+          "description": "A manga translator extension that also reads the page aloud. The words in the bubbles change to your language and light up as they are spoken.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manga #mangatranslator #chromeextension"
+        }
+      },
+      "hashtags": [
+        "#manga",
+        "#mangatranslator",
+        "#chromeextension"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-stop-squinting/video.json"
     },
     "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr": {
       "channel": "kaabil",
