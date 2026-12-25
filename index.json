@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:42:11+05:30",
+  "updated": "2026-12-25T17:42:20+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -193,6 +193,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_08-words-light/video.json"
+    },
+    "drishan-2026-12-25-09-voice-per-character": {
+      "channel": "drishan",
+      "title": "Comic dub at home: a different voice for each character",
+      "language": "en",
+      "created": "2026-12-25T17:42:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-09-voice-per-character.mp4",
+      "sha256": "54477a2ef0284a5399f2f09ac8e85eaf433a237c41ee6f2b38b890554c5f818d",
+      "bytes": 2007879,
+      "duration_s": 18.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Comic dub at home: a different voice for each character",
+          "description": "Turn on the natural voice in Drishan and each character can sound different. It downloads once and then runs on your computer.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#comicdub #manga #aivoice"
+        }
+      },
+      "hashtags": [
+        "#comicdub",
+        "#manga",
+        "#aivoice"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_09-voice-per-character/video.json"
     },
     "drishan-2026-12-25-14-cinematic": {
       "channel": "drishan",
