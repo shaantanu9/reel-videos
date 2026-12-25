@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-19T10:05:57+05:30",
+  "updated": "2026-12-25T17:38:51+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
+    "drishan": {
+      "name": "Drishan Ai",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "post_to": {
+        "youtube": {
+          "handle": "@drishanai",
+          "daily_cap": 10,
+          "times": [
+            "19:00"
+          ]
+        }
+      }
+    },
     "kaabil": {
       "name": "Kaabil.ai",
       "language": "en",
@@ -48,6 +62,39 @@
     }
   },
   "videos": {
+    "drishan-2026-12-25-ad-christmas": {
+      "channel": "drishan",
+      "title": "Christmas break + 300 unread manhwa chapters? Just listen 🎄",
+      "language": "en",
+      "created": "2026-12-25T17:38:06+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-ad-christmas.mp4",
+      "sha256": "93655de3445d116dd52e5a1c2492e37c5cc978e8d11f1b02b2f9867165973d71",
+      "bytes": 3689301,
+      "duration_s": 26.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Christmas break + 300 unread manhwa chapters? Just listen 🎄",
+          "description": "Unread manhwa chapters piling up for the holidays? Let Chrome read them aloud to you. Drishan speaks the words in the bubbles and lights each one up on the page.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #christmas #webtoon"
+        }
+      },
+      "hashtags": [
+        "#manhwa",
+        "#christmas",
+        "#webtoon"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-christmas/video.json"
+    },
     "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr": {
       "channel": "kaabil",
       "title": "Energy Nerd / Developer - Freiburg im Breisgau at greenventory GmbH",
