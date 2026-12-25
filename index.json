@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:39:28+05:30",
+  "updated": "2026-12-25T17:39:36+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -62,6 +62,39 @@
     }
   },
   "videos": {
+    "drishan-2026-12-25-05-raw-no-translation": {
+      "channel": "drishan",
+      "title": "How to read raw manga in English (or your language)",
+      "language": "en",
+      "created": "2026-12-25T17:39:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-05-raw-no-translation.mp4",
+      "sha256": "ce840a7eed1408ea4a2ac7a47b0290f8831533ae90de4d1f06bfa39d0f4ee343",
+      "bytes": 831487,
+      "duration_s": 19.14,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How to read raw manga in English (or your language)",
+          "description": "Found a raw page with no English version? Pick your language in Drishan, press Read this page, and the lettering in the bubbles changes as it is read out.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#rawmanga #manga #manhwa"
+        }
+      },
+      "hashtags": [
+        "#rawmanga",
+        "#manga",
+        "#manhwa"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_05-raw-no-translation/video.json"
+    },
     "drishan-2026-12-25-ad-christmas": {
       "channel": "drishan",
       "title": "Christmas break + 300 unread manhwa chapters? Just listen 🎄",
