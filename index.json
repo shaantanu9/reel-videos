@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:39:54+05:30",
+  "updated": "2026-12-25T17:40:09+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -94,6 +94,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_05-raw-no-translation/video.json"
+    },
+    "drishan-2026-12-25-08-words-light": {
+      "channel": "drishan",
+      "title": "Every word lights up as this webtoon is read aloud",
+      "language": "en",
+      "created": "2026-12-25T17:39:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-08-words-light.mp4",
+      "sha256": "0dd41507e3b53224cc247842d15b064ab0457692044113b6ae59ac4236ea89a3",
+      "bytes": 2617412,
+      "duration_s": 14.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Every word lights up as this webtoon is read aloud",
+          "description": "Watch the bubbles: each word lights up on the art at the moment it is spoken, so you never lose your place.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#webtoon #readalong #manhwa"
+        }
+      },
+      "hashtags": [
+        "#webtoon",
+        "#readalong",
+        "#manhwa"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_08-words-light/video.json"
     },
     "drishan-2026-12-25-ad-christmas": {
       "channel": "drishan",
