@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:45:17+05:30",
+  "updated": "2026-12-25T17:45:24+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -91,7 +91,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_01-late-night-eyes/video.json"
     },
@@ -124,7 +124,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_02-cant-read-language/video.json"
     },
@@ -157,7 +157,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_03-lights-off/video.json"
     },
@@ -190,7 +190,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_04-miles-behind/video.json"
     },
@@ -223,7 +223,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_05-raw-no-translation/video.json"
     },
@@ -256,7 +256,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_06-hands-busy/video.json"
     },
@@ -289,7 +289,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_07-one-liner/video.json"
     },
@@ -322,7 +322,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_08-words-light/video.json"
     },
@@ -355,7 +355,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_09-voice-per-character/video.json"
     },
@@ -388,7 +388,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_10-free-to-hear/video.json"
     },
@@ -421,7 +421,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_11-first-read/video.json"
     },
@@ -454,7 +454,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_12-pick-voices/video.json"
     },
@@ -487,7 +487,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_13-read-your-language/video.json"
     },
@@ -520,7 +520,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_14-cinematic/video.json"
     },
@@ -553,7 +553,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_15-dub-a-video/video.json"
     },
@@ -586,7 +586,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_16-one-line/video.json"
     },
@@ -619,7 +619,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_17-sign-in/video.json"
     },
@@ -652,7 +652,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_18-read-ahead/video.json"
     },
@@ -685,7 +685,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_19-rather-listen/video.json"
     },
@@ -718,7 +718,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_20-learn-language/video.json"
     },
@@ -751,7 +751,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_21-rest-eyes/video.json"
     },
@@ -784,7 +784,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_22-on-a-break/video.json"
     },
@@ -817,7 +817,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_23-share-moment/video.json"
     },
@@ -850,7 +850,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_24-background/video.json"
     },
@@ -883,7 +883,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_25-robot-vs-human/video.json"
     },
@@ -916,7 +916,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_26-before-after/video.json"
     },
@@ -949,7 +949,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_27-real-page/video.json"
     },
@@ -982,7 +982,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_28-invite-friend/video.json"
     },
@@ -1015,7 +1015,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_29-free-day/video.json"
     },
@@ -1048,7 +1048,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_30-add-to-chrome/video.json"
     },
@@ -1081,7 +1081,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-christmas/video.json"
     },
@@ -1114,7 +1114,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-stop-squinting/video.json"
     },
@@ -1147,7 +1147,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_explainer-full/video.json"
     },
@@ -1180,7 +1180,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_explainer-short/video.json"
     },
@@ -1213,7 +1213,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_pain-know-the-word/video.json"
     },
@@ -1246,7 +1246,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_pain-know-the-word-hi/video.json"
     },
@@ -1279,7 +1279,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_pain-tts-silence/video.json"
     },
@@ -1312,7 +1312,7 @@
         "youtube": "@drishanai"
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_pain-tts-silence-hi/video.json"
     },
