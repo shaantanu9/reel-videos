@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:44:11+05:30",
+  "updated": "2026-12-25T17:44:18+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -556,6 +556,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_16-one-line/video.json"
+    },
+    "drishan-2026-12-25-19-rather-listen": {
+      "channel": "drishan",
+      "title": "Some days you just want someone to read to you",
+      "language": "en",
+      "created": "2026-12-25T17:44:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-19-rather-listen.mp4",
+      "sha256": "a13b810e43d609f6068d5bac7272fcc4bfd048f0c6df6725db45933f9f18a033",
+      "bytes": 2413589,
+      "duration_s": 14.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Some days you just want someone to read to you",
+          "description": "Headphones on, press read, and let the comic do the work.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#cozy #webtoon #audiobook"
+        }
+      },
+      "hashtags": [
+        "#cozy",
+        "#webtoon",
+        "#audiobook"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_19-rather-listen/video.json"
     },
     "drishan-2026-12-25-20-learn-language": {
       "channel": "drishan",
