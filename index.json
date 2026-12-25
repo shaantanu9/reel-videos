@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:40:22+05:30",
+  "updated": "2026-12-25T17:40:46+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -160,6 +160,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_20-learn-language/video.json"
+    },
+    "drishan-2026-12-25-27-real-page": {
+      "channel": "drishan",
+      "title": "Manhwa read aloud: a real screen recording, no mock-up",
+      "language": "en",
+      "created": "2026-12-25T17:40:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-27-real-page.mp4",
+      "sha256": "864d636f915ebe5249a24ad99b833c8e906735bbfdc11b711cda7cdd6ef5fa2f",
+      "bytes": 2718201,
+      "duration_s": 15.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Manhwa read aloud: a real screen recording, no mock-up",
+          "description": "No mock-up, just a screen recording: the page moves, the words light up, and you can hear how the voice sounds.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #aivoice #webtoon"
+        }
+      },
+      "hashtags": [
+        "#manhwa",
+        "#aivoice",
+        "#webtoon"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_27-real-page/video.json"
     },
     "drishan-2026-12-25-ad-christmas": {
       "channel": "drishan",
