@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:42:35+05:30",
+  "updated": "2026-12-25T17:42:43+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -457,6 +457,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_27-real-page/video.json"
+    },
+    "drishan-2026-12-25-29-free-day": {
+      "channel": "drishan",
+      "title": "Leaving our Chrome extension? Tell us why, get a free day",
+      "language": "en",
+      "created": "2026-12-25T17:42:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-29-free-day.mp4",
+      "sha256": "3e8f77bf85c94cce59acd98639324e5e024498c60e3cd8365a20ae570a0cad52",
+      "bytes": 506430,
+      "duration_s": 13.72,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Leaving our Chrome extension? Tell us why, get a free day",
+          "description": "If you removed Drishan, open the page below, tap a reason, type your Drishan email, and the code gives you one free day: 15 chapters, no card.\n\nDrishan: https://drishan.myind.ai/bye\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#chromeextension #feedback #manhwa"
+        }
+      },
+      "hashtags": [
+        "#chromeextension",
+        "#feedback",
+        "#manhwa"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_29-free-day/video.json"
     },
     "drishan-2026-12-25-30-add-to-chrome": {
       "channel": "drishan",
