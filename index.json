@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:40:54+05:30",
+  "updated": "2026-12-25T17:41:02+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -62,6 +62,39 @@
     }
   },
   "videos": {
+    "drishan-2026-12-25-01-late-night-eyes": {
+      "channel": "drishan",
+      "title": "11 p.m. One more chapter, but your eyes are done",
+      "language": "en",
+      "created": "2026-12-25T17:40:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-01-late-night-eyes.mp4",
+      "sha256": "c6a70aa3ff3fcb9f2c1517b874a42375aac15189679ed4e2793ce40e88ef3b0a",
+      "bytes": 2656794,
+      "duration_s": 18.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "11 p.m. One more chapter, but your eyes are done",
+          "description": "For the nights when you want one more chapter and your eyes say no. Drishan reads the page to you.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #webtoon #relatable"
+        }
+      },
+      "hashtags": [
+        "#manhwa",
+        "#webtoon",
+        "#relatable"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_01-late-night-eyes/video.json"
+    },
     "drishan-2026-12-25-05-raw-no-translation": {
       "channel": "drishan",
       "title": "How to read raw manga in English (or your language)",
