@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:43:06+05:30",
+  "updated": "2026-12-25T17:43:13+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -292,6 +292,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_11-first-read/video.json"
+    },
+    "drishan-2026-12-25-12-pick-voices": {
+      "channel": "drishan",
+      "title": "How to change the AI voice that reads your manga",
+      "language": "en",
+      "created": "2026-12-25T17:43:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-12-pick-voices.mp4",
+      "sha256": "3ca54b363808da595d94477db9246309c00f8bafdddebd2c4f1c76908d55832b",
+      "bytes": 461599,
+      "duration_s": 12.52,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How to change the AI voice that reads your manga",
+          "description": "Open the voice list in Drishan, pick another voice, and press play to hear it before you choose.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#aivoice #howto #manga"
+        }
+      },
+      "hashtags": [
+        "#aivoice",
+        "#howto",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_12-pick-voices/video.json"
     },
     "drishan-2026-12-25-13-read-your-language": {
       "channel": "drishan",
