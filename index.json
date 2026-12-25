@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:45:09+05:30",
+  "updated": "2026-12-25T17:45:17+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "drishan": {
@@ -952,6 +952,39 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_27-real-page/video.json"
+    },
+    "drishan-2026-12-25-28-invite-friend": {
+      "channel": "drishan",
+      "title": "Invite a friend to read manhwa, and you both get free chapters",
+      "language": "en",
+      "created": "2026-12-25T17:45:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-28-invite-friend.mp4",
+      "sha256": "428cdd0c8ef4609d548f94dc980aa24447b6f18225769a28bf38817f0b75a06e",
+      "bytes": 756464,
+      "duration_s": 11.95,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Invite a friend to read manhwa, and you both get free chapters",
+          "description": "Share your code from Invite friends in Drishan. When a friend joins with it and starts reading, you both get free chapters.\n\nDrishan: https://drishan.myind.ai/invite-terms\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #friends #webtoon"
+        }
+      },
+      "hashtags": [
+        "#manhwa",
+        "#friends",
+        "#webtoon"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_28-invite-friend/video.json"
     },
     "drishan-2026-12-25-29-free-day": {
       "channel": "drishan",
