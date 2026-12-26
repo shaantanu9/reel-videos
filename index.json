@@ -1,11 +1,52 @@
 {
-  "updated": "2026-12-26T19:18:52+05:30",
+  "updated": "2026-12-26T23:45:06+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
+    "chat-organiser": {
+      "name": "MyindAI Chat Organiser",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
     "drishan": {
       "name": "Drishan Ai",
       "language": "en",
       "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
       "post_to": {
         "youtube": {
           "handle": "@drishanai",
@@ -16,10 +57,51 @@
         }
       }
     },
+    "droppe": {
+      "name": "Droppe",
+      "language": "mr",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
     "kaabil": {
       "name": "Kaabil.ai",
       "language": "en",
       "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
       "post_to": {
         "instagram": {
           "handle": null,
@@ -38,10 +120,191 @@
         }
       }
     },
+    "myind": {
+      "name": "Myind AI",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": "@myindai",
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "openreply": {
+      "name": "OpenReply",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "remyind": {
+      "name": "ReMyind",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "shodkk": {
+      "name": "Shodkk",
+      "language": "mr",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": "@shodkkorg",
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "unmute": {
+      "name": "Unmute",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "utsavmandal": {
+      "name": "Utsav Mandal",
+      "language": "mr",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
     "vyblyst": {
       "name": "VybLyst",
       "language": "en",
       "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "workpulse",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
       "post_to": {
         "instagram": {
           "handle": null,
@@ -55,6 +318,34 @@
           "handle": null,
           "daily_cap": 1,
           "times": [
+            "18:00"
+          ]
+        }
+      }
+    },
+    "workpulse": {
+      "name": "WorkPulse",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [
+        "vyblyst",
+        "remyind",
+        "unmute",
+        "droppe",
+        "myind",
+        "drishan",
+        "shodkk",
+        "kaabil",
+        "chat-organiser",
+        "openreply",
+        "utsavmandal"
+      ],
+      "post_to": {
+        "youtube": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "12:00",
             "18:00"
           ]
         }
@@ -91,6 +382,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -124,6 +427,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -159,6 +474,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -192,6 +519,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -227,6 +566,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -260,6 +611,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -295,6 +658,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -328,6 +703,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -363,6 +750,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -396,6 +795,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -431,6 +842,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -464,6 +887,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -499,6 +934,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -532,6 +979,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -567,6 +1026,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -600,6 +1071,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -635,6 +1118,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -668,6 +1163,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -703,6 +1210,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -736,6 +1255,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -771,6 +1302,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -804,6 +1347,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -839,6 +1394,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -872,6 +1439,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -907,6 +1486,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -940,6 +1531,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -975,6 +1578,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -1008,6 +1623,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -1043,6 +1670,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -1076,6 +1715,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -1111,6 +1762,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -1144,6 +1807,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -1179,6 +1854,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -1212,6 +1899,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -1247,6 +1946,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "scheduled"
       },
@@ -1280,6 +1991,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "scheduled"
@@ -1315,6 +2038,18 @@
       "post_to": {
         "youtube": "@drishanai"
       },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "youtube": "posted"
       },
@@ -1348,6 +2083,18 @@
       "engagement": {},
       "post_to": {
         "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "youtube": "posted"
@@ -1397,6 +2144,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1443,6 +2207,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1487,6 +2268,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -1533,6 +2331,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1576,6 +2391,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1617,6 +2449,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -1668,6 +2517,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1717,6 +2583,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -1768,6 +2651,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1817,6 +2717,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -1868,6 +2785,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -1917,6 +2851,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -1968,6 +2919,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -2018,6 +2986,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -2067,6 +3052,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
@@ -2119,6 +3121,23 @@
         "instagram": null,
         "youtube": null
       },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
       "status": {
         "instagram": "ready",
         "youtube": "ready"
@@ -2169,6 +3188,23 @@
       "post_to": {
         "instagram": null,
         "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
       },
       "status": {
         "instagram": "ready",
