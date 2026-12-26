@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:05:05+05:30",
+  "updated": "2026-12-27T00:08:38+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -23437,6 +23437,2826 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-12-18_senior-systems-engineer-at-spire/video.json"
+    },
+    "myind-2026-11-03-myind-close-your-eyes-en": {
+      "channel": "myind",
+      "title": "Close your eyes. Every file you have, in one private place | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-myind-close-your-eyes-en.mp4",
+      "sha256": "0a434dd2dfef771019c5d3d131b804a1e15453a25a62e06ba74ceb5ad01ad708",
+      "bytes": 10236264,
+      "duration_s": 117.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Close your eyes. Every file you have, in one private place | Myind",
+          "description": "Imagine every file in one private place you can search. Now open your eyes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_myind-close-your-eyes-en/video.json"
+    },
+    "myind-2026-11-03-myind-close-your-eyes-en-mimo": {
+      "channel": "myind",
+      "title": "Close your eyes. Every file you have, in one private place | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:43+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-myind-close-your-eyes-en-mimo.mp4",
+      "sha256": "191bba99d5493eb6653aaa6349f466157f4023432baab026734cceb4cc8a29f7",
+      "bytes": 10713730,
+      "duration_s": 117.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Close your eyes. Every file you have, in one private place | Myind",
+          "description": "Imagine every file in one private place you can search. Now open your eyes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_myind-close-your-eyes-en-mimo/video.json"
+    },
+    "myind-2026-11-03-myind-full-tour-en": {
+      "channel": "myind",
+      "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+      "language": "en",
+      "created": "2026-12-26T23:26:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-myind-full-tour-en.mp4",
+      "sha256": "7c90ed10e3066059f51f7dca2e65f1d7d529e3b73e82275b65b57e3356b84f95",
+      "bytes": 26025310,
+      "duration_s": 189.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+          "description": "Every main feature of Myind, shown working on an iPhone in three minutes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_myind-full-tour-en/video.json"
+    },
+    "myind-2026-11-03-myind-full-tour-en-mimo": {
+      "channel": "myind",
+      "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+      "language": "en",
+      "created": "2026-12-26T23:26:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-myind-full-tour-en-mimo.mp4",
+      "sha256": "3f61f6e21983d5b8aa660b7389a922220d41578487f46043630e42348d327d34",
+      "bytes": 26826151,
+      "duration_s": 189.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+          "description": "Every main feature of Myind, shown working on an iPhone in three minutes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_myind-full-tour-en-mimo/video.json"
+    },
+    "myind-2026-11-03-pp03-saved-links-gone-en": {
+      "channel": "myind",
+      "title": "Saved to read later. Never did. Two hundred links. Zero read. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-pp03-saved-links-gone-en.mp4",
+      "sha256": "01ebda59445e13508c41141d5fd232e789d9bd1fff2c555ba9b7127e9d58f205",
+      "bytes": 5408296,
+      "duration_s": 27.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Saved to read later. Never did. Two hundred links. Zero read. | Myind",
+          "description": "Saved to read later. Never did.\nTwo hundred links. Zero read.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp03-saved-links-gone-en/video.json"
+    },
+    "myind-2026-11-03-pp05-storage-full-first-steps-en": {
+      "channel": "myind",
+      "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-pp05-storage-full-first-steps-en.mp4",
+      "sha256": "26262bd1bd764abb5c733c69758b0e231c144f29331b50642452cd823ab8dbc0",
+      "bytes": 5604600,
+      "duration_s": 27.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+          "description": "Her first steps. Storage full.\nI missed it, deleting photos.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp05-storage-full-first-steps-en/video.json"
+    },
+    "myind-2026-11-03-pp16-sign-up-first-en": {
+      "channel": "myind",
+      "title": "Try our AI. Sign up first. Another company. My files. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-pp16-sign-up-first-en.mp4",
+      "sha256": "568cdecb5273708d414ecac9353bd7f4d814c41822275704aca55c0305053c07",
+      "bytes": 6668214,
+      "duration_s": 26.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Try our AI. Sign up first. Another company. My files. | Myind",
+          "description": "Try our AI. Sign up first.\nAnother company. My files.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp16-sign-up-first-en/video.json"
+    },
+    "myind-2026-11-03-pp17-free-private-backup-en": {
+      "channel": "myind",
+      "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-pp17-free-private-backup-en.mp4",
+      "sha256": "2f9fc427202486b6696c11ddf65dee45a9d77f5f2116a182a495185591316a68",
+      "bytes": 6814047,
+      "duration_s": 31.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+          "description": "Free private backup. With AI search.\nNo monthly storage plan.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp17-free-private-backup-en/video.json"
+    },
+    "myind-2026-11-03-pp22-first-steps-story-en": {
+      "channel": "myind",
+      "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-03-pp22-first-steps-story-en.mp4",
+      "sha256": "6b2a2620262301dee97b488796301719df818215cbd16fac57bed3e2f8192fca",
+      "bytes": 8586385,
+      "duration_s": 32.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+          "description": "Her first steps. Storage full.\nI missed it, deleting photos.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp22-first-steps-story-en/video.json"
+    },
+    "myind-2026-11-07-myind-stickman-ad-final": {
+      "channel": "myind",
+      "title": "An app that reads your files, and only frees up what's backed up | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:21:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-07-myind-stickman-ad-final.mp4",
+      "sha256": "75327769359d79b4f18c897c7121eddb261f2de786c4d35e3c5cc780d48c8d5f",
+      "bytes": 3678690,
+      "duration_s": 52.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "An app that reads your files, and only frees up what's backed up | Myind",
+          "description": "An app that reads your files, and only frees up what's backed up | Myind\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-07_myind-stickman-ad-final/video.json"
+    },
+    "myind-2026-11-08-myind-diwali-60-en": {
+      "channel": "myind",
+      "title": "This Diwali, clean your phone too | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-diwali-60-en.mp4",
+      "sha256": "c41202eed4a0d58066d605ca09b4a5f1636ae69e31e074e8db6dba68ad3e94c8",
+      "bytes": 28772725,
+      "duration_s": 61.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "This Diwali, clean your phone too | Myind",
+          "description": "This Diwali, clean your phone too\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-diwali-60-en/video.json"
+    },
+    "myind-2026-11-08-myind-diwali-groups-hi": {
+      "channel": "myind",
+      "title": "Diwali photos, full quality, only with family | Myind Groups",
+      "language": "hi",
+      "created": "2026-12-26T23:20:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-diwali-groups-hi.mp4",
+      "sha256": "c0ca0c41a458ff9ba8c5edfd1735c8ecb0748da8ae8b7a060141ad612f3ca2b1",
+      "bytes": 34807031,
+      "duration_s": 61.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Diwali photos, full quality, only with family | Myind Groups",
+          "description": "Diwali photos, full quality, only with family | Myind Groups\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-diwali-groups-hi/video.json"
+    },
+    "myind-2026-11-08-myind-diwali-safai-hi": {
+      "channel": "myind",
+      "title": "दिवाली की सफ़ाई, फ़ोन की भी | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-diwali-safai-hi.mp4",
+      "sha256": "6ad9faaf8ae253d83b167cd831f3794e04b6006f90ba22629d6f940daa5350cf",
+      "bytes": 31528611,
+      "duration_s": 48.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "दिवाली की सफ़ाई, फ़ोन की भी | Myind",
+          "description": "दिवाली की सफ़ाई, फ़ोन की भी\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-diwali-safai-hi/video.json"
+    },
+    "myind-2026-11-08-myind-diwali-safe-hi": {
+      "channel": "myind",
+      "title": "दिवाली की यादें, सुरक्षित | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-diwali-safe-hi.mp4",
+      "sha256": "dcd2eb7768cf2f80d045082ede65f2db6c6eab65d2b66f30d7fe152220976e68",
+      "bytes": 24800043,
+      "duration_s": 53.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "दिवाली की यादें, सुरक्षित | Myind",
+          "description": "दिवाली की यादें, सुरक्षित\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-diwali-safe-hi/video.json"
+    },
+    "myind-2026-11-08-myind-diwali-safe-hi-kokoro": {
+      "channel": "myind",
+      "title": "दिवाली की यादें, सुरक्षित | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:26:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-diwali-safe-hi-kokoro.mp4",
+      "sha256": "db6593992bdc39a4f46c9e5063cc3aeac63d909596b75b89369895e850d4b8f3",
+      "bytes": 20572443,
+      "duration_s": 53.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "दिवाली की यादें, सुरक्षित | Myind",
+          "description": "दिवाली की यादें, सुरक्षित\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-diwali-safe-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-explainer-hi-hi": {
+      "channel": "myind",
+      "title": "Myind क्या है? पूरी जानकारी हिंदी में",
+      "language": "hi",
+      "created": "2026-12-26T23:20:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-explainer-hi-hi.mp4",
+      "sha256": "5a930cf6d3859e52cef06a3778338ffa93ae04a236af3302ffc547324666602c",
+      "bytes": 46256515,
+      "duration_s": 134.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind क्या है? पूरी जानकारी हिंदी में",
+          "description": "Myind क्या है? पूरी जानकारी हिंदी में\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-explainer-hi-hi/video.json"
+    },
+    "myind-2026-11-08-myind-f01-ask-counter-hi-kokoro": {
+      "channel": "myind",
+      "title": "नाम भूलो, file ढूँढो | Find any file by what's inside | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f01-ask-counter-hi-kokoro.mp4",
+      "sha256": "bce51ac87c25fc4aa91867a911752ed8e546705a943840dedb44aee7650d07d1",
+      "bytes": 14162831,
+      "duration_s": 35.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "नाम भूलो, file ढूँढो | Find any file by what's inside | Myind",
+          "description": "Bank counter पर lease की PDF माँग रहे हैं, और मुझे file का नाम ही याद नहीं।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f01-ask-counter-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f02-free-up-birthday-hi-kokoro": {
+      "channel": "myind",
+      "title": "Phone full? Safe जगह | Phone full? Free up safely | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f02-free-up-birthday-hi-kokoro.mp4",
+      "sha256": "7a0b4a8fb92beed807f46c1bf70e90edd51f6db4e0c218d53568a9f5b3f81416",
+      "bytes": 12661831,
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Phone full? Safe जगह | Phone full? Free up safely | Myind",
+          "description": "आई का birthday, candles जल रही थीं, और phone बोला storage full।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f02-free-up-birthday-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f03-where-is-file-hi-kokoro": {
+      "channel": "myind",
+      "title": "File गई कहाँ? | Where did my file go? | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f03-where-is-file-hi-kokoro.mp4",
+      "sha256": "acb189c1b4fc81b406e301190f5641105efbadd688a0f30b855411686ad02b22",
+      "bytes": 13504305,
+      "duration_s": 33.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "File गई कहाँ? | Where did my file go? | Myind",
+          "description": "कल तक phone में था। आज कहीं नहीं दिख रहा।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f03-where-is-file-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f04-backup-own-hi-kokoro": {
+      "channel": "myind",
+      "title": "अपना backup, अपने GitHub में | Your backup, in your own GitHub | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f04-backup-own-hi-kokoro.mp4",
+      "sha256": "35fa26ab9314046b50ec91b6f6b54b24c9d03119c27dd39e2ad11a24ba073849",
+      "bytes": 12744255,
+      "duration_s": 34.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "अपना backup, अपने GitHub में | Your backup, in your own GitHub | Myind",
+          "description": "अपनी ही photos रखने का हर महीने किराया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f04-backup-own-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f05-new-phone-hi-kokoro": {
+      "channel": "myind",
+      "title": "नया phone, सब वापस | New phone, everything back | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f05-new-phone-hi-kokoro.mp4",
+      "sha256": "8e1254164fe69687c24ceba66353138df30e733198f5823d2402a23d0e421acb",
+      "bytes": 15010585,
+      "duration_s": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "नया phone, सब वापस | New phone, everything back | Myind",
+          "description": "Phone ख़राब हो गया। सालों के files, notes, links: क्या सब शुरू से?\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f05-new-phone-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f06-vault-maushi-hi-kokoro": {
+      "channel": "myind",
+      "title": "PAN card, vault में | Show photos, not your PAN card | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f06-vault-maushi-hi-kokoro.mp4",
+      "sha256": "cdcace1b0a602da8fa5bf5ef85f9efb4fd84f2029d9c00707759312d20cdc721",
+      "bytes": 16153741,
+      "duration_s": 33.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "PAN card, vault में | Show photos, not your PAN card | Myind",
+          "description": "Maushi मेरा phone लेकर photos swipe कर रही हैं, और अगली photo मेरा PAN card है।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f06-vault-maushi-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f07-ask-do-taxes-hi-kokoro": {
+      "channel": "myind",
+      "title": "बोलिए, काम हो जाएगा | Say it, it's done | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f07-ask-do-taxes-hi-kokoro.mp4",
+      "sha256": "989be24acec3ff55442bcb4af37e41ae5e902a0767fe6d106e70a61dc0dc9b28",
+      "bytes": 12310680,
+      "duration_s": 34.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "बोलिए, काम हो जाएगा | Say it, it's done | Myind",
+          "description": "Tax का time, और receipts सौ जगह बिखरी। पूरा Sunday इसी में गया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f07-ask-do-taxes-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f08-saved-recipe-hi-kokoro": {
+      "channel": "myind",
+      "title": "Save किया, मिला नहीं | Saved it, never found it | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f08-saved-recipe-hi-kokoro.mp4",
+      "sha256": "42ec2d183e4609b6c4f7020bdc5fb4c8e9e8bc4edf317fed8403f83acba1addf",
+      "bytes": 17457898,
+      "duration_s": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Save किया, मिला नहीं | Saved it, never found it | Myind",
+          "description": "Aai वो recipe माँग रही हैं, जो मैंने पिछले महीने save की थी।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f08-saved-recipe-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f09-copies-hi-kokoro": {
+      "channel": "myind",
+      "title": "एक file, पाँच copies | Same file, five copies | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f09-copies-hi-kokoro.mp4",
+      "sha256": "3c824512cd89dc8ff1fe772b187a605eff721aec51e30074b5aaa38ed481b0b2",
+      "bytes": 13996446,
+      "duration_s": 30.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "एक file, पाँच copies | Same file, five copies | Myind",
+          "description": "Papa ने वही PDF पाँचवीं बार भेजी, और हर बार phone में नई copy।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f09-copies-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f21-doctor-report-hi-kokoro": {
+      "channel": "myind",
+      "title": "पुरानी report, अभी | The old report, found by what's in it | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f21-doctor-report-hi-kokoro.mp4",
+      "sha256": "fd5d322bb632a354f028a427ee927f49fe00c47ac68605cf234b7c69b82b8f3f",
+      "bytes": 14739578,
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "पुरानी report, अभी | The old report, found by what's in it | Myind",
+          "description": "डॉक्टर पिछली blood report माँग रही हैं, और मुझसे phone में मिल नहीं रही।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f21-doctor-report-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f22-gst-receipts-hi-kokoro": {
+      "channel": "myind",
+      "title": "Receipts, एक folder में | Receipts into one folder, by asking | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:40+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f22-gst-receipts-hi-kokoro.mp4",
+      "sha256": "76d8bcbd87c3c3067018560a7037c9c3fe7cf8f36ba003367204fe05bf11bf82",
+      "bytes": 12362623,
+      "duration_s": 34.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Receipts, एक folder में | Receipts into one folder, by asking | Myind",
+          "description": "CA को सारी receipts एक folder में चाहिए, और दुकान बंद करके भी काम ख़त्म नहीं।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f22-gst-receipts-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f23-airport-booking-hi-kokoro": {
+      "channel": "myind",
+      "title": "Booking, counter पर | The booking, at the counter | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f23-airport-booking-hi-kokoro.mp4",
+      "sha256": "f27a81e5f3261ed314de98794b6721ae3ec1a700495bd042536f1d61060b8d5f",
+      "bytes": 14456198,
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Booking, counter पर | The booking, at the counter | Myind",
+          "description": "Check-in पर hotel booking माँगी, और मेरे पास screenshots का ढेर।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f23-airport-booking-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f25-diwali-storage-hi-kokoro": {
+      "channel": "myind",
+      "title": "दिवाली की रात, storage full | Diwali night, storage full | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f25-diwali-storage-hi-kokoro.mp4",
+      "sha256": "b85227f47bfdd56ee41de1f4586785fa10b117194ebe98a54d73398a07296f45",
+      "bytes": 13495385,
+      "duration_s": 33.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "दिवाली की रात, storage full | Diwali night, storage full | Myind",
+          "description": "आई पहला दीया जला रही थीं, और phone बोला storage full।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f25-diwali-storage-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f26-trip-full-hi-kokoro": {
+      "channel": "myind",
+      "title": "Trip के बीच storage full | Mid-trip, storage full | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f26-trip-full-hi-kokoro.mp4",
+      "sha256": "7dc42a6cb58ab7c9ac7a6f573e7edd42ded48e6864ab1f384dfc9cc79522bcd2",
+      "bytes": 13700786,
+      "duration_s": 31.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Trip के बीच storage full | Mid-trip, storage full | Myind",
+          "description": "Sunset सामने था, और phone ने photo लेने से मना कर दिया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f26-trip-full-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f27-office-deleted-hi-kokoro": {
+      "channel": "myind",
+      "title": "Contract delete हो गया? | Deleted the signed contract? | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f27-office-deleted-hi-kokoro.mp4",
+      "sha256": "be94b385832809cf9fa5392f2f2ca4fc0e457beb0b556734e6e783284c48bed1",
+      "bytes": 15552015,
+      "duration_s": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Contract delete हो गया? | Deleted the signed contract? | Myind",
+          "description": "Boss signed contract माँग रहे हैं, और मैंने कल उसे delete कर दिया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f27-office-deleted-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f28-shop-invoice-hi-kokoro": {
+      "channel": "myind",
+      "title": "Customer wait कर रहा है | Last month's bill, while the customer waits | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f28-shop-invoice-hi-kokoro.mp4",
+      "sha256": "eb5a023e94ea70afdeaec4b3f07dc5ed4b66ef67eb2f1acf29ee62688d851dd8",
+      "bytes": 15215022,
+      "duration_s": 33.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Customer wait कर रहा है | Last month's bill, while the customer waits | Myind",
+          "description": "Customer पिछले महीने का bill माँग रहा है, और bill book में मिल नहीं रहा।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f28-shop-invoice-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f29-grandkids-vault-hi-kokoro": {
+      "channel": "myind",
+      "title": "बच्चों के हाथ phone | Grandkids on your phone? Lock the private bits | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:26:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f29-grandkids-vault-hi-kokoro.mp4",
+      "sha256": "7b7631f0d8f0460128bc790f4fee7a77f43156f7dd3902931fffb9a1839ca07a",
+      "bytes": 20020061,
+      "duration_s": 31.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "बच्चों के हाथ phone | Grandkids on your phone? Lock the private bits | Myind",
+          "description": "बच्चे मेरा phone लेकर सब खोल देते हैं: bank papers, pension के कागज़।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f29-grandkids-vault-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f34-diwali-new-phone-hi-kokoro": {
+      "channel": "myind",
+      "title": "दिवाली का नया phone | A new phone for Diwali, everything on it | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f34-diwali-new-phone-hi-kokoro.mp4",
+      "sha256": "a9146450bfe2f9a76aaca8c2a56d6dde8bd1562543d8427401fc1c79b58b350e",
+      "bytes": 12101391,
+      "duration_s": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "दिवाली का नया phone | A new phone for Diwali, everything on it | Myind",
+          "description": "दिवाली पर नया phone मिला, पर पुराने का सब कैसे लाऊँ?\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f34-diwali-new-phone-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-f35-ai-wants-files-hi-kokoro": {
+      "channel": "myind",
+      "title": "हर AI को आपकी files | Every AI wants your files | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-f35-ai-wants-files-hi-kokoro.mp4",
+      "sha256": "543b23401ce8a63a8a2af56b68bf9bef5b6de4d8be1008c2e3bc122c47fba7ae",
+      "bytes": 13652128,
+      "duration_s": 35.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "हर AI को आपकी files | Every AI wants your files | Myind",
+          "description": "हर AI app कहता है: sign up कीजिए, files upload कीजिए।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f35-ai-wants-files-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-study-lease-hi-kokoro": {
+      "channel": "myind",
+      "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:50+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-study-lease-hi-kokoro.mp4",
+      "sha256": "0cad9188892a7d26d55d58b0a3021a60a75ae0bec67d907b2ae2a1e661532f08",
+      "bytes": 12135828,
+      "duration_s": 39.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+          "description": "Rent agreement समझो, फिर छोटा quiz\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-study-lease-hi-kokoro/video.json"
+    },
+    "myind-2026-11-08-myind-study-lease-hi-kokoro-2": {
+      "channel": "myind",
+      "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+      "language": "hi",
+      "created": "2026-12-26T23:20:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-08-myind-study-lease-hi-kokoro-2.mp4",
+      "sha256": "b6384d08ca58c20f869f3d3c5dc7eac3dbf04b486af1d1231edabf97c96c7bd7",
+      "bytes": 11570615,
+      "duration_s": 38.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+          "description": "Rent agreement समझो, फिर छोटा quiz\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-study-lease-hi-kokoro-2/video.json"
+    },
+    "myind-2026-11-13-pp17-free-private-backup-en-live": {
+      "channel": "myind",
+      "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:26:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-13-pp17-free-private-backup-en-live.mp4",
+      "sha256": "a89039cbedb456a616abcb46cbe202ad4797fe0449075a32fc4571cf63679244",
+      "bytes": 6294466,
+      "duration_s": 31.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+          "description": "Free private backup. With AI search.\nNo monthly storage plan.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-13_pp17-free-private-backup-en-live/video.json"
+    },
+    "myind-2026-11-17-1-learn-intro": {
+      "channel": "myind",
+      "title": "Myind in 40 Seconds: Find, Back Up and Free Up Your iPhone Files",
+      "language": "en",
+      "created": "2026-12-26T23:20:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-1-learn-intro.mp4",
+      "sha256": "7b233259126f3f2ea76d13f03ddb928520d31f48156ecce4b1063e6d2b19c519",
+      "bytes": 9656684,
+      "duration_s": 41.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind in 40 Seconds: Find, Back Up and Free Up Your iPhone Files",
+          "description": "Your phone is full, and you still can't find anything? With Myind, just ask, and it's found.\n\n• Add your files and folders\n• Ask in your own words\n• Back up photos and files to your own GitHub\n• Free up space, only from what's safely backed up\n• Save links and keep what they say\n• Track bills and get reminded\n• All read on your phone. Nothing on our servers\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_1-learn-intro/video.json"
+    },
+    "myind-2026-11-17-2-learn-start": {
+      "channel": "myind",
+      "title": "How to Get Started with Myind: Find Any File on iPhone by Asking",
+      "language": "en",
+      "created": "2026-12-26T23:20:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-2-learn-start.mp4",
+      "sha256": "d10fb8654d50882b2ef7fdf7e693f7a56091fff9ddcef9578b4e77b6719872da",
+      "bytes": 6412774,
+      "duration_s": 35.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How to Get Started with Myind: Find Any File on iPhone by Asking",
+          "description": "Landlord wants every rent receipt, today? One question. All nine. Found. Here's how, in three steps.\n\n• Step 1: On Explore, tap Add. Pick Files, a Folder, or Show everything on this phone\n• Step 2: Myind reads them on your phone\n• Step 3: Ask the way you'd ask a friend, then tap a result to open it\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_2-learn-start/video.json"
+    },
+    "myind-2026-11-17-3-learn-backup": {
+      "channel": "myind",
+      "title": "Back Up iPhone Photos to Your Own Private GitHub | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-3-learn-backup.mp4",
+      "sha256": "799b2641d8abea647e492ef553ce897152e15fe4fc8a83ec278a43219b708070",
+      "bytes": 8188065,
+      "duration_s": 42.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Back Up iPhone Photos to Your Own Private GitHub | Myind",
+          "description": "If you lost your phone today, would your photos be safe? With Myind, they're already in your own GitHub.\n\n• Step 1: Open Settings, Integrations, then Backup, and sign in with GitHub\n• Step 2: Private repos, in your own account. Nothing goes to our servers\n• Step 3: Photos back up by themselves. Activity shows what's going up and what's left\n• A photo kept only in iCloud waits, and goes on the next run\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_3-learn-backup/video.json"
+    },
+    "myind-2026-11-17-4-learn-icloud": {
+      "channel": "myind",
+      "title": "Back Up an iCloud Drive Folder in One Tap | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-4-learn-icloud.mp4",
+      "sha256": "0e7cc59261cee9a89944bdace347764de181a080ff8f9760df8fe3c13c583452",
+      "bytes": 5239125,
+      "duration_s": 30.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Back Up an iCloud Drive Folder in One Tap | Myind",
+          "description": "That one folder you keep meaning to back up? One tap, and it's going up.\n\n• Step 1: In Files, hold a folder. iCloud Drive folders work too\n• Step 2: Choose Back up this folder\n• Step 3: iCloud files download as they're sent. If iCloud is slow, they go next time\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_4-learn-icloud/video.json"
+    },
+    "myind-2026-11-17-5-learn-freeup": {
+      "channel": "myind",
+      "title": "Free Up iPhone Storage Safely, Without Losing Files | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-5-learn-freeup.mp4",
+      "sha256": "9e837c79a854e4d40df1a6f838efe97ec82e25b4921aff8420d8e47be9275910",
+      "bytes": 8882419,
+      "duration_s": 40.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Free Up iPhone Storage Safely, Without Losing Files | Myind",
+          "description": "Storage full. Again. Here's how Myind got 1.1 GB back, with nothing lost.\n\n• Step 1: Open Settings, Storage, then Free up this phone\n• Step 2: Pick a folder. Only files whose backup was checked on GitHub can be removed\n• Step 3: Changed your mind? They stay in Recently removed for 30 days\n• Where is my file shows exactly where anything went\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_5-learn-freeup/video.json"
+    },
+    "myind-2026-11-17-6-learn-links": {
+      "channel": "myind",
+      "title": "Save Links and Videos on iPhone and Keep What They Say | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-6-learn-links.mp4",
+      "sha256": "a03dd2ab8c802ccc5407a63c1d9f100fdef2c92ec2f9d8ad4391e1d9c34d45bb",
+      "bytes": 6802671,
+      "duration_s": 36.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Save Links and Videos on iPhone and Keep What They Say | Myind",
+          "description": "Saved a hundred links, and never opened one? Myind keeps what they say, all in one place.\n\n• Step 1: Share a web page or video to Myind, or tap Add and paste it\n• Step 2: Myind reads the page and keeps what it learned. You can even listen\n• Step 3: Learnings shows everything from all your links, on one page\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_6-learn-links/video.json"
+    },
+    "myind-2026-11-17-7-learn-bills": {
+      "channel": "myind",
+      "title": "Never Miss a Bill Due Date on iPhone | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:20:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-7-learn-bills.mp4",
+      "sha256": "d35b6b43f0cae1173f312cda2a00b6cb0fdeb2423e492ea62be39a4ea23b6844",
+      "bytes": 4410837,
+      "duration_s": 24.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Never Miss a Bill Due Date on iPhone | Myind",
+          "description": "Missed a bill's due date, again? Here's what's due, and when, in two steps.\n\n• Step 1: Share or paste a bill or payment message to Myind\n• Step 2: Bills shows what's due, and reminds you before the date\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_7-learn-bills/video.json"
+    },
+    "myind-2026-11-17-8-learn-privacy": {
+      "channel": "myind",
+      "title": "Who Can See Your Files? Myind Privacy Explained",
+      "language": "en",
+      "created": "2026-12-26T23:20:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-17-8-learn-privacy.mp4",
+      "sha256": "fbd642238909c7b7dbd7294092cec993fdd3d036ac81c6a5c4d2efb7fc465cf8",
+      "bytes": 12242777,
+      "duration_s": 28.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Who Can See Your Files? Myind Privacy Explained",
+          "description": "Who can actually see your files? With Myind, they're read right on your phone.\n\n• Your files are read on this phone\n• Backups go to your own GitHub only\n• AI from another company is used only after you allow it, with your own key\n• It's all in Settings, under Privacy\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-17_8-learn-privacy/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-backup": {
+      "channel": "myind",
+      "title": "Back Up iPhone Photos and Files to Your Own Private GitHub | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:21:02+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-backup.mp4",
+      "sha256": "806f8c9641b8ea8ce0ee51db4e5549d4d4e6d3192931b5c1e5af74c046114bf8",
+      "bytes": 4442873,
+      "duration_s": 48.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Back Up iPhone Photos and Files to Your Own Private GitHub | Myind",
+          "description": "If you lost your phone today, would your photos be safe? With Myind, they're already in your own GitHub.\n\n• Step 1: Open Settings, Integrations, then Backup, and sign in with GitHub\n• Step 2: Private repos, in your own account. Nothing goes to our servers\n• Step 3: Photos back up by themselves. Activity shows what's going up and what's left\n• A photo kept only in iCloud waits, and goes on the next run\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-backup/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-bills": {
+      "channel": "myind",
+      "title": "Bills Due This Week, With Reminders, on iPhone | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:21:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-bills.mp4",
+      "sha256": "225da28fd1dd3b68937bb44a5e82a775b4364910eb38f9e1fa2b385be44d0644",
+      "bytes": 2829360,
+      "duration_s": 45.37,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Bills Due This Week, With Reminders, on iPhone | Myind",
+          "description": "Missed a bill's due date, again? Here's what's due, and when, in two steps.\n\n• Step 1: Share or paste a bill or payment message to Myind\n• Step 2: Bills shows what's due, and reminds you before the date\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-bills/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-freeup": {
+      "channel": "myind",
+      "title": "Free Up iPhone Space Safely: Remove Only What's in Your Backup | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:21:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-freeup.mp4",
+      "sha256": "ea2e85ab325b451d8dea21e6d733f04c46a2d71f8be8c1c4b84b53d96f1699e1",
+      "bytes": 4204759,
+      "duration_s": 51.4,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Free Up iPhone Space Safely: Remove Only What's in Your Backup | Myind",
+          "description": "Storage full. Again. Here's how Myind got 1.1 GB back, with nothing lost.\n\n• Step 1: Open Settings, Storage, then Free up this phone\n• Step 2: Pick a folder. Only files whose backup was checked on GitHub can be removed\n• Step 3: Changed your mind? They stay in Recently removed for 30 days\n• Where is my file shows exactly where anything went\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-freeup/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-groups": {
+      "channel": "myind",
+      "title": "Myind Groups: share photos in full quality with people you choose",
+      "language": "en",
+      "created": "2026-12-26T23:21:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-groups.mp4",
+      "sha256": "7d5c19993d040d32a5a670f84036fb18be66cc73c6ac3ed6c322d97242b54985",
+      "bytes": 2704141,
+      "duration_s": 56.3,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Myind Groups: share photos in full quality with people you choose",
+          "description": "Myind Groups: share photos in full quality with people you choose\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-groups/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-intro": {
+      "channel": "myind",
+      "title": "Myind in 90 Seconds: Ask, Free Up, Back Up and Keep Your iPhone Files Private",
+      "language": "en",
+      "created": "2026-12-26T23:21:06+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-intro.mp4",
+      "sha256": "045f424dc8ff24f562a3b8846590563fb7bdb4a4390c9dc1e324918c3e590035",
+      "bytes": 5597729,
+      "duration_s": 87.8,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Myind in 90 Seconds: Ask, Free Up, Back Up and Keep Your iPhone Files Private",
+          "description": "Your phone is full, and you still can't find anything? With Myind, just ask, and it's found.\n\n• Add your files and folders\n• Ask in your own words\n• Back up photos and files to your own GitHub\n• Free up space, only from what's safely backed up\n• Save links and keep what they say\n• Track bills and get reminded\n• All read on your phone. Nothing on our servers\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-intro/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-links": {
+      "channel": "myind",
+      "title": "Save Links on iPhone, Listen to Them and Keep What They Say | Myind",
+      "language": "en",
+      "created": "2026-12-26T23:21:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-links.mp4",
+      "sha256": "fa2a8d7f4757cf37410e826b55b7c4d22a3695906e164bc43d1c944413d6797e",
+      "bytes": 2380863,
+      "duration_s": 48.1,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Save Links on iPhone, Listen to Them and Keep What They Say | Myind",
+          "description": "Saved a hundred links, and never opened one? Myind keeps what they say, all in one place.\n\n• Step 1: Share a web page or video to Myind, or tap Add and paste it\n• Step 2: Myind reads the page and keeps what it learned. You can even listen\n• Step 3: Learnings shows everything from all your links, on one page\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-links/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-privacy": {
+      "channel": "myind",
+      "title": "Who Can See Your Files? Myind's Privacy, Explained in a Minute",
+      "language": "en",
+      "created": "2026-12-26T23:21:09+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-privacy.mp4",
+      "sha256": "9ecd7272d4ec379d24fa7471bc17f8867aec73bf71cb38db972f5f91451e9e99",
+      "bytes": 4579868,
+      "duration_s": 45.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Who Can See Your Files? Myind's Privacy, Explained in a Minute",
+          "description": "Who can actually see your files? With Myind, they're read right on your phone.\n\n• Your files are read on this phone\n• Backups go to your own GitHub only\n• AI from another company is used only after you allow it, with your own key\n• It's all in Settings, under Privacy\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-privacy/video.json"
+    },
+    "myind-2026-11-23-lesson-wide-start": {
+      "channel": "myind",
+      "title": "Get Started with Myind: Add Your Files and Find Anything by Asking",
+      "language": "en",
+      "created": "2026-12-26T23:21:10+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-23-lesson-wide-start.mp4",
+      "sha256": "f4b95a93f38d97422fe0842579c5736443be902eed0db309a28a7913f47cfbc7",
+      "bytes": 3222714,
+      "duration_s": 51.0,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Get Started with Myind: Add Your Files and Find Anything by Asking",
+          "description": "Landlord wants every rent receipt, today? One question. All nine. Found. Here's how, in three steps.\n\n• Step 1: On Explore, tap Add. Pick Files, a Folder, or Show everything on this phone\n• Step 2: Myind reads them on your phone\n• Step 3: Ask the way you'd ask a friend, then tap a result to open it\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-23_lesson-wide-start/video.json"
+    },
+    "myind-2026-11-24-later-play-promo-1920x1080": {
+      "channel": "myind",
+      "title": "Myind for Android: Google Play promo",
+      "language": "en",
+      "created": "2026-12-26T23:25:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-24-later-play-promo-1920x1080.mp4",
+      "sha256": "34b5cd891cbd84f9610fad1933706641cf9b2cf7fe46bdb66703e178ca79d326",
+      "bytes": 3181276,
+      "duration_s": 54.0,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Myind for Android: Google Play promo",
+          "description": "Find any file by asking.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-24_later-play-promo-1920x1080/video.json"
+    },
+    "myind-2026-11-24-later-promo-short-1080x1920": {
+      "channel": "myind",
+      "title": "Myind: A Private Home for Every File on Your iPhone",
+      "language": "en",
+      "created": "2026-12-26T23:25:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-11-24-later-promo-short-1080x1920.mp4",
+      "sha256": "ecb964245c944c4e94aa66f3e1a9cda58108cb6888d56f541aea097260f35b02",
+      "bytes": 4500259,
+      "duration_s": 54.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind: A Private Home for Every File on Your iPhone",
+          "description": "A private home for every file on your iPhone.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-24_later-promo-short-1080x1920/video.json"
+    },
+    "myind-2026-12-16-myind-appstore-preview-886x1920": {
+      "channel": "myind",
+      "title": "Myind: App Store preview (28 seconds)",
+      "language": "en",
+      "created": "2026-12-26T23:21:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-16-myind-appstore-preview-886x1920.mp4",
+      "sha256": "09cd1d17a35397b7f5459a72f33f11da6e23e456414db4611b2bf5837e2a809b",
+      "bytes": 40606817,
+      "duration_s": 29.6,
+      "width": 886,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind: App Store preview (28 seconds)",
+          "description": "Find any file by asking, on your iPhone.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#iphone"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-16_myind-appstore-preview-886x1920/video.json"
     },
     "vyblyst-2026-12-18-39-topic-drishan-myind-ai-en": {
       "channel": "vyblyst",
