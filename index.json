@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:41:41+05:30",
+  "updated": "2026-12-27T00:42:19+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -27491,6 +27491,53 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-16_myind-appstore-preview-886x1920/video.json"
+    },
+    "myind-2026-12-16-myind-appstore-preview-cut3": {
+      "channel": "myind",
+      "title": "Myind: App Store preview, third cut",
+      "language": "en",
+      "created": "2026-12-27T00:40:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-16-myind-appstore-preview-cut3.mp4",
+      "sha256": "2d883ff801748f286561bb0e8f702eccee54ec25ee3f81109bb845bc996a47fa",
+      "bytes": 39763186,
+      "duration_s": 28.5,
+      "width": 886,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Myind: App Store preview, third cut",
+          "description": "Myind: App Store preview, third cut\n\nWebsite: https://www.myind.ai"
+        }
+      },
+      "hashtags": [],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-16_myind-appstore-preview-cut3/video.json"
     },
     "myind-2026-12-24-myind-mac-archives-tall": {
       "channel": "myind",
