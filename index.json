@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:36:40+05:30",
+  "updated": "2026-12-27T00:37:19+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -29903,6 +29903,56 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/openreply/videos/2026-12-14_web-openreply-myind-ai/video.json"
+    },
+    "shodkk-2026-10-25-shodkk-marathi-launch-ad": {
+      "channel": "shodkk",
+      "title": "तुमचा समाज, एकाच ठिकाणी | Shodkk",
+      "language": "mr",
+      "created": "2026-12-27T00:31:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-10-25-shodkk-marathi-launch-ad.mp4",
+      "sha256": "3cc4947bcd05932d71ad8da2912009052ef8e8441525823582abe1d14c2c8b42",
+      "bytes": 3773507,
+      "duration_s": 15.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "तुमचा समाज, एकाच ठिकाणी | Shodkk",
+          "description": "तुमचा समाज, एकाच ठिकाणी | Shodkk\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+        }
+      },
+      "hashtags": [
+        "#shodkk",
+        "#malisamaj"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-25_shodkk-marathi-launch-ad/video.json"
     },
     "shodkk-2026-10-27-p01-student-fees-hi": {
       "channel": "shodkk",
