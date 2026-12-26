@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:04:24+05:30",
+  "updated": "2026-12-27T00:05:05+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -22762,6 +22762,412 @@
         "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-31_pp41-customer-balance-mr-hf-c/video.json"
+    },
+    "kaabil-2026-05-08-kaabil-3d-story-reel": {
+      "channel": "kaabil",
+      "title": "Beat the bots with an ATS-ready resume | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:02+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-08-kaabil-3d-story-reel.mp4",
+      "sha256": "60d53092d45764cf81486229e224d30f37e3709006b65c911e53d473c0f005f1",
+      "bytes": 6208929,
+      "duration_s": 30.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Beat the bots with an ATS-ready resume\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Beat the bots with an ATS-ready resume | Kaabil",
+          "description": "Beat the bots with an ATS-ready resume\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-08_kaabil-3d-story-reel/video.json"
+    },
+    "kaabil-2026-05-08-kaabil-ssmyind-story-reel-ig": {
+      "channel": "kaabil",
+      "title": "Paste any job. Get a resume that fits | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:02+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-08-kaabil-ssmyind-story-reel-ig.mp4",
+      "sha256": "b3d479fcae62ab55daca4b564115ad47110dca4249e048180d115025a23f9435",
+      "bytes": 6206318,
+      "duration_s": 23.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Paste any job. Get a resume that fits\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Paste any job. Get a resume that fits | Kaabil",
+          "description": "Paste any job. Get a resume that fits\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-08_kaabil-ssmyind-story-reel-ig/video.json"
+    },
+    "kaabil-2026-08-09-kaabil-ad-kinetic-ig": {
+      "channel": "kaabil",
+      "title": "See your resume score before you apply | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-08-09-kaabil-ad-kinetic-ig.mp4",
+      "sha256": "3a7952462e0a04e78d6420bf7947424e5ae2d0aa381334b2102e0acc1625155b",
+      "bytes": 2419318,
+      "duration_s": 17.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "See your resume score before you apply\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "See your resume score before you apply | Kaabil",
+          "description": "See your resume score before you apply\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-08-09_kaabil-ad-kinetic-ig/video.json"
+    },
+    "kaabil-2026-08-09-kaabil-ad-nodup-ig": {
+      "channel": "kaabil",
+      "title": "Add a job in one tap | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-08-09-kaabil-ad-nodup-ig.mp4",
+      "sha256": "18d283ff3ce1c630b4359dafd066b006c544f149927735e59d64862a06fe4e90",
+      "bytes": 2991121,
+      "duration_s": 10.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Add a job in one tap\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Add a job in one tap | Kaabil",
+          "description": "Add a job in one tap\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-08-09_kaabil-ad-nodup-ig/video.json"
+    },
+    "kaabil-2026-08-09-kaabil-ad-split-morph-ig": {
+      "channel": "kaabil",
+      "title": "Paste any job link, get interview answers | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-08-09-kaabil-ad-split-morph-ig.mp4",
+      "sha256": "d8ab90ca959847443c61f40946181e7564e331f4120cec85a8d731ad6d5d8d07",
+      "bytes": 3632457,
+      "duration_s": 14.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Paste any job link, get interview answers\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Paste any job link, get interview answers | Kaabil",
+          "description": "Paste any job link, get interview answers\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-08-09_kaabil-ad-split-morph-ig/video.json"
+    },
+    "kaabil-2026-08-09-kaabil-ad-story-arc-ig": {
+      "channel": "kaabil",
+      "title": "Paste the link. Get ready for the job | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-08-09-kaabil-ad-story-arc-ig.mp4",
+      "sha256": "5e95e98d5beae8ecd0cd53822aa11c858be049214cba6eff53e4d1f98bcb1361",
+      "bytes": 5142370,
+      "duration_s": 23.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Paste the link. Get ready for the job\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Paste the link. Get ready for the job | Kaabil",
+          "description": "Paste the link. Get ready for the job\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-08-09_kaabil-ad-story-arc-ig/video.json"
+    },
+    "kaabil-2026-08-09-kaabil-ad-whirlwind-ig": {
+      "channel": "kaabil",
+      "title": "AI writes your cover letter from the job | Kaabil",
+      "language": "en",
+      "created": "2026-12-26T23:20:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-08-09-kaabil-ad-whirlwind-ig.mp4",
+      "sha256": "978f942249aec06fb923c2c99032fbddf86c93da92938fb29db3c8e41a8d9179",
+      "bytes": 2845179,
+      "duration_s": 10.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "AI writes your cover letter from the job\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "AI writes your cover letter from the job | Kaabil",
+          "description": "AI writes your cover letter from the job\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-08-09_kaabil-ad-whirlwind-ig/video.json"
     },
     "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr": {
       "channel": "kaabil",
