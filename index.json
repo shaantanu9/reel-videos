@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:51:28+05:30",
+  "updated": "2026-12-26T23:51:51+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -5465,6 +5465,570 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/chat-organiser/videos/2026-12-25_chat-organiser-explainer-9x16/video.json"
     },
+    "drishan-2026-11-10-reel01-en": {
+      "channel": "drishan",
+      "title": "Your own pages, read out loud: photos, PDF or CBZ | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:26:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-reel01-en.mp4",
+      "sha256": "aec077018e8e40f1a833dfbc589071cf2ad19d167b329c831e83845a4675b261",
+      "bytes": 7803977,
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Your own pages, read out loud: photos, PDF or CBZ | Drishan",
+          "description": "Your own pages, read out loud: photos, PDF or CBZ\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_reel01-en/video.json"
+    },
+    "drishan-2026-11-10-reel02-en": {
+      "channel": "drishan",
+      "title": "From a photo of a page to a voice | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:26:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-reel02-en.mp4",
+      "sha256": "79f15fb011c909f8eea02b8b568ffb78fa587ab7e59fe79fc3c421f0a289cf41",
+      "bytes": 10461838,
+      "duration_s": 55.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "From a photo of a page to a voice | Drishan",
+          "description": "From a photo of a page to a voice\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_reel02-en/video.json"
+    },
+    "drishan-2026-11-10-series-ep1-en": {
+      "channel": "drishan",
+      "title": "I bought it. Can't read a word. Drishan, episode 1: Translate",
+      "language": "en",
+      "created": "2026-12-26T23:26:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-series-ep1-en.mp4",
+      "sha256": "04a23f71feb36d8531d238dea01b0f54cafc84eedbad5f9ae509bfafaf70c4b5",
+      "bytes": 7558379,
+      "duration_s": 38.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "I bought it. Can't read a word. Drishan, episode 1: Translate",
+          "description": "I bought it. Can't read a word. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep1-en/video.json"
+    },
+    "drishan-2026-11-10-series-ep2-en": {
+      "channel": "drishan",
+      "title": "Page 40. 2 AM. Eyes done. Drishan, episode 2: Listen",
+      "language": "en",
+      "created": "2026-12-26T23:26:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-series-ep2-en.mp4",
+      "sha256": "046b6530b176894ecaa990d97bf0e25529897fad12e1d331ef8b141a63f4de0f",
+      "bytes": 9295949,
+      "duration_s": 40.89,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Page 40. 2 AM. Eyes done. Drishan, episode 2: Listen",
+          "description": "Page 40. 2 AM. Eyes done. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep2-en/video.json"
+    },
+    "drishan-2026-11-10-series-ep3-en": {
+      "channel": "drishan",
+      "title": "Hero and villain. Same voice. Drishan, episode 3: Cast",
+      "language": "en",
+      "created": "2026-12-26T23:26:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-series-ep3-en.mp4",
+      "sha256": "e7208f58462644462c04448b7024ea76da0241b9f7af68ff42bd8337ca653d03",
+      "bytes": 7127639,
+      "duration_s": 34.22,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Hero and villain. Same voice. Drishan, episode 3: Cast",
+          "description": "Hero and villain. Same voice. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep3-en/video.json"
+    },
+    "drishan-2026-11-10-series-ep4-en": {
+      "channel": "drishan",
+      "title": "Pinch. Scroll. Lost the panel. Drishan, episode 4: Cinematic",
+      "language": "en",
+      "created": "2026-12-26T23:26:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-series-ep4-en.mp4",
+      "sha256": "df6b78a0084dc4ee1dc582f739a5d18500420677bb63611a3a97a2251a7c71ba",
+      "bytes": 8426029,
+      "duration_s": 34.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Pinch. Scroll. Lost the panel. Drishan, episode 4: Cinematic",
+          "description": "Pinch. Scroll. Lost the panel. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep4-en/video.json"
+    },
+    "drishan-2026-11-10-series-ep5-en": {
+      "channel": "drishan",
+      "title": "One panel worth sharing. Drishan, episode 5: Clips",
+      "language": "en",
+      "created": "2026-12-26T23:26:43+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-10-series-ep5-en.mp4",
+      "sha256": "898b5296f718dfdce8c33e65ec77003b737439fa68b888c71639f71827be87c2",
+      "bytes": 12759753,
+      "duration_s": 40.89,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "One panel worth sharing. Drishan, episode 5: Clips",
+          "description": "One panel worth sharing. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep5-en/video.json"
+    },
+    "drishan-2026-11-17-drishan-read-it-aloud-promo-9x16": {
+      "channel": "drishan",
+      "title": "Read It Aloud: the Drishan song",
+      "language": "en",
+      "created": "2026-12-26T23:21:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-17-drishan-read-it-aloud-promo-9x16.mp4",
+      "sha256": "7aa67be9a5a19e906baf92c63045ceffe6b6f87c5abda7d172623a9284ed53e5",
+      "bytes": 197459444,
+      "duration_s": 232.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Read It Aloud: the Drishan song",
+          "description": "A song about manga that reads itself to you.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-17_drishan-read-it-aloud-promo-9x16/video.json"
+    },
+    "drishan-2026-11-17-drishan-read-it-aloud-promo-9x16-2": {
+      "channel": "drishan",
+      "title": "Read It Aloud: the Drishan song (second mix)",
+      "language": "en",
+      "created": "2026-12-26T23:25:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-17-drishan-read-it-aloud-promo-9x16-2.mp4",
+      "sha256": "99352202ae82155c809f9b9146fde13be025fef5bee447a7f83226da97d86c64",
+      "bytes": 206442704,
+      "duration_s": 232.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Read It Aloud: the Drishan song (second mix)",
+          "description": "A song about manga that reads itself to you.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-17_drishan-read-it-aloud-promo-9x16-2/video.json"
+    },
+    "drishan-2026-11-18-drishan-twinkle-words-in-red-9x16": {
+      "channel": "drishan",
+      "title": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody",
+      "language": "en",
+      "created": "2026-12-26T23:21:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-18-drishan-twinkle-words-in-red-9x16.mp4",
+      "sha256": "f9b84c1f9522e31d08884499a668eb35bd5018ad89d4a7e731f86f6b1e1fe64f",
+      "bytes": 32417818,
+      "duration_s": 43.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody",
+          "description": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-18_drishan-twinkle-words-in-red-9x16/video.json"
+    },
+    "drishan-2026-11-27-drishan-preview-iphone": {
+      "channel": "drishan",
+      "title": "Drishan for iPhone: App Store preview",
+      "language": "en",
+      "created": "2026-12-26T23:20:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-11-27-drishan-preview-iphone.mp4",
+      "sha256": "c75b25e843e63d55d1ec6ea35ab7f0f156ffc747b25a92d0e07685b86d9ce166",
+      "bytes": 21664500,
+      "duration_s": 15.6,
+      "width": 886,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Drishan for iPhone: App Store preview",
+          "description": "Read, hear and translate comics on your iPhone.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-27_drishan-preview-iphone/video.json"
+    },
+    "drishan-2026-12-14-web-drishan-myind-ai": {
+      "channel": "drishan",
+      "title": "Open a chapter and it speaks | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-14-web-drishan-myind-ai.mp4",
+      "sha256": "3b955c5bef3257b1a3e7723be9954ff0037e0fd712c5dd6c0232aa716f0b0c55",
+      "bytes": 23048040,
+      "duration_s": 40.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Open a chapter and it speaks | Drishan",
+          "description": "Open a chapter and it speaks\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-14_web-drishan-myind-ai/video.json"
+    },
     "drishan-2026-12-25-01-late-night-eyes": {
       "channel": "drishan",
       "title": "11 p.m. One more chapter, but your eyes are done",
@@ -6937,6 +7501,100 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_ad-stop-squinting/video.json"
     },
+    "drishan-2026-12-25-drishan-ad-4x5": {
+      "channel": "drishan",
+      "title": "Hear your comics | Drishan (4:5 ad)",
+      "language": "en",
+      "created": "2026-12-26T23:20:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-drishan-ad-4x5.mp4",
+      "sha256": "ef57b249632c134de569b4907410a219808617f4a66d3de5ff009d498b7dd19d",
+      "bytes": 2710590,
+      "duration_s": 32.47,
+      "width": 1080,
+      "height": 1350,
+      "captions": {
+        "youtube": {
+          "title": "Hear your comics | Drishan (4:5 ad)",
+          "description": "Hear your comics.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-4x5/video.json"
+    },
+    "drishan-2026-12-25-drishan-ad-xmas-4x5": {
+      "channel": "drishan",
+      "title": "Christmas break and 300 unread chapters? Just listen | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:20:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-drishan-ad-xmas-4x5.mp4",
+      "sha256": "3d58fe10a84c7ec522ebe03788cadc6eec1b0852369cd5557ea9c708a84c79e0",
+      "bytes": 4072195,
+      "duration_s": 34.73,
+      "width": 1080,
+      "height": 1350,
+      "captions": {
+        "youtube": {
+          "title": "Christmas break and 300 unread chapters? Just listen | Drishan",
+          "description": "Christmas break and 300 unread chapters? Just listen\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-xmas-4x5/video.json"
+    },
     "drishan-2026-12-25-explainer-full": {
       "channel": "drishan",
       "title": "Manhwa reader for PC that reads aloud, translates and dubs | Drishan",
@@ -7028,6 +7686,382 @@
         "youtube": "scheduled"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_explainer-short/video.json"
+    },
+    "drishan-2026-12-25-learn-account": {
+      "channel": "drishan",
+      "title": "How to sign in to Drishan with an email code (no password, no card)",
+      "language": "en",
+      "created": "2026-12-26T23:22:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-account.mp4",
+      "sha256": "8b217516c651d4f1df89c7ba59b8663ec03fa0dc6b0d601e674f6a9f6468c2c3",
+      "bytes": 815783,
+      "duration_s": 23.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How to sign in to Drishan with an email code (no password, no card)",
+          "description": "How to sign in to Drishan with an email code (no password, no card)\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-account/video.json"
+    },
+    "drishan-2026-12-25-learn-cinematic": {
+      "channel": "drishan",
+      "title": "Watch a webtoon like a motion manga: cinematic view | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-cinematic.mp4",
+      "sha256": "8d24649f65818bd36ff0c6073bfb551d3af90df546cc1a9fed46b7c80d04423a",
+      "bytes": 2628603,
+      "duration_s": 23.84,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Watch a webtoon like a motion manga: cinematic view | Drishan",
+          "description": "Watch a webtoon like a motion manga: cinematic view\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-cinematic/video.json"
+    },
+    "drishan-2026-12-25-learn-getting-started": {
+      "channel": "drishan",
+      "title": "How to read manga and manhwa aloud in Chrome | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-getting-started.mp4",
+      "sha256": "0c607835559e941a6251e27bf5b1773bf06c288e32da4230cc5690a9f9c9f508",
+      "bytes": 3738065,
+      "duration_s": 34.78,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How to read manga and manhwa aloud in Chrome | Drishan",
+          "description": "How to read manga and manhwa aloud in Chrome\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-getting-started/video.json"
+    },
+    "drishan-2026-12-25-learn-plans": {
+      "channel": "drishan",
+      "title": "Drishan free vs Plus: manhwa reader plans explained",
+      "language": "en",
+      "created": "2026-12-26T23:22:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-plans.mp4",
+      "sha256": "75dad1334f20e810b7ad3d267051e1a0b4b0bd32150087cae1443d888ea3e1b1",
+      "bytes": 1153884,
+      "duration_s": 34.42,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Drishan free vs Plus: manhwa reader plans explained",
+          "description": "Drishan free vs Plus: manhwa reader plans explained\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-plans/video.json"
+    },
+    "drishan-2026-12-25-learn-setup": {
+      "channel": "drishan",
+      "title": "How to set up Drishan in Chrome, step by step",
+      "language": "en",
+      "created": "2026-12-26T23:22:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-setup.mp4",
+      "sha256": "de9a1e0f0a15b18f257116dcc01fc2c68d7c97e587cedc351a78f292b3a79364",
+      "bytes": 8662846,
+      "duration_s": 184.63,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "How to set up Drishan in Chrome, step by step",
+          "description": "How to set up Drishan in Chrome, step by step\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-setup/video.json"
+    },
+    "drishan-2026-12-25-learn-translate": {
+      "channel": "drishan",
+      "title": "Manga translator extension that reads aloud, in your language | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-translate.mp4",
+      "sha256": "52eaaa3611c81f7cdd8165b76bf05ebcf6d4eddb5723b911fb37580392d0ed3e",
+      "bytes": 1010272,
+      "duration_s": 25.94,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Manga translator extension that reads aloud, in your language | Drishan",
+          "description": "Manga translator extension that reads aloud, in your language\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-translate/video.json"
+    },
+    "drishan-2026-12-25-learn-video-dub": {
+      "channel": "drishan",
+      "title": "YouTube dubbing Chrome extension: hear the subtitles spoken | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-video-dub.mp4",
+      "sha256": "878c097693e56302eeaf16fc80b7dc32e0ea2e2dacf96db1f3c420f1bfc1fb5a",
+      "bytes": 1315070,
+      "duration_s": 21.06,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "YouTube dubbing Chrome extension: hear the subtitles spoken | Drishan",
+          "description": "YouTube dubbing Chrome extension: hear the subtitles spoken\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-video-dub/video.json"
+    },
+    "drishan-2026-12-25-learn-voices": {
+      "channel": "drishan",
+      "title": "AI voices for manga: a different voice per character | Drishan",
+      "language": "en",
+      "created": "2026-12-26T23:22:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-learn-voices.mp4",
+      "sha256": "dda9c96dd6e46850e8b44f9673063bc220cec7df5d87911782adb28b3f047305",
+      "bytes": 3102599,
+      "duration_s": 32.86,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "AI voices for manga: a different voice per character | Drishan",
+          "description": "AI voices for manga: a different voice per character\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-voices/video.json"
     },
     "drishan-2026-12-25-pain-know-the-word": {
       "channel": "drishan",
