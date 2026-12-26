@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:08:38+05:30",
+  "updated": "2026-12-27T00:09:12+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -26257,6 +26257,159 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-16_myind-appstore-preview-886x1920/video.json"
+    },
+    "openreply-2026-12-14-gh-openreply": {
+      "channel": "openreply",
+      "title": "An open-source app that drafts on-brand replies | OpenReply",
+      "language": "en",
+      "created": "2026-12-26T23:22:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/openreply/openreply-2026-12-14-gh-openreply.mp4",
+      "sha256": "976fa40f4c983f01b1db8c9ac2c03e8971b9bdeb8d6f4d7bfc67301761dc9163",
+      "bytes": 21006725,
+      "duration_s": 38.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "An open-source app that drafts on-brand replies | OpenReply",
+          "description": "An open-source app that drafts on-brand replies\n\n#opensource"
+        }
+      },
+      "hashtags": [
+        "#opensource"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/openreply/videos/2026-12-14_gh-openreply/video.json"
+    },
+    "openreply-2026-12-14-st-openreply": {
+      "channel": "openreply",
+      "title": "120 tools for your AI agent, open source | OpenReply",
+      "language": "en",
+      "created": "2026-12-26T23:22:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/openreply/openreply-2026-12-14-st-openreply.mp4",
+      "sha256": "3ca1e379b1c2bf9b3914aed1217901b0c1eb19d9c54e2cd63a8509bb8f24da8b",
+      "bytes": 21171709,
+      "duration_s": 38.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "120 tools for your AI agent, open source | OpenReply",
+          "description": "120 tools for your AI agent, open source\n\n#opensource"
+        }
+      },
+      "hashtags": [
+        "#opensource"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/openreply/videos/2026-12-14_st-openreply/video.json"
+    },
+    "openreply-2026-12-14-web-openreply-myind-ai": {
+      "channel": "openreply",
+      "title": "Replies in your brand's voice, risky drafts flagged | OpenReply",
+      "language": "en",
+      "created": "2026-12-26T23:22:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/openreply/openreply-2026-12-14-web-openreply-myind-ai.mp4",
+      "sha256": "b7f43b170732f12b83894d975fdf89e61a0c4e4a108c61baa5c8ccf9be5c2474",
+      "bytes": 21041655,
+      "duration_s": 40.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Replies in your brand's voice, risky drafts flagged | OpenReply",
+          "description": "Replies in your brand's voice, risky drafts flagged\n\n#opensource"
+        }
+      },
+      "hashtags": [
+        "#opensource"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/openreply/videos/2026-12-14_web-openreply-myind-ai/video.json"
     },
     "vyblyst-2026-12-18-39-topic-drishan-myind-ai-en": {
       "channel": "vyblyst",
