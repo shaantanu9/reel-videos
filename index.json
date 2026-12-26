@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:34:31+05:30",
+  "updated": "2026-12-27T00:36:40+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -27350,6 +27350,2406 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-16_myind-appstore-preview-886x1920/video.json"
+    },
+    "myind-2026-12-24-myind-mac-archives-tall": {
+      "channel": "myind",
+      "title": "Look inside a zip without unpacking it",
+      "language": "en",
+      "created": "2026-12-27T00:30:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-archives-tall.mp4",
+      "sha256": "ba28f579f88cca897c9c84d8a916b6f69c4cc94d39365b04eadbb2507d8786fe",
+      "bytes": 4962026,
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Look inside a zip without unpacking it",
+          "description": "You unzip a file to look inside. Now you have two of everything.\nLook inside. Leave it packed.\nOpens zip, 7z, rar, tar and others.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-archives-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-archives-wide": {
+      "channel": "myind",
+      "title": "Look inside a zip without unpacking it",
+      "language": "en",
+      "created": "2026-12-27T00:30:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-archives-wide.mp4",
+      "sha256": "d66874d7b8bbbd46b618dabefe2c852607f1cff4aca85771c9dfb672cc7b5328",
+      "bytes": 5182281,
+      "duration_s": 33.4,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Look inside a zip without unpacking it",
+          "description": "You unzip a file to look inside. Now you have two of everything.\nLook inside. Leave it packed.\nOpens zip, 7z, rar, tar and others.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-archives-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-ask-learn": {
+      "channel": "myind",
+      "title": "Ask your files a question, and get the answer",
+      "language": "en",
+      "created": "2026-12-27T00:31:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-ask-learn.mp4",
+      "sha256": "c9e3f072b34dd394a3352d0aa5ed2d61e4820d668db859c423602046cde85ebe",
+      "bytes": 3392055,
+      "duration_s": 31.03,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Ask your files a question, and get the answer",
+          "description": "How much was the deposit? It's in a file. Somewhere. You have opened nine of them. One was a soup recipe.\n\nMyind reads your files, so you can just ask.\n1. Ask the way you would ask a friend.\n2. The answer comes from your own file, and names it.\n3. Ask the next thing. The flight leaves at seven forty.\n\nWorks on this Mac without an AI key.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-ask-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-backup-tall": {
+      "channel": "myind",
+      "title": "Back up your Mac folders to your own GitHub",
+      "language": "en",
+      "created": "2026-12-27T00:30:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-backup-tall.mp4",
+      "sha256": "a807bd66b900cd96885d6d8fe67c627f2b17acd4ca86cfe5d50ab68293bfc9e7",
+      "bytes": 5104838,
+      "duration_s": 33.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Back up your Mac folders to your own GitHub",
+          "description": "Your Mac makes a new sound. It is not a good sound.\nThe best time was yesterday.\nNeeds a GitHub account. Key and password files never go up.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-backup-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-backup-wide": {
+      "channel": "myind",
+      "title": "Back up your Mac folders to your own GitHub",
+      "language": "en",
+      "created": "2026-12-27T00:30:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-backup-wide.mp4",
+      "sha256": "fb7bd87a06cf6a584a23263a215c27a1db407a3e15ec61e57b992d1e3c403ff2",
+      "bytes": 5341118,
+      "duration_s": 33.67,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Back up your Mac folders to your own GitHub",
+          "description": "Your Mac makes a new sound. It is not a good sound.\nThe best time was yesterday.\nNeeds a GitHub account. Key and password files never go up.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-backup-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-check-tall": {
+      "channel": "myind",
+      "title": "Is your backup complete? Count it",
+      "language": "en",
+      "created": "2026-12-27T00:30:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-check-tall.mp4",
+      "sha256": "a53820afaeb1e74bd563d6381d3c9646a846f2eedf4af92eccba4aa511a23540",
+      "bytes": 4753162,
+      "duration_s": 32.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is your backup complete? Count it",
+          "description": "The backup says done. Done with what, exactly?\nTrust it. Then count it.\nCounts what is in your own backup on GitHub.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-check-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-check-wide": {
+      "channel": "myind",
+      "title": "Is your backup complete? Count it",
+      "language": "en",
+      "created": "2026-12-27T00:30:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-check-wide.mp4",
+      "sha256": "1f4a240c103c2168c825fd06945f146dcb47504117941bce4da81beffc41d36c",
+      "bytes": 4819469,
+      "duration_s": 32.7,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Is your backup complete? Count it",
+          "description": "The backup says done. Done with what, exactly?\nTrust it. Then count it.\nCounts what is in your own backup on GitHub.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-check-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-freeup-learn": {
+      "channel": "myind",
+      "title": "Disk full? Find the copies and keep one of each",
+      "language": "en",
+      "created": "2026-12-27T00:31:02+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-freeup-learn.mp4",
+      "sha256": "a57e919d27546f7656cb4a844ea735844d859e8554ce0fc19f91f25f1d5c34ab",
+      "bytes": 3913718,
+      "duration_s": 30.53,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Disk full? Find the copies and keep one of each",
+          "description": "Your disk is full. In the middle of something important. So you delete one photo. That should do it.\n\nMyind finds what can go, and keeps one of each copy.\n1. Open Clean up. It has already sorted what it found.\n2. Look at the copies. One of each is kept.\n3. Or go one by one. Left for the Trash, right to keep.\n\nWhat you delete goes to the Trash first.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-freeup-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-git-tall": {
+      "channel": "myind",
+      "title": "See your Git branch and changes in the file manager",
+      "language": "en",
+      "created": "2026-12-27T00:30:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-git-tall.mp4",
+      "sha256": "4e012173a8d5d359e19bba6fa62b44e8ee81af24b97b6511ea11d32a24f10a81",
+      "bytes": 3938913,
+      "duration_s": 31.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "See your Git branch and changes in the file manager",
+          "description": "Did you commit that change? You are fairly sure.\nSee it before you forget it.\nNeeds Git on your Mac. The Git status column is one of the columns you can switch on.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-git-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-git-wide": {
+      "channel": "myind",
+      "title": "See your Git branch and changes in the file manager",
+      "language": "en",
+      "created": "2026-12-27T00:30:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-git-wide.mp4",
+      "sha256": "df52529595786ff01530eae1f7bcdb827a7473d0730b676fe61aefee9f233a2b",
+      "bytes": 3986591,
+      "duration_s": 31.53,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "See your Git branch and changes in the file manager",
+          "description": "Did you commit that change? You are fairly sure.\nSee it before you forget it.\nNeeds Git on your Mac. The Git status column is one of the columns you can switch on.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-git-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-history-learn": {
+      "channel": "myind",
+      "title": "You tidied up. Now you can't find anything",
+      "language": "en",
+      "created": "2026-12-27T00:31:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-history-learn.mp4",
+      "sha256": "0dc90f778a026c526be91149153d707d703683ec0fbd35175f7c569aece1fd4e",
+      "bytes": 3001014,
+      "duration_s": 29.4,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "You tidied up. Now you can't find anything",
+          "description": "You tidied up on Sunday. It felt amazing. It's Monday. You can't find a single thing.\n\nMyind writes down what it moves, and can undo it.\n1. Open History. Everything Myind moved is listed there.\n2. Press undo. It asks once more.\n3. The files are back where they were.\n\nUndo covers the changes Myind made.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-history-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-intro-learn": {
+      "channel": "myind",
+      "title": "A file manager that has read your files",
+      "language": "en",
+      "created": "2026-12-27T00:31:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-intro-learn.mp4",
+      "sha256": "062d7dc13f19e7e37dcb4f12f84fb695a5bf551dd47636378870e5a167541cde",
+      "bytes": 3789849,
+      "duration_s": 29.07,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "A file manager that has read your files",
+          "description": "Eleven thousand files. You know where four of them are. And one of those is the wrong version.\n\nMyind is a file manager that has read your files.\n1. Ask it a question. The answer comes from your own files.\n2. It sorts the loose ones. Nothing moves until you say so.\n3. Changed your mind? Undo puts them back.\n\nReads the folders you choose, on this Mac. Sorting and undo cover the changes Myind makes.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-intro-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-kits-tall": {
+      "channel": "myind",
+      "title": "They need your papers by five. Here they are",
+      "language": "en",
+      "created": "2026-12-27T00:30:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-kits-tall.mp4",
+      "sha256": "157f3e68d97b8cb15643db6f9c4fd3903ef0aa13abd1e1c4013e2a4cbb71a00e",
+      "bytes": 5095057,
+      "duration_s": 33.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "They need your papers by five. Here they are",
+          "description": "They need your papers by five. All of them.\nBe ready before they ask.\nPapers are found by their names and words. You confirm each one.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-kits-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-kits-wide": {
+      "channel": "myind",
+      "title": "They need your papers by five. Here they are",
+      "language": "en",
+      "created": "2026-12-27T00:30:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-kits-wide.mp4",
+      "sha256": "c0312fd3ef5bc3b9902aecf1990c0e6375a9a79c4b3518b979743b6a1a3d3902",
+      "bytes": 5158701,
+      "duration_s": 33.57,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "They need your papers by five. Here they are",
+          "description": "They need your papers by five. All of them.\nBe ready before they ask.\nPapers are found by their names and words. You confirm each one.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-kits-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-library-tall": {
+      "channel": "myind",
+      "title": "Forty saved links? Keep what they said instead",
+      "language": "en",
+      "created": "2026-12-27T00:30:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-library-tall.mp4",
+      "sha256": "4a03cde0f5f601a1de70eaa1631340eb64a4c218d5630b7e62a4aeab8f57a9a7",
+      "bytes": 5380092,
+      "duration_s": 32.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Forty saved links? Keep what they said instead",
+          "description": "You saved forty articles to read later.\nSaved is not the same as learned.\nReading a page for its points uses the AI you set up. The points stay on your Mac.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-library-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-library-wide": {
+      "channel": "myind",
+      "title": "Forty saved links? Keep what they said instead",
+      "language": "en",
+      "created": "2026-12-27T00:30:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-library-wide.mp4",
+      "sha256": "712899325f735f274a8cb971a41dcf226c8accd10a3081b21afd77bfa89abef2",
+      "bytes": 5509664,
+      "duration_s": 32.4,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Forty saved links? Keep what they said instead",
+          "description": "You saved forty articles to read later.\nSaved is not the same as learned.\nReading a page for its points uses the AI you set up. The points stay on your Mac.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-library-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-memories-tall": {
+      "channel": "myind",
+      "title": "What did you photograph on this day last year?",
+      "language": "en",
+      "created": "2026-12-27T00:30:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-memories-tall.mp4",
+      "sha256": "7f9697ed47cee3739d20fc4ebee5066d755094e17bdffa0ecdc8446f10be31bc",
+      "bytes": 4250923,
+      "duration_s": 31.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did you photograph on this day last year?",
+          "description": "You took twelve photos of that sunset.\nYou took them to look at them.\nMade from the photos and videos on your Mac. Nothing leaves it.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-memories-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-memories-wide": {
+      "channel": "myind",
+      "title": "What did you photograph on this day last year?",
+      "language": "en",
+      "created": "2026-12-27T00:30:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-memories-wide.mp4",
+      "sha256": "ed89ddebb477a6897fe7f0c61feb00c418fdbba91a9a9aa643c75b81212dc543",
+      "bytes": 4193821,
+      "duration_s": 31.8,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "What did you photograph on this day last year?",
+          "description": "You took twelve photos of that sunset.\nYou took them to look at them.\nMade from the photos and videos on your Mac. Nothing leaves it.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-memories-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-menu-tall": {
+      "channel": "myind",
+      "title": "Turn, zip and shrink a photo with a right-click",
+      "language": "en",
+      "created": "2026-12-27T00:30:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-menu-tall.mp4",
+      "sha256": "2bf8adade64a5a9d1f55c2c54d111b99a627d128c37c8d56fc9f96687f4f1c70",
+      "bytes": 6047228,
+      "duration_s": 32.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Turn, zip and shrink a photo with a right-click",
+          "description": "Turn the photo. Zip it. Make it smaller.\nThe tool is where the file is.\nWhat the menu offers depends on the kind of file.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-menu-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-menu-wide": {
+      "channel": "myind",
+      "title": "Turn, zip and shrink a photo with a right-click",
+      "language": "en",
+      "created": "2026-12-27T00:30:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-menu-wide.mp4",
+      "sha256": "9431f152a3115a5d6f16eb1339515b14b7fe9062023bc76f82e92275bba67424",
+      "bytes": 6146902,
+      "duration_s": 32.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Turn, zip and shrink a photo with a right-click",
+          "description": "Turn the photo. Zip it. Make it smaller.\nThe tool is where the file is.\nWhat the menu offers depends on the kind of file.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-menu-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-palette-tall": {
+      "channel": "myind",
+      "title": "Forget the menus: press Command K",
+      "language": "en",
+      "created": "2026-12-27T00:30:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-palette-tall.mp4",
+      "sha256": "219d965fd85633c07de05f5f0408b7964644116af383ba7cac11843ba42d6863",
+      "bytes": 4743979,
+      "duration_s": 33.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Forget the menus: press Command K",
+          "description": "You know the button exists. You used it last month.\nStop looking for the button.\nCommand K finds commands, pages, folders and paths.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-palette-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-palette-wide": {
+      "channel": "myind",
+      "title": "Forget the menus: press Command K",
+      "language": "en",
+      "created": "2026-12-27T00:30:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-palette-wide.mp4",
+      "sha256": "c8cf5be9aa00c4bb0f4b523e519137abab5f971ad60411c72e8efc1474448509",
+      "bytes": 5018365,
+      "duration_s": 33.67,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Forget the menus: press Command K",
+          "description": "You know the button exists. You used it last month.\nStop looking for the button.\nCommand K finds commands, pages, folders and paths.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-palette-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-panes-tall": {
+      "channel": "myind",
+      "title": "Move files between two folders without dragging across the screen",
+      "language": "en",
+      "created": "2026-12-27T00:30:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-panes-tall.mp4",
+      "sha256": "477ac1b94bc92338e21f582a132d54112e937822f79793adabba4d5d67fa01d0",
+      "bytes": 5018987,
+      "duration_s": 33.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Move files between two folders without dragging across the screen",
+          "description": "You drag a file across the screen. Your finger slips.\nFrom here to there, and you see both.\nAny two folders can be open side by side.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-panes-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-panes-wide": {
+      "channel": "myind",
+      "title": "Move files between two folders without dragging across the screen",
+      "language": "en",
+      "created": "2026-12-27T00:30:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-panes-wide.mp4",
+      "sha256": "9c100246b69a6c9e672591845fce7ce0aab3856d05377563eb231db56276a572",
+      "bytes": 5465083,
+      "duration_s": 33.67,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Move files between two folders without dragging across the screen",
+          "description": "You drag a file across the screen. Your finger slips.\nFrom here to there, and you see both.\nAny two folders can be open side by side.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-panes-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-preview-tall": {
+      "channel": "myind",
+      "title": "Look at a file without opening it",
+      "language": "en",
+      "created": "2026-12-27T00:30:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-preview-tall.mp4",
+      "sha256": "00adbeb7de6b2ded07a1784124d5f0c83235680b250292b335e01c82b9cc42c7",
+      "bytes": 5721475,
+      "duration_s": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Look at a file without opening it",
+          "description": "Open the file. Wrong one. Close it. Open the next.\nLook first. Open later, or never.\nShows pictures, documents and other files macOS can preview.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-preview-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-preview-wide": {
+      "channel": "myind",
+      "title": "Look at a file without opening it",
+      "language": "en",
+      "created": "2026-12-27T00:30:43+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-preview-wide.mp4",
+      "sha256": "2b7959aaea709ce046753a2ce60d84b7bc946585d0d6400d45a14b3991270a10",
+      "bytes": 6013197,
+      "duration_s": 33.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Look at a file without opening it",
+          "description": "Open the file. Wrong one. Close it. Open the next.\nLook first. Open later, or never.\nShows pictures, documents and other files macOS can preview.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-preview-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-privacy-learn": {
+      "channel": "myind",
+      "title": "Who else reads your files?",
+      "language": "en",
+      "created": "2026-12-27T00:31:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-privacy-learn.mp4",
+      "sha256": "9d5764872966f55159ce9cd940dfe922415b8f9d766aa6ba778562265191c3a3",
+      "bytes": 3864884,
+      "duration_s": 29.93,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Who else reads your files?",
+          "description": "An app wants to read your files. All of them. Even that folder. The one called do not open.\n\nMyind reads only the folders you choose.\n1. They are listed here. Add one, or take one away.\n2. Your Mac writes the answers. An AI company needs your key first.\n3. One page shows what Myind keeps, and how much.\n\nOn a Mac with Apple Intelligence, answers are written on it. Files are read on this Mac. Questions go to an AI company only with your own key, after you allow it.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-privacy-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-props-tall": {
+      "channel": "myind",
+      "title": "Are two files really the same? Check the fingerprint",
+      "language": "en",
+      "created": "2026-12-27T00:30:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-props-tall.mp4",
+      "sha256": "bc10f7f77c4f447aa8ec179e99e5d71848b44ee52241ccb7fd56a166a9daad6e",
+      "bytes": 5535127,
+      "duration_s": 33.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Are two files really the same? Check the fingerprint",
+          "description": "Two files. Same name. Same size. Are they the same?\nDo not squint. Compare.\nProperties, Hashes: MD5, SHA-1, SHA-256, SHA-384, SHA-512 and CRC32. Paste a hash to compare.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-props-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-props-wide": {
+      "channel": "myind",
+      "title": "Are two files really the same? Check the fingerprint",
+      "language": "en",
+      "created": "2026-12-27T00:30:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-props-wide.mp4",
+      "sha256": "68729313b14b2b1b34a4b13b088e79ecdb03b5392ba4046ce3abcf30702abd91",
+      "bytes": 5857399,
+      "duration_s": 33.2,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Are two files really the same? Check the fingerprint",
+          "description": "Two files. Same name. Same size. Are they the same?\nDo not squint. Compare.\nProperties, Hashes: MD5, SHA-1, SHA-256, SHA-384, SHA-512 and CRC32. Paste a hash to compare.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-props-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-search-tall": {
+      "channel": "myind",
+      "title": "Find a file in a full folder while you type",
+      "language": "en",
+      "created": "2026-12-27T00:30:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-search-tall.mp4",
+      "sha256": "0569125aedd73f51aeecdc0dab45d770b8bcdc89e60292f9ee7685db69556f2c",
+      "bytes": 4558618,
+      "duration_s": 34.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Find a file in a full folder while you type",
+          "description": "It is in Downloads. That narrows it down to everything.\nType less. Find it anyway.\nThe search shows the matches in the folder you have open.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-search-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-search-wide": {
+      "channel": "myind",
+      "title": "Find a file in a full folder while you type",
+      "language": "en",
+      "created": "2026-12-27T00:30:48+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-search-wide.mp4",
+      "sha256": "b9591754abb1d9dfd1209cd116eda8e79259806e6b67c5d0d0002462a7a54a59",
+      "bytes": 4789386,
+      "duration_s": 34.2,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Find a file in a full folder while you type",
+          "description": "It is in Downloads. That narrows it down to everything.\nType less. Find it anyway.\nThe search shows the matches in the folder you have open.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-search-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-shelf-tall": {
+      "channel": "myind",
+      "title": "Collect files from many folders, then drop them once",
+      "language": "en",
+      "created": "2026-12-27T00:30:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-shelf-tall.mp4",
+      "sha256": "35e803ca5fe41deab876b734b59cd28ef4fc40424c77933d2e289a480bd62a5c",
+      "bytes": 4813719,
+      "duration_s": 35.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Collect files from many folders, then drop them once",
+          "description": "One file here, one there, and both belong somewhere else.\nCollect first. Drop once.\nThe shelf keeps the place of each file until you copy or move it.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-shelf-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-shelf-wide": {
+      "channel": "myind",
+      "title": "Collect files from many folders, then drop them once",
+      "language": "en",
+      "created": "2026-12-27T00:30:50+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-shelf-wide.mp4",
+      "sha256": "7f12be83407beca226bd305dd6beaa7343b97efa6b30cdd5c9ed62d44ebe773b",
+      "bytes": 4826942,
+      "duration_s": 35.93,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Collect files from many folders, then drop them once",
+          "description": "One file here, one there, and both belong somewhere else.\nCollect first. Drop once.\nThe shelf keeps the place of each file until you copy or move it.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-shelf-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-sort-learn": {
+      "channel": "myind",
+      "title": "Your Downloads folder, sorted before the meeting",
+      "language": "en",
+      "created": "2026-12-27T00:31:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-sort-learn.mp4",
+      "sha256": "c37bbb05cfa5c69a854606ba7810097810856c4e86e3a5f7c218a82bf050fae2",
+      "bytes": 3543774,
+      "duration_s": 29.87,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Your Downloads folder, sorted before the meeting",
+          "description": "You share your screen. And you open Downloads. Invoice. Invoice, copy. Installer. Everyone saw it.\n\nMyind suggests a folder for each loose file.\n1. Pick the messy folder. The suggestions are ready.\n2. See where each file would go. Nothing has moved yet.\n3. Press apply. Everything you ticked has a folder.\n\nMoves only what you tick, after asking once more. Undo is in History.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-sort-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-space-learn": {
+      "channel": "myind",
+      "title": "Disk almost full. Full of what?",
+      "language": "en",
+      "created": "2026-12-27T00:31:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-space-learn.mp4",
+      "sha256": "b6ef55d70c2b7beda1ddc05bfa126495ab635586da6416949990c035f3dde422",
+      "bytes": 3595571,
+      "duration_s": 30.23,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Disk almost full. Full of what?",
+          "description": "Your Mac says the disk is almost full. Full of what? You own forty photos and a recipe for soup.\n\nMyind shows what takes the space, and what is safe to free.\n1. Open What to free. The safe things come first.\n2. Some of it comes back by itself, if it's ever needed.\n3. Your own files are listed apart. You check those first.\n\nShows what can be freed, sorted by how safe it is.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-space-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-start-learn": {
+      "channel": "myind",
+      "title": "The file is called scan_0042. Find it anyway",
+      "language": "en",
+      "created": "2026-12-27T00:31:06+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-start-learn.mp4",
+      "sha256": "feaf0a287c54cf23b78fceb80929f920baab736ad8ae308eab1262ff1b9dd27b",
+      "bytes": 3329363,
+      "duration_s": 30.23,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "The file is called scan_0042. Find it anyway",
+          "description": "You search for the warranty. No results. Of course. Past you called it scan_0042.\n\nMyind finds files by what they say.\n1. Choose the folders it may read. It reads only those.\n2. Ask for what you need, in your own words.\n3. There it is. And the file stays where you left it.\n\nReads the text in your documents, in the folders you choose. The first reading takes a while.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-start-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-swipe-tall": {
+      "channel": "myind",
+      "title": "Clean up your files one swipe at a time",
+      "language": "en",
+      "created": "2026-12-27T00:30:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-swipe-tall.mp4",
+      "sha256": "9c6e9dde98a6b2a3baac74742c1e1a1d8cc3221223a40b1c1f86f8cedbb97490",
+      "bytes": 4726015,
+      "duration_s": 31.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Clean up your files one swipe at a time",
+          "description": "Clean up your files, they said. All of them, they meant.\nOne file. One decision.\nNothing moves until you press Move to Trash. The Trash can give files back.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-swipe-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-swipe-wide": {
+      "channel": "myind",
+      "title": "Clean up your files one swipe at a time",
+      "language": "en",
+      "created": "2026-12-27T00:30:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-swipe-wide.mp4",
+      "sha256": "a65a211437a856b2e1bf4f9df834137d02d61c989ef7d0e75e15f261c6b9e4eb",
+      "bytes": 4504976,
+      "duration_s": 31.47,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Clean up your files one swipe at a time",
+          "description": "Clean up your files, they said. All of them, they meant.\nOne file. One decision.\nNothing moves until you press Move to Trash. The Trash can give files back.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-swipe-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-tabs-tall": {
+      "channel": "myind",
+      "title": "Nine folder windows? Use tabs instead",
+      "language": "en",
+      "created": "2026-12-27T00:30:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-tabs-tall.mp4",
+      "sha256": "1c6ab586551e4dc25ba2378c8420ebfa832bd2bca0afa47b01a47b705fcc7085",
+      "bytes": 5778305,
+      "duration_s": 34.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Nine folder windows? Use tabs instead",
+          "description": "You open one folder. Then another. Now you have nine windows.\nOne window. Many folders.\nClosed tabs can be brought back while Myind is open.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-tabs-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-tabs-wide": {
+      "channel": "myind",
+      "title": "Nine folder windows? Use tabs instead",
+      "language": "en",
+      "created": "2026-12-27T00:30:54+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-tabs-wide.mp4",
+      "sha256": "cb20b3fc5bbb5a445d8b700cde7bb80c4d13b619cf8d3091e00658f3fa9a07dd",
+      "bytes": 5923396,
+      "duration_s": 34.77,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Nine folder windows? Use tabs instead",
+          "description": "You open one folder. Then another. Now you have nine windows.\nOne window. Many folders.\nClosed tabs can be brought back while Myind is open.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-tabs-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-tags-tall": {
+      "channel": "myind",
+      "title": "Which bill is paid? Give it a colour",
+      "language": "en",
+      "created": "2026-12-27T00:30:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-tags-tall.mp4",
+      "sha256": "7384b963d95696cc39d77b06bea79cd3ebf362aa2638839e115761abb2d790d6",
+      "bytes": 5139266,
+      "duration_s": 32.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Which bill is paid? Give it a colour",
+          "description": "You told yourself you would remember which bill is paid.\nLet the file remember it.\nThese are macOS tags, the ones Finder shows. The Tags column is one of the columns you can switch on.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-tags-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-tags-wide": {
+      "channel": "myind",
+      "title": "Which bill is paid? Give it a colour",
+      "language": "en",
+      "created": "2026-12-27T00:30:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-tags-wide.mp4",
+      "sha256": "558f6d59511c4eb93e21c4f4f93103f350ef13eeb49a16e75058015de52cfc79",
+      "bytes": 5305909,
+      "duration_s": 32.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Which bill is paid? Give it a colour",
+          "description": "You told yourself you would remember which bill is paid.\nLet the file remember it.\nThese are macOS tags, the ones Finder shows. The Tags column is one of the columns you can switch on.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-tags-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-terminal-tall": {
+      "channel": "myind",
+      "title": "Ask your files a question from the Terminal",
+      "language": "en",
+      "created": "2026-12-27T00:30:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-terminal-tall.mp4",
+      "sha256": "fad46553d1db848ddd56e524642055c0fd77fb8fcff14b88b6c4aadcb76e999e",
+      "bytes": 2987130,
+      "duration_s": 32.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Ask your files a question from the Terminal",
+          "description": "You are in the Terminal. The answer is in a file.\nHands on the keys. Answers on the screen.\nThe myind command comes with Myind for Mac from the website, not the App Store one.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-terminal-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-terminal-wide": {
+      "channel": "myind",
+      "title": "Ask your files a question from the Terminal",
+      "language": "en",
+      "created": "2026-12-27T00:30:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-terminal-wide.mp4",
+      "sha256": "02a1b1792d52945017cbe849470030d13a1dfc3caddee1d7c08421dd1469b1e9",
+      "bytes": 3034500,
+      "duration_s": 32.27,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Ask your files a question from the Terminal",
+          "description": "You are in the Terminal. The answer is in a file.\nHands on the keys. Answers on the screen.\nThe myind command comes with Myind for Mac from the website, not the App Store one.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-terminal-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-tour-learn": {
+      "channel": "myind",
+      "title": "Myind for Mac, the full tour: ask, clean up, sort, undo",
+      "language": "en",
+      "created": "2026-12-27T00:31:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-tour-learn.mp4",
+      "sha256": "4750b26535932c973e9e3ef0a753cedcac7c634de70332d58ead64a7d642dad6",
+      "bytes": 17301239,
+      "duration_s": 202.62,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Myind for Mac, the full tour: ask, clean up, sort, undo",
+          "description": "Eight small problems with files, and what Myind does about each.\n\n0:00 What Myind does\n0:23 Find a file by what it says\n0:48 Ask your files a question\n1:13 Free up space\n1:39 Sort a messy folder\n2:03 Undo a tidy-up\n2:27 See what fills your Mac\n2:52 Who reads your files\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-tour-learn/video.json"
+    },
+    "myind-2026-12-24-myind-mac-usage-wide": {
+      "channel": "myind",
+      "title": "What is filling your Mac? See it as a map",
+      "language": "en",
+      "created": "2026-12-27T00:30:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-usage-wide.mp4",
+      "sha256": "ba533e8c67fcd7155385d6c088413d6ae92f06d1d32c3e0bd2ad21f6721d2cd6",
+      "bytes": 4360808,
+      "duration_s": 31.53,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "What is filling your Mac? See it as a map",
+          "description": "Your Mac is full. You deleted two photos to help.\nLook for the big square.\nDisk usage works on any folder or disk you pick.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-usage-wide/video.json"
+    },
+    "myind-2026-12-24-myind-mac-views-tall": {
+      "channel": "myind",
+      "title": "Which photo is it? See the folder as pictures",
+      "language": "en",
+      "created": "2026-12-27T00:31:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-views-tall.mp4",
+      "sha256": "0e3e5623b0366e5780dd307fb8dd3fa71dbf84e21209af72ff28f4f276303edc",
+      "bytes": 4203972,
+      "duration_s": 35.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Which photo is it? See the folder as pictures",
+          "description": "Which photo is it? They are all called IMG something.\nSame folder. Better look.\nList, tiles, cards, columns and more, for every folder.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-views-tall/video.json"
+    },
+    "myind-2026-12-24-myind-mac-views-wide": {
+      "channel": "myind",
+      "title": "Which photo is it? See the folder as pictures",
+      "language": "en",
+      "created": "2026-12-27T00:31:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-24-myind-mac-views-wide.mp4",
+      "sha256": "59f6761314fc6b3fb7cddc0fbb74cef449c9fa57cb762c6c1f55d709af17d33a",
+      "bytes": 4554318,
+      "duration_s": 35.23,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Which photo is it? See the folder as pictures",
+          "description": "Which photo is it? They are all called IMG something.\nSame folder. Better look.\nList, tiles, cards, columns and more, for every folder.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+        }
+      },
+      "hashtags": [
+        "#myind",
+        "#mac"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://apps.apple.com/app/id6829611989"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-views-wide/video.json"
     },
     "openreply-2026-12-14-gh-openreply": {
       "channel": "openreply",
