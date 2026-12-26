@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:33:21+05:30",
+  "updated": "2026-12-27T00:33:57+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -14041,6 +14041,61 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp01-dispatch-chaos-en/video.json"
     },
+    "droppe-2026-10-27-pp02-clear-owner-mr-cta2": {
+      "channel": "droppe",
+      "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:31:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-27-pp02-clear-owner-mr-cta2.mp4",
+      "sha256": "b1f45c7acb9dd94084682d79be0d7fdb88cd7f47e8651a337c397d8cb1782f48",
+      "bytes": 4715632,
+      "duration_s": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+          "description": "सकाळचे दहा. पाणी अजून आलं नाही.\nताई म्हणाल्या, उद्यापासून नको. उद्या कोण?\nपुढचा ग्राहक गमावू नका.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp02-clear-owner-mr-cta2/video.json"
+    },
     "droppe-2026-10-27-pp03-delivery-visibility-en": {
       "channel": "droppe",
       "title": "The ninth \"where is it?\" call. Hands full. Phone ringing. | Droppe",
@@ -14095,6 +14150,61 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp03-delivery-visibility-en/video.json"
+    },
+    "droppe-2026-10-27-pp04-proof-at-door-mr-cta2": {
+      "channel": "droppe",
+      "title": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं. कोणाला खोटं ठरवू? दोघंही माझे. | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:31:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-27-pp04-proof-at-door-mr-cta2.mp4",
+      "sha256": "e709f4191e056bc723bb5e95999a4d0bbd1262c907d84f16858274e8997ca7d3",
+      "bytes": 4877356,
+      "duration_s": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं. कोणाला खोटं ठरवू? दोघंही माझे. | Droppe",
+          "description": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं.\nकोणाला खोटं ठरवू? दोघंही माझे.\nपुढचा वाद नोंदीवर मिटवा.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp04-proof-at-door-mr-cta2/video.json"
     },
     "droppe-2026-10-27-pp05-customer-records-en": {
       "channel": "droppe",
@@ -14151,6 +14261,61 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp05-customer-records-en/video.json"
     },
+    "droppe-2026-10-27-pp07-paused-customers-mr-cta2": {
+      "channel": "droppe",
+      "title": "ते गावाला. आम्ही दारात उभे. त्यांनी सांगितलं होतं. मीच विसरलो. | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:32:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-27-pp07-paused-customers-mr-cta2.mp4",
+      "sha256": "c069ef035d4a821c9d18b72d73644c1dd182fcd455060de9c20f5c9b07a35639",
+      "bytes": 4324502,
+      "duration_s": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "ते गावाला. आम्ही दारात उभे. त्यांनी सांगितलं होतं. मीच विसरलो. | Droppe",
+          "description": "ते गावाला. आम्ही दारात उभे.\nत्यांनी सांगितलं होतं. मीच विसरलो.\nएकही फेरी वाया नको.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp07-paused-customers-mr-cta2/video.json"
+    },
     "droppe-2026-10-27-pp09-deposit-control-en": {
       "channel": "droppe",
       "title": "\"I paid a deposit.\" Did she? No note. No proof. | Droppe",
@@ -14205,6 +14370,61 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp09-deposit-control-en/video.json"
+    },
+    "droppe-2026-10-27-pp10-container-visibility-mr-cta2": {
+      "channel": "droppe",
+      "title": "कॅन कमी होतायत. कोणाकडे? कळत नाही. प्रत्येक हरवलेला कॅन, माझ्या खिशातून. | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:32:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-27-pp10-container-visibility-mr-cta2.mp4",
+      "sha256": "fcb9541d1f64852770fd0913d4998d447c7341155a33832de61d230b6d32e9fe",
+      "bytes": 4688298,
+      "duration_s": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "कॅन कमी होतायत. कोणाकडे? कळत नाही. प्रत्येक हरवलेला कॅन, माझ्या खिशातून. | Droppe",
+          "description": "कॅन कमी होतायत. कोणाकडे? कळत नाही.\nप्रत्येक हरवलेला कॅन, माझ्या खिशातून.\nअजून कॅन गमावू नका.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp10-container-visibility-mr-cta2/video.json"
     },
     "droppe-2026-10-27-pp11-payment-record-en": {
       "channel": "droppe",
@@ -14480,6 +14700,171 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-27_pp50-one-operation-en/video.json"
+    },
+    "droppe-2026-10-28-pp02-clear-owner-mr-story": {
+      "channel": "droppe",
+      "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:31:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-28-pp02-clear-owner-mr-story.mp4",
+      "sha256": "d48dd7dd417f449eaea756bf0f0aed424ff67b646a73ebbe05394266db40b1d1",
+      "bytes": 6115817,
+      "duration_s": 28.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+          "description": "सकाळचे दहा. पाणी अजून आलं नाही.\nताई म्हणाल्या, उद्यापासून नको. उद्या कोण?\nपुढचा ग्राहक गमावू नका.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-28_pp02-clear-owner-mr-story/video.json"
+    },
+    "droppe-2026-10-28-pp02-clear-owner-mr-v3": {
+      "channel": "droppe",
+      "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:31:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-28-pp02-clear-owner-mr-v3.mp4",
+      "sha256": "374e9f68345a18be7fc5d496831ee3bc08903585b570debd388416edbd8e18c7",
+      "bytes": 7054681,
+      "duration_s": 35.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+          "description": "सकाळचे दहा. पाणी अजून आलं नाही.\nताई म्हणाल्या, उद्यापासून नको. उद्या कोण?\nपुढचा ग्राहक गमावू नका.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-28_pp02-clear-owner-mr-v3/video.json"
+    },
+    "droppe-2026-10-28-pp12-cash-handover-mr-cta2": {
+      "channel": "droppe",
+      "title": "\"पैसे दिले ना.\" कधी? किती? रात्री बारा. हिशोब जुळत नाही. | Droppe",
+      "language": "mr",
+      "created": "2026-12-27T00:32:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/droppe/droppe-2026-10-28-pp12-cash-handover-mr-cta2.mp4",
+      "sha256": "a1b432bac9a0b136c0442cf28381f2997af4cee9344cbf9ddb2a2ba15a489a63",
+      "bytes": 4173531,
+      "duration_s": 24.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "\"पैसे दिले ना.\" कधी? किती? रात्री बारा. हिशोब जुळत नाही. | Droppe",
+          "description": "\"पैसे दिले ना.\" कधी? किती?\nरात्री बारा. हिशोब जुळत नाही.\nआजची रात्र तुमची.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+        }
+      },
+      "hashtags": [
+        "#droppe",
+        "#smallbusiness",
+        "#delivery"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://droppe.app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-28_pp12-cash-handover-mr-cta2/video.json"
     },
     "droppe-2026-10-29-pp01-dispatch-chaos-mr": {
       "channel": "droppe",
