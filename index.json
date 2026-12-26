@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:17:56+05:30",
+  "updated": "2026-12-27T00:20:47+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -36039,6 +36039,2410 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-19_web-huggingface-co-mr/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-backup-tall": {
+      "channel": "workpulse",
+      "title": "Your laptop dies tonight. Do your work notes survive?",
+      "language": "en",
+      "created": "2026-12-26T23:21:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-backup-tall.mp4",
+      "sha256": "291271164f75c5bed5e23c10ef0c9cbfff273aed3ca4ac00a43030287c3d1a71",
+      "bytes": 5713432,
+      "duration_s": 32.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Your laptop dies tonight. Do your work notes survive?",
+          "description": "Your laptop dies tonight. And a year of notes goes with it. You never even said goodbye.\n\nWorkPulse can back itself up, to your own GitHub.\n1. Make a private repository. The form opens already filled in.\n2. Paste one token, made for that one repository only.\n3. Press back up now. After that, it runs by itself, once a day.\n\nBacks up to a private GitHub repository you own, with a token limited to that one repository. Once a day after the first one.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=backup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-backup-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-backup-wide": {
+      "channel": "workpulse",
+      "title": "Your laptop dies tonight. Do your work notes survive?",
+      "language": "en",
+      "created": "2026-12-26T23:21:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-backup-wide.mp4",
+      "sha256": "ae035d4b31d7a09361add46d1391c1bf5d8267c04c023e740344fc6cdaf9ea8c",
+      "bytes": 5924309,
+      "duration_s": 32.37,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Your laptop dies tonight. Do your work notes survive?",
+          "description": "Your laptop dies tonight. And a year of notes goes with it. You never even said goodbye.\n\nWorkPulse can back itself up, to your own GitHub.\n1. Make a private repository. The form opens already filled in.\n2. Paste one token, made for that one repository only.\n3. Press back up now. After that, it runs by itself, once a day.\n\nBacks up to a private GitHub repository you own, with a token limited to that one repository. Once a day after the first one.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=backup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-backup-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-box-tall": {
+      "channel": "workpulse",
+      "title": "One shortcut to log work, save a lesson and find anything",
+      "language": "en",
+      "created": "2026-12-26T23:21:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-box-tall.mp4",
+      "sha256": "ba42df9316e7dacb0f0ea8e4e4e39e98630c9827abbed7ae5231f36a0ca22141",
+      "bytes": 3271090,
+      "duration_s": 30.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "One shortcut to log work, save a lesson and find anything",
+          "description": "You had a great idea. Then you opened a new tab. Gone. It had its whole life ahead of it.\n\nWorkPulse opens one box, right on your page. Alt, Shift, K.\n1. Log your work, without leaving the page.\n2. Save what you just learned.\n3. Find anything you ever wrote down.\n\nAlt+Shift+K (Option+Shift+K on a Mac) opens one box on the page you are on.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=box\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-box-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-box-wide": {
+      "channel": "workpulse",
+      "title": "One shortcut to log work, save a lesson and find anything",
+      "language": "en",
+      "created": "2026-12-26T23:21:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-box-wide.mp4",
+      "sha256": "079911f77a459483d693cfa75230266988e085e8fd6bf1a82852fcf058f3bc00",
+      "bytes": 3735088,
+      "duration_s": 30.43,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "One shortcut to log work, save a lesson and find anything",
+          "description": "You had a great idea. Then you opened a new tab. Gone. It had its whole life ahead of it.\n\nWorkPulse opens one box, right on your page. Alt, Shift, K.\n1. Log your work, without leaving the page.\n2. Save what you just learned.\n3. Find anything you ever wrote down.\n\nAlt+Shift+K (Option+Shift+K on a Mac) opens one box on the page you are on.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=box\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-box-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-breaks-tall": {
+      "channel": "workpulse",
+      "title": "When did you last blink? Break reminders that start switched off",
+      "language": "en",
+      "created": "2026-12-26T23:21:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-breaks-tall.mp4",
+      "sha256": "b063bfcd9cedcf8c3a156e3c066be425b209f0cf4ba547acf8c4bfa979a9da42",
+      "bytes": 3530168,
+      "duration_s": 27.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "When did you last blink? Break reminders that start switched off",
+          "description": "When did you last blink? You just did. You're welcome.\n\nWorkPulse can remind you that you have a body.\n1. Look away for twenty seconds. It counts for you.\n2. Stand up. Drink water. Drop those shoulders.\n3. Each of these stays off, until you switch it on.\n\n20 seconds away from the screen, stand up, water and posture. Each of these is off until you turn it on. One longer-break suggestion after 3 hours is on, and can be switched off. A nudge, not medical advice.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=breaks\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-breaks-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-breaks-wide": {
+      "channel": "workpulse",
+      "title": "When did you last blink? Break reminders that start switched off",
+      "language": "en",
+      "created": "2026-12-26T23:21:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-breaks-wide.mp4",
+      "sha256": "d9200399af01934fa41a9cc128b14510c0a4a4b16e269cc1aa180daea675ac53",
+      "bytes": 3494175,
+      "duration_s": 27.7,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "When did you last blink? Break reminders that start switched off",
+          "description": "When did you last blink? You just did. You're welcome.\n\nWorkPulse can remind you that you have a body.\n1. Look away for twenty seconds. It counts for you.\n2. Stand up. Drink water. Drop those shoulders.\n3. Each of these stays off, until you switch it on.\n\n20 seconds away from the screen, stand up, water and posture. Each of these is off until you turn it on. One longer-break suggestion after 3 hours is on, and can be switched off. A nudge, not medical advice.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=breaks\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-breaks-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-claude-tall": {
+      "channel": "workpulse",
+      "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+      "language": "en",
+      "created": "2026-12-26T23:21:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-claude-tall.mp4",
+      "sha256": "f937ab16c09097575914960fcec76f311c00ba9f32061ff934658f8c96317a76",
+      "bytes": 4349897,
+      "duration_s": 33.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+          "description": "Claude Code worked for two hours. Your timesheet says nothing. And tomorrow, it won't remember you either. Ouch.\n\nSo link them. One Brain, shared by WorkPulse and Claude Code.\n1. Its hours arrive as a row. You check it before you send it.\n2. What it learned shows up on the ticket.\n3. Ask it something from the ticket. It sees your note next session.\n\nNeeds the free wp-brain plugin and a private GitHub repository of your own. Claude Code hours arrive as rows you check first; its lessons show on the ticket; a note you leave is read at its next session.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=claude\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-claude-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-claude-wide": {
+      "channel": "workpulse",
+      "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+      "language": "en",
+      "created": "2026-12-26T23:21:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-claude-wide.mp4",
+      "sha256": "77905f84f5d20162324a241f6585b2e8f15481e32a5c65b7f18c3cc2186dfb72",
+      "bytes": 4198953,
+      "duration_s": 33.87,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+          "description": "Claude Code worked for two hours. Your timesheet says nothing. And tomorrow, it won't remember you either. Ouch.\n\nSo link them. One Brain, shared by WorkPulse and Claude Code.\n1. Its hours arrive as a row. You check it before you send it.\n2. What it learned shows up on the ticket.\n3. Ask it something from the ticket. It sees your note next session.\n\nNeeds the free wp-brain plugin and a private GitHub repository of your own. Claude Code hours arrive as rows you check first; its lessons show on the ticket; a note you leave is read at its next session.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=claude\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-claude-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-focus-tall": {
+      "channel": "workpulse",
+      "title": "A focus timer that keeps quiet and remembers what you did",
+      "language": "en",
+      "created": "2026-12-26T23:21:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-focus-tall.mp4",
+      "sha256": "2bf7f12be817dc3caadb640acef17427570a930ec5fd7bdb1a361de1716dc93d",
+      "bytes": 3308677,
+      "duration_s": 35.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "A focus timer that keeps quiet and remembers what you did",
+          "description": "You sat down for deep work. Now you know a lot about penguins. The ticket is untouched. The penguins say hi.\n\nStart a focus block in WorkPulse. Twenty-five, fifty, or ninety minutes.\n1. Say what the block is for.\n2. WorkPulse goes quiet. Only your meetings still ring.\n3. When it ends, one question. The answer is already filled in.\n\n25, 50 or 90 minutes. WorkPulse's own reminders stay quiet; only meetings ring. It cannot silence other apps.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=focus\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-focus-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-focus-wide": {
+      "channel": "workpulse",
+      "title": "A focus timer that keeps quiet and remembers what you did",
+      "language": "en",
+      "created": "2026-12-26T23:21:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-focus-wide.mp4",
+      "sha256": "6f7e420315bdbabb21f8c7f7451a3c33e238c22e78b09698bedf7a73aad74b51",
+      "bytes": 3447086,
+      "duration_s": 35.33,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "A focus timer that keeps quiet and remembers what you did",
+          "description": "You sat down for deep work. Now you know a lot about penguins. The ticket is untouched. The penguins say hi.\n\nStart a focus block in WorkPulse. Twenty-five, fifty, or ninety minutes.\n1. Say what the block is for.\n2. WorkPulse goes quiet. Only your meetings still ring.\n3. When it ends, one question. The answer is already filled in.\n\n25, 50 or 90 minutes. WorkPulse's own reminders stay quiet; only meetings ring. It cannot silence other apps.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=focus\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-focus-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-full-tour": {
+      "channel": "workpulse",
+      "title": "WorkPulse: the full tour",
+      "language": "en",
+      "created": "2026-12-26T23:21:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-full-tour.mp4",
+      "sha256": "10f303ac6b24b46d19397755a01d4d46b5bf22deb94dc06f16620d0c14991ad1",
+      "bytes": 29428743,
+      "duration_s": 307.77,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "WorkPulse: the full tour",
+          "description": "Free on the Chrome Web Store. Independent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-full-tour/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-graph-tall": {
+      "channel": "workpulse",
+      "title": "You already fixed this bug. See everything you learned as a graph",
+      "language": "en",
+      "created": "2026-12-26T23:21:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-graph-tall.mp4",
+      "sha256": "412906730e42a9cc8aa7ba865869879d9f40215d1a378d490a800411171db50d",
+      "bytes": 3354914,
+      "duration_s": 31.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "You already fixed this bug. See everything you learned as a graph",
+          "description": "You have fixed this bug before. Past you knew the answer. Past you told nobody. Rude.\n\nWorkPulse draws everything you learned as one graph.\n1. Every lesson is a dot, tied to its ticket, project and tags.\n2. Red rings are mistakes. See where they gather.\n3. Click a tag, press Focus, and see only what touches it.\n\nLessons, tickets, projects and tags as one graph. Mistakes have a red ring. Uses the Brain, which lives in your own private GitHub repository.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=graph\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-graph-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-graph-wide": {
+      "channel": "workpulse",
+      "title": "You already fixed this bug. See everything you learned as a graph",
+      "language": "en",
+      "created": "2026-12-26T23:21:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-graph-wide.mp4",
+      "sha256": "d4a75d80fbcddd093369370ed361fe15d7c007c7420c33344132687433c51b8a",
+      "bytes": 3808808,
+      "duration_s": 31.7,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "You already fixed this bug. See everything you learned as a graph",
+          "description": "You have fixed this bug before. Past you knew the answer. Past you told nobody. Rude.\n\nWorkPulse draws everything you learned as one graph.\n1. Every lesson is a dot, tied to its ticket, project and tags.\n2. Red rings are mistakes. See where they gather.\n3. Click a tag, press Focus, and see only what touches it.\n\nLessons, tickets, projects and tags as one graph. Mistakes have a red ring. Uses the Brain, which lives in your own private GitHub repository.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=graph\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-graph-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-checkin-tall": {
+      "channel": "workpulse",
+      "title": "Forgot to check in again? Get asked in time",
+      "language": "en",
+      "created": "2026-12-26T23:21:48+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-checkin-tall.mp4",
+      "sha256": "5e9229b73aaf7cd55415273f2998bf765282a3bb55ac010414a9e1aec5eacee5",
+      "bytes": 3529222,
+      "duration_s": 30.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Forgot to check in again? Get asked in time",
+          "description": "You sat down at nine. You checked in at eleven. On paper, you slept in. And you were so early.\n\nWorkPulse asks before you forget.\n1. Your shift starts with no check-in. A card comes up.\n2. Press the button. Your HR page opens, and you check in there.\n3. WorkPulse notices, the card goes, and you see when to leave.\n\nIn Reminder mode WorkPulse opens your Zoho page and you press Check in yourself. It never checks in on its own.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=checkin\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-checkin-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-checkin-wide": {
+      "channel": "workpulse",
+      "title": "Forgot to check in again? Get asked in time",
+      "language": "en",
+      "created": "2026-12-26T23:21:50+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-checkin-wide.mp4",
+      "sha256": "176bd310a9cd4984df2fb92faf8a6f79ece06223593f8046f3bb8b8bbdec2c5f",
+      "bytes": 3773377,
+      "duration_s": 30.53,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Forgot to check in again? Get asked in time",
+          "description": "You sat down at nine. You checked in at eleven. On paper, you slept in. And you were so early.\n\nWorkPulse asks before you forget.\n1. Your shift starts with no check-in. A card comes up.\n2. Press the button. Your HR page opens, and you check in there.\n3. WorkPulse notices, the card goes, and you see when to leave.\n\nIn Reminder mode WorkPulse opens your Zoho page and you press Check in yourself. It never checks in on its own.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=checkin\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-checkin-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-export-tall": {
+      "channel": "workpulse",
+      "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+      "language": "en",
+      "created": "2026-12-26T23:21:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-export-tall.mp4",
+      "sha256": "1b658057dd51c40d16c5e58757e0820c9b862d6aeac35604384844483db2b033",
+      "bytes": 4333401,
+      "duration_s": 30.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+          "description": "Your client wants the same hours. In their own tool. So you type it all twice. Once with feeling.\n\nWorkPulse hands over your day, ready to use.\n1. Open the day. Pick a format, and the file downloads.\n2. Or copy every row, and paste it where you like.\n3. Press mark as done. That day is off your mind.\n\nFormats: Clockify, Harvest and Jira/Tempo CSV, plain CSV, a Markdown table and plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=export\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-export-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-export-wide": {
+      "channel": "workpulse",
+      "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+      "language": "en",
+      "created": "2026-12-26T23:21:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-export-wide.mp4",
+      "sha256": "693dfe032442356d1eedbaf9458fe538e11d3672b525bb227209e7cec907b48d",
+      "bytes": 4761864,
+      "duration_s": 30.03,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+          "description": "Your client wants the same hours. In their own tool. So you type it all twice. Once with feeling.\n\nWorkPulse hands over your day, ready to use.\n1. Open the day. Pick a format, and the file downloads.\n2. Or copy every row, and paste it where you like.\n3. Press mark as done. That day is off your mind.\n\nFormats: Clockify, Harvest and Jira/Tempo CSV, plain CSV, a Markdown table and plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=export\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-export-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-full-tour": {
+      "channel": "workpulse",
+      "title": "WorkPulse: every how-to in one film",
+      "language": "en",
+      "created": "2026-12-26T23:22:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-full-tour.mp4",
+      "sha256": "c4f45c01dade0e7a004d72607362986c085815acd0cd62f33630e4f97a1a0510",
+      "bytes": 47581643,
+      "duration_s": 501.23,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "WorkPulse: every how-to in one film",
+          "description": "Free on the Chrome Web Store. Independent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-full-tour/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-hourly-tall": {
+      "channel": "workpulse",
+      "title": "What did you do at 11 am? One line an hour fixes it",
+      "language": "en",
+      "created": "2026-12-26T23:22:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-hourly-tall.mp4",
+      "sha256": "b4094812a13157ccb7bd249f7db91234631a22728ecf7d5699c1d93504536204",
+      "bytes": 3838413,
+      "duration_s": 29.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did you do at 11 am? One line an hour fixes it",
+          "description": "Six in the evening. What did you do at eleven? You remember lunch. Only lunch.\n\nWorkPulse asks once an hour, while you still know.\n1. An hour passes. A card asks what you worked on.\n2. Type one line, and pick the job.\n3. Press save. That hour is now on your timeline.\n\nThe card can be snoozed, or paused for the day. Entries are saved on your computer.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=hourly\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-hourly-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-hourly-wide": {
+      "channel": "workpulse",
+      "title": "What did you do at 11 am? One line an hour fixes it",
+      "language": "en",
+      "created": "2026-12-26T23:22:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-hourly-wide.mp4",
+      "sha256": "7eac58f911f82874f96f982621d7d205ed34b5cb4e087adeda5e01d5fb9905d3",
+      "bytes": 4065091,
+      "duration_s": 29.0,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "What did you do at 11 am? One line an hour fixes it",
+          "description": "Six in the evening. What did you do at eleven? You remember lunch. Only lunch.\n\nWorkPulse asks once an hour, while you still know.\n1. An hour passes. A card asks what you worked on.\n2. Type one line, and pick the job.\n3. Press save. That hour is now on your timeline.\n\nThe card can be snoozed, or paused for the day. Entries are saved on your computer.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=hourly\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-hourly-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-leave-tall": {
+      "channel": "workpulse",
+      "title": "Can I leave yet? See your exact leaving time",
+      "language": "en",
+      "created": "2026-12-26T23:22:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-leave-tall.mp4",
+      "sha256": "84fdd3c5108e58aa5439b27ca929f525b643c66c6e7bcbba5da3750bd45da021",
+      "bytes": 3582735,
+      "duration_s": 30.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I leave yet? See your exact leaving time",
+          "description": "It's five. Can you leave? You do the maths again. Then you stay till seven. Just in case.\n\nWorkPulse knows when your day is full.\n1. Today shows it. Leave at twelve minutes past five.\n2. At the end, one card shows what you logged.\n3. Press check out. Your HR page opens, you press it there. Go.\n\nThe leaving time is your check-in plus the hours you set. The film uses 09:12 and 8 hours.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=leave\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-leave-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-leave-wide": {
+      "channel": "workpulse",
+      "title": "Can I leave yet? See your exact leaving time",
+      "language": "en",
+      "created": "2026-12-26T23:22:09+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-leave-wide.mp4",
+      "sha256": "1839f987179402da5b571cbac3bed0321e0fc042bf213d9c7de65ebf3f8fe111",
+      "bytes": 3933486,
+      "duration_s": 30.1,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Can I leave yet? See your exact leaving time",
+          "description": "It's five. Can you leave? You do the maths again. Then you stay till seven. Just in case.\n\nWorkPulse knows when your day is full.\n1. Today shows it. Leave at twelve minutes past five.\n2. At the end, one card shows what you logged.\n3. Press check out. Your HR page opens, you press it there. Go.\n\nThe leaving time is your check-in plus the hours you set. The film uses 09:12 and 8 hours.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=leave\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-leave-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-missed-tall": {
+      "channel": "workpulse",
+      "title": "Forgot to check out? Get the regularisation reason written",
+      "language": "en",
+      "created": "2026-12-26T23:22:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-missed-tall.mp4",
+      "sha256": "a06896567d9d4fd31c7bb3e7c31302fe969d3935bf2fabf456385ec237207c79",
+      "bytes": 4291313,
+      "duration_s": 30.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Forgot to check out? Get the regularisation reason written",
+          "description": "Last Friday, you forgot to check out. Now HR wants a reason. You can't even remember Friday.\n\nWorkPulse remembers Friday for you.\n1. The day shows up on Today, with the hours at stake.\n2. Press how to fix, and copy the reason. It's from your own log.\n3. File it in Zoho. Then press fixed, and it's off your list.\n\nWorkPulse writes the reason from the hours you logged. You file it in Zoho yourself, and can edit it first.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=missed\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-missed-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-missed-wide": {
+      "channel": "workpulse",
+      "title": "Forgot to check out? Get the regularisation reason written",
+      "language": "en",
+      "created": "2026-12-26T23:22:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-missed-wide.mp4",
+      "sha256": "83cf547322464f3f9a4fa84841af96b13a55ba70cff12c4fdfcfde16a111445e",
+      "bytes": 4659665,
+      "duration_s": 30.93,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Forgot to check out? Get the regularisation reason written",
+          "description": "Last Friday, you forgot to check out. Now HR wants a reason. You can't even remember Friday.\n\nWorkPulse remembers Friday for you.\n1. The day shows up on Today, with the hours at stake.\n2. Press how to fix, and copy the reason. It's from your own log.\n3. File it in Zoho. Then press fixed, and it's off your list.\n\nWorkPulse writes the reason from the hours you logged. You file it in Zoho yourself, and can edit it first.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=missed\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-missed-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-nozoho-tall": {
+      "channel": "workpulse",
+      "title": "Track your work day without Zoho: WorkPulse setup",
+      "language": "en",
+      "created": "2026-12-26T23:22:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-nozoho-tall.mp4",
+      "sha256": "ebce3b5ced70dae1b6f8a5daa382e98bc2c0dc13a6106a468e2d78854fa1af18",
+      "bytes": 3350856,
+      "duration_s": 28.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Track your work day without Zoho: WorkPulse setup",
+          "description": "Your office does not use Zoho. So every work tool looks at you and says: not you.\n\nWorkPulse works without Zoho too.\n1. Press: I don't use Zoho People.\n2. Confirm your shift. There is nothing to connect.\n3. Press start my day. It shows when you can leave.\n\nWithout Zoho, you start and end the day in WorkPulse and copy or export the timesheet for the tool you use.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=nozoho\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-nozoho-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-nozoho-wide": {
+      "channel": "workpulse",
+      "title": "Track your work day without Zoho: WorkPulse setup",
+      "language": "en",
+      "created": "2026-12-26T23:22:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-nozoho-wide.mp4",
+      "sha256": "7a5110d6a15f1331efe11f4093d751e73480675a7fdd82ab9a92b5d8c596011b",
+      "bytes": 3712443,
+      "duration_s": 28.4,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Track your work day without Zoho: WorkPulse setup",
+          "description": "Your office does not use Zoho. So every work tool looks at you and says: not you.\n\nWorkPulse works without Zoho too.\n1. Press: I don't use Zoho People.\n2. Confirm your shift. There is nothing to connect.\n3. Press start my day. It shows when you can leave.\n\nWithout Zoho, you start and end the day in WorkPulse and copy or export the timesheet for the tool you use.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=nozoho\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-nozoho-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-push-tall": {
+      "channel": "workpulse",
+      "title": "Fill your Zoho timesheet with one button",
+      "language": "en",
+      "created": "2026-12-26T23:22:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-push-tall.mp4",
+      "sha256": "d270e268b243fe99d98e7afb617874d3cb2992ab76a7fc6ee8a3a5ebe454a320",
+      "bytes": 3374346,
+      "duration_s": 32.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Fill your Zoho timesheet with one button",
+          "description": "Timesheet day. Every row, typed by hand. Again. Copy. Paste. Question your life choices.\n\nWorkPulse sends the whole day, from one button.\n1. Look at the rows. They are already written.\n2. Press push. It counts them into Zoho, one by one.\n3. If Zoho refuses one, it says why. Next push sends only the rest.\n\nNeeds Time logs mode, and a one-time setup where WorkPulse watches you save one time log in Zoho. It sends only when you press Push.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=push\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-push-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-push-wide": {
+      "channel": "workpulse",
+      "title": "Fill your Zoho timesheet with one button",
+      "language": "en",
+      "created": "2026-12-26T23:22:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-push-wide.mp4",
+      "sha256": "db60ed2866374ce7a258a241ab6799b0eb5ff385169810e79b6de953d50997ea",
+      "bytes": 3901385,
+      "duration_s": 32.9,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Fill your Zoho timesheet with one button",
+          "description": "Timesheet day. Every row, typed by hand. Again. Copy. Paste. Question your life choices.\n\nWorkPulse sends the whole day, from one button.\n1. Look at the rows. They are already written.\n2. Press push. It counts them into Zoho, one by one.\n3. If Zoho refuses one, it says why. Next push sends only the rest.\n\nNeeds Time logs mode, and a one-time setup where WorkPulse watches you save one time log in Zoho. It sends only when you press Push.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=push\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-push-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-restore-tall": {
+      "channel": "workpulse",
+      "title": "New laptop? Restore WorkPulse from your own GitHub",
+      "language": "en",
+      "created": "2026-12-26T23:22:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-restore-tall.mp4",
+      "sha256": "42ff018ce8d63540885a2f96f071839466bf451a2a6bcd58988fab51ed4a3d4d",
+      "bytes": 4283305,
+      "duration_s": 31.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "New laptop? Restore WorkPulse from your own GitHub",
+          "description": "New laptop. It smells amazing. It knows nothing. And your year of notes lives on the old one.\n\nWorkPulse brings it back, from your own GitHub.\n1. In settings, backup: say you already have one. Paste a token.\n2. It finds your backup. Press restore it here.\n3. Your notes are back. Even the mistakes.\n\nWorks when backup was on before you changed computers. Restore first, then press Back up now.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=restore\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-restore-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-restore-wide": {
+      "channel": "workpulse",
+      "title": "New laptop? Restore WorkPulse from your own GitHub",
+      "language": "en",
+      "created": "2026-12-26T23:22:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-restore-wide.mp4",
+      "sha256": "56ba0e47a4bd7b0c8c5997f055ca6ce5e87d7e01564dcc1fe2a08841f263f9dc",
+      "bytes": 5725780,
+      "duration_s": 31.23,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "New laptop? Restore WorkPulse from your own GitHub",
+          "description": "New laptop. It smells amazing. It knows nothing. And your year of notes lives on the old one.\n\nWorkPulse brings it back, from your own GitHub.\n1. In settings, backup: say you already have one. Paste a token.\n2. It finds your backup. Press restore it here.\n3. Your notes are back. Even the mistakes.\n\nWorks when backup was on before you changed computers. Restore first, then press Back up now.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=restore\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-restore-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-setup-tall": {
+      "channel": "workpulse",
+      "title": "Set up WorkPulse with Zoho People in three steps",
+      "language": "en",
+      "created": "2026-12-26T23:22:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-setup-tall.mp4",
+      "sha256": "9d13118210698c69aab79fc0a990dbbefae916a57521f32fab5b738bf29f597f",
+      "bytes": 4532232,
+      "duration_s": 30.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Set up WorkPulse with Zoho People in three steps",
+          "description": "New tool. You already fear the settings page. Forty options. And one of them breaks everything.\n\nWorkPulse asks three things. Once.\n1. Type your Zoho email, and press save.\n2. Press open Zoho and check. It reads the page you are signed into.\n3. If the shift is right, say so. You are set.\n\nAdd WorkPulse to Chrome and pin it first. It asks for your email, never your Zoho password. It starts in Reminder mode, which only reads.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=setup\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-setup-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-setup-wide": {
+      "channel": "workpulse",
+      "title": "Set up WorkPulse with Zoho People in three steps",
+      "language": "en",
+      "created": "2026-12-26T23:22:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-setup-wide.mp4",
+      "sha256": "f2d26ee583342d6d6e8cd008d3f6b50676e15f251a342c77c74a7b25fdbe8500",
+      "bytes": 4673259,
+      "duration_s": 30.07,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Set up WorkPulse with Zoho People in three steps",
+          "description": "New tool. You already fear the settings page. Forty options. And one of them breaks everything.\n\nWorkPulse asks three things. Once.\n1. Type your Zoho email, and press save.\n2. Press open Zoho and check. It reads the page you are signed into.\n3. If the shift is right, say so. You are set.\n\nAdd WorkPulse to Chrome and pin it first. It asks for your email, never your Zoho password. It starts in Reminder mode, which only reads.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=setup\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-setup-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-trouble-tall": {
+      "channel": "workpulse",
+      "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+      "language": "en",
+      "created": "2026-12-26T23:22:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-trouble-tall.mp4",
+      "sha256": "e1ec8bea32b2da201e7b86d559133c38da6140c76d365d0eb65c508a8592716d",
+      "bytes": 3502596,
+      "duration_s": 30.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+          "description": "It keeps asking you to check in. You already did. Now you are arguing with a browser extension.\n\nSo ask WorkPulse what it can't see.\n1. On Today, find the box: is WorkPulse working? Orange means no.\n2. Press check now. It opens your Zoho page, and reads it.\n3. Green. It sees your check-in. You were right.\n\nStay signed in to Zoho People in a tab. If the page opens signed out, sign in and press Check now again.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=trouble\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-trouble-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-how-trouble-wide": {
+      "channel": "workpulse",
+      "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+      "language": "en",
+      "created": "2026-12-26T23:22:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-how-trouble-wide.mp4",
+      "sha256": "bd731427871cb95c3068d184de81374862b9093bd86c3ae207b159a99553c917",
+      "bytes": 4148207,
+      "duration_s": 30.13,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+          "description": "It keeps asking you to check in. You already did. Now you are arguing with a browser extension.\n\nSo ask WorkPulse what it can't see.\n1. On Today, find the box: is WorkPulse working? Orange means no.\n2. Press check now. It opens your Zoho page, and reads it.\n3. Green. It sees your check-in. You were right.\n\nStay signed in to Zoho People in a tab. If the page opens signed out, sign in and press Check now again.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=trouble\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-how-trouble-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-learnings-tall": {
+      "channel": "workpulse",
+      "title": "Same mistake, new ticket? Write it down once",
+      "language": "en",
+      "created": "2026-12-26T23:21:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-learnings-tall.mp4",
+      "sha256": "0f1201e76e20fe25e83cacbae89b56f80b1f5fa7104100133c181ba1474acefc",
+      "bytes": 4162617,
+      "duration_s": 29.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Same mistake, new ticket? Write it down once",
+          "description": "Same mistake. New ticket. At this point it's not a bug. It's a tradition.\n\nWorkPulse keeps what today taught you.\n1. Write one line, while it still hurts.\n2. Mark it as a mistake, and give it a tag.\n3. Do it again, and it goes to the top. Keeps coming back.\n\nOne line and a tag. When the same tag keeps turning up, it is shown at the top. Kept in your browser unless you turn on backup.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=learnings\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-learnings-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-learnings-wide": {
+      "channel": "workpulse",
+      "title": "Same mistake, new ticket? Write it down once",
+      "language": "en",
+      "created": "2026-12-26T23:21:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-learnings-wide.mp4",
+      "sha256": "644543885cebf4c93a1ed0eb4bb185bfd20489129c900f311e4bf34071602f5b",
+      "bytes": 4277308,
+      "duration_s": 29.7,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Same mistake, new ticket? Write it down once",
+          "description": "Same mistake. New ticket. At this point it's not a bug. It's a tradition.\n\nWorkPulse keeps what today taught you.\n1. Write one line, while it still hurts.\n2. Mark it as a mistake, and give it a tag.\n3. Do it again, and it goes to the top. Keeps coming back.\n\nOne line and a tag. When the same tag keeps turning up, it is shown at the top. Kept in your browser unless you turn on backup.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=learnings\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-learnings-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-notes-tall": {
+      "channel": "workpulse",
+      "title": "Stop reporting bugs in the group chat",
+      "language": "en",
+      "created": "2026-12-26T23:21:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-notes-tall.mp4",
+      "sha256": "7aedf5bf7c96f75d3eeff78b1fc5a7ff814c884760375783a996f395e2cd87d6",
+      "bytes": 4332107,
+      "duration_s": 30.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Stop reporting bugs in the group chat",
+          "description": "You found a bug at four. You posted it in the group chat. By five, it was under forty good mornings.\n\nWith WorkPulse, leave the note on the page itself.\n1. Open the box, pick This page, and say what's wrong.\n2. Come back to that page, and your note is waiting.\n3. It even kept a picture of what you saw.\n\nLeave a note on the page itself, with a picture of what you saw. It is there when you open that page again.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=notes\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-notes-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-notes-wide": {
+      "channel": "workpulse",
+      "title": "Stop reporting bugs in the group chat",
+      "language": "en",
+      "created": "2026-12-26T23:21:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-notes-wide.mp4",
+      "sha256": "a4a917eb1e86dc86b7739fb8d583e945e811482a01e0355293e83d44ff64fb64",
+      "bytes": 4321533,
+      "duration_s": 30.33,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "Stop reporting bugs in the group chat",
+          "description": "You found a bug at four. You posted it in the group chat. By five, it was under forty good mornings.\n\nWith WorkPulse, leave the note on the page itself.\n1. Open the box, pick This page, and say what's wrong.\n2. Come back to that page, and your note is waiting.\n3. It even kept a picture of what you saw.\n\nLeave a note on the page itself, with a picture of what you saw. It is there when you open that page again.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=notes\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-notes-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-promo-en-tall": {
+      "channel": "workpulse",
+      "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+      "language": "en",
+      "created": "2026-12-26T23:21:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-promo-en-tall.mp4",
+      "sha256": "21f5f44087d55d629222d695b77df6c8652f7b7de09c57592e65fc1e4f1a4501",
+      "bytes": 8224410,
+      "duration_s": 56.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+          "description": "WorkPulse is a free Chrome extension that asks what you worked on while you still remember.\n\n• A check-in reminder on the page you're on\n• One question an hour: one line, pick the job, save\n• Claude Code hours come in too (with the free wp-brain plugin)\n• When you can leave for a full day\n• Missed punches named, with the reason written from your log\n• Review your day, then send it to Zoho People with one press\n\nNo WorkPulse account and no server. Your log stays in your browser, and the code is open source.\nNot on Zoho? Use it alone and export the timesheet.\n\nIndependent open-source project. Not made or endorsed by Zoho. The screens show sample data.\nVoice: Kokoro (af_heart), generated on a computer.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-promo-en-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-promo-en-wide": {
+      "channel": "workpulse",
+      "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+      "language": "en",
+      "created": "2026-12-26T23:21:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-promo-en-wide.mp4",
+      "sha256": "0c208a0942e27d397923204768e2541240a334d13e56ca11469a39df956428c0",
+      "bytes": 8805734,
+      "duration_s": 56.7,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+          "description": "WorkPulse is a free Chrome extension that asks what you worked on while you still remember.\n\n• A check-in reminder on the page you're on\n• One question an hour: one line, pick the job, save\n• Claude Code hours come in too (with the free wp-brain plugin)\n• When you can leave for a full day\n• Missed punches named, with the reason written from your log\n• Review your day, then send it to Zoho People with one press\n\nNo WorkPulse account and no server. Your log stays in your browser, and the code is open source.\nNot on Zoho? Use it alone and export the timesheet.\n\nIndependent open-source project. Not made or endorsed by Zoho. The screens show sample data.\nVoice: Kokoro (af_heart), generated on a computer.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-promo-en-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-promo-mr-tall": {
+      "channel": "workpulse",
+      "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+      "language": "mr",
+      "created": "2026-12-26T23:21:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-promo-mr-tall.mp4",
+      "sha256": "8d9c86d7099877c1e3b657d143985a4beffd22cf23af9d96910bfe1d5dfad5fc",
+      "bytes": 9374661,
+      "duration_s": 88.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+          "description": "WorkPulse हे मोफत Chrome एक्स्टेन्शन आहे. आठवत असतं तेव्हाच ते विचारतं: आत्ता काय काम केलं?\n\n• तुम्ही ज्या पेजवर आहात तिथेच चेक इनची आठवण\n• तासाला एकच प्रश्न: एक ओळ, जॉब निवडा, सेव्ह करा\n• Claude Code चे तास आपोआप (मोफत wp-brain plugin सोबत)\n• पूर्ण दिवसासाठी किती वाजता निघता येईल\n• राहिलेलं चेक आउट, आणि त्याचं कारण तुमच्या नोंदींवरून\n• दिवस तपासा, आणि एका बटणाने Zoho People मध्ये पाठवा\n\nWorkPulse चं वेगळं खातं नाही, सर्व्हर नाही. तुमची नोंद तुमच्या ब्राउझरमध्येच राहते.\n\nस्वतंत्र ओपन सोर्स प्रोजेक्ट. Zoho ने बनवलेला किंवा मान्यता दिलेला नाही. स्क्रीनवर नमुना माहिती आहे.\nआवाज: संगणकाने तयार केलेला. bol-tts-marathi (Apache-2.0), voice mf_asha, based on AI4Bharat Rasa (CC BY 4.0).\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-promo-mr-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-promo-mr-wide": {
+      "channel": "workpulse",
+      "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+      "language": "mr",
+      "created": "2026-12-26T23:21:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-promo-mr-wide.mp4",
+      "sha256": "ac3d3b3e55acd005d81ed9fa7ac98bb4c08702f870575250f03e02dd4435e865",
+      "bytes": 9832022,
+      "duration_s": 88.93,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+          "description": "WorkPulse हे मोफत Chrome एक्स्टेन्शन आहे. आठवत असतं तेव्हाच ते विचारतं: आत्ता काय काम केलं?\n\n• तुम्ही ज्या पेजवर आहात तिथेच चेक इनची आठवण\n• तासाला एकच प्रश्न: एक ओळ, जॉब निवडा, सेव्ह करा\n• Claude Code चे तास आपोआप (मोफत wp-brain plugin सोबत)\n• पूर्ण दिवसासाठी किती वाजता निघता येईल\n• राहिलेलं चेक आउट, आणि त्याचं कारण तुमच्या नोंदींवरून\n• दिवस तपासा, आणि एका बटणाने Zoho People मध्ये पाठवा\n\nWorkPulse चं वेगळं खातं नाही, सर्व्हर नाही. तुमची नोंद तुमच्या ब्राउझरमध्येच राहते.\n\nस्वतंत्र ओपन सोर्स प्रोजेक्ट. Zoho ने बनवलेला किंवा मान्यता दिलेला नाही. स्क्रीनवर नमुना माहिती आहे.\nआवाज: संगणकाने तयार केलेला. bol-tts-marathi (Apache-2.0), voice mf_asha, based on AI4Bharat Rasa (CC BY 4.0).\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-promo-mr-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-standup-tall": {
+      "channel": "workpulse",
+      "title": "What did you do yesterday? Your standup, already written",
+      "language": "en",
+      "created": "2026-12-26T23:21:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-standup-tall.mp4",
+      "sha256": "3665066025a671b808ab697cf2abd2f96dead4450393e575f526fc696290a2af",
+      "bytes": 3574441,
+      "duration_s": 28.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did you do yesterday? Your standup, already written",
+          "description": "So. What did you do yesterday? And suddenly, you have never had a job.\n\nWorkPulse writes your standup, from the day you had.\n1. Yesterday, ticket by ticket, with the time.\n2. Today, from your open tasks.\n3. Press copy, paste it, look organised.\n\nIt writes yesterday by ticket with the time, and today from your open tasks. Copy it for Slack, as Markdown or as plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=standup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-standup-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-standup-wide": {
+      "channel": "workpulse",
+      "title": "What did you do yesterday? Your standup, already written",
+      "language": "en",
+      "created": "2026-12-26T23:21:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-standup-wide.mp4",
+      "sha256": "2082ff7b42f4d25adb75f077ca085fc9a498965764079f85417ec0d615703426",
+      "bytes": 3503832,
+      "duration_s": 28.83,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "What did you do yesterday? Your standup, already written",
+          "description": "So. What did you do yesterday? And suddenly, you have never had a job.\n\nWorkPulse writes your standup, from the day you had.\n1. Yesterday, ticket by ticket, with the time.\n2. Today, from your open tasks.\n3. Press copy, paste it, look organised.\n\nIt writes yesterday by ticket with the time, and today from your open tasks. Copy it for Slack, as Markdown or as plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=standup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-standup-wide/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-tabs-tall": {
+      "channel": "workpulse",
+      "title": "47 open tabs? Close them all and get them back by ticket",
+      "language": "en",
+      "created": "2026-12-26T23:21:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-tabs-tall.mp4",
+      "sha256": "ec614df244e032c1c2681e1d41499acfc5e45c75d81e88650966f7b4f2f48c1c",
+      "bytes": 3812808,
+      "duration_s": 30.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "47 open tabs? Close them all and get them back by ticket",
+          "description": "Forty-seven tabs. One of them is playing music. You can't close them. You have feelings for them.\n\nWorkPulse keeps your tabs, by ticket.\n1. The duplicates are already ticked. Say goodbye.\n2. Name the rest after the ticket, and close them all.\n3. Next week, open the group. Every tab comes back.\n\nDuplicates come already ticked. Save the rest under a ticket, close them, and open the whole group again later.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=tabs\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-tabs-tall/video.json"
+    },
+    "workpulse-2026-12-23-workpulse-tabs-wide": {
+      "channel": "workpulse",
+      "title": "47 open tabs? Close them all and get them back by ticket",
+      "language": "en",
+      "created": "2026-12-26T23:21:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-23-workpulse-tabs-wide.mp4",
+      "sha256": "f945973d15ae9a3b1ae1f194145bd4533a91c4a42fcce66598d9962c23d599be",
+      "bytes": 3814374,
+      "duration_s": 30.03,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "youtube": {
+          "title": "47 open tabs? Close them all and get them back by ticket",
+          "description": "Forty-seven tabs. One of them is playing music. You can't close them. You have feelings for them.\n\nWorkPulse keeps your tabs, by ticket.\n1. The duplicates are already ticked. Say goodbye.\n2. Name the rest after the ticket, and close them all.\n3. Next week, open the group. Every tab comes back.\n\nDuplicates come already ticked. Save the rest under a ticket, close them, and open the whole group again later.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=tabs\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+        }
+      },
+      "hashtags": [
+        "#workpulse",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-tabs-wide/video.json"
     }
   }
 }
