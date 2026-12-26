@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:33:57+05:30",
+  "updated": "2026-12-27T00:34:31+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -23556,6 +23556,126 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/droppe/videos/2026-10-31_pp41-customer-balance-mr-hf-c/video.json"
     },
+    "kaabil-2026-04-27-kaabil-ai-post": {
+      "channel": "kaabil",
+      "title": "Why your resume gets rejected | Kaabil",
+      "language": "hi",
+      "created": "2026-12-27T00:31:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-04-27-kaabil-ai-post.mp4",
+      "sha256": "c979f7bb55c32dee18065d71a3ae6c541e78f9f5e4600ac78797a3c244218b4f",
+      "bytes": 36153670,
+      "duration_s": 30.1,
+      "width": 784,
+      "height": 1168,
+      "captions": {
+        "instagram": {
+          "text": "Why your resume gets rejected | Kaabil\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Why your resume gets rejected | Kaabil",
+          "description": "Why your resume gets rejected | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://kaabil.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-04-27_kaabil-ai-post/video.json"
+    },
+    "kaabil-2026-05-06-kaabil-new-ios-app": {
+      "channel": "kaabil",
+      "title": "Kaabil is on the App Store",
+      "language": "en",
+      "created": "2026-12-27T00:31:54+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-06-kaabil-new-ios-app.mp4",
+      "sha256": "6a577d5e61ad16306065b44a7a7b3ee2dd931cf1924f86b60087adeeb8769b15",
+      "bytes": 2948906,
+      "duration_s": 7.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Kaabil is on the App Store\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Kaabil is on the App Store",
+          "description": "Kaabil is on the App Store\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://kaabil.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-06_kaabil-new-ios-app/video.json"
+    },
     "kaabil-2026-05-08-kaabil-3d-story-reel": {
       "channel": "kaabil",
       "title": "Beat the bots with an ATS-ready resume | Kaabil",
@@ -23671,6 +23791,186 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-08_kaabil-ssmyind-story-reel-ig/video.json"
+    },
+    "kaabil-2026-05-19-kaabil-reel": {
+      "channel": "kaabil",
+      "title": "Stop getting ghosted: fix your resume | Kaabil",
+      "language": "en",
+      "created": "2026-12-27T00:31:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-19-kaabil-reel.mp4",
+      "sha256": "ad2eeadf6fac2683100c2999cd689328f0500194aa94d202fae08368ebf25dcf",
+      "bytes": 1995458,
+      "duration_s": 21.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Stop getting ghosted: fix your resume | Kaabil\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "Stop getting ghosted: fix your resume | Kaabil",
+          "description": "Stop getting ghosted: fix your resume | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://kaabil.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-19_kaabil-reel/video.json"
+    },
+    "kaabil-2026-05-20-kaabil-jd-reel": {
+      "channel": "kaabil",
+      "title": "How to read a job description | Kaabil",
+      "language": "en",
+      "created": "2026-12-27T00:31:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-20-kaabil-jd-reel.mp4",
+      "sha256": "2f47b814659e62d4d5f7f04579643a2df8bfd4eb12a4e4545ebd4364b485aa5b",
+      "bytes": 2030085,
+      "duration_s": 21.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "How to read a job description | Kaabil\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "How to read a job description | Kaabil",
+          "description": "How to read a job description | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://kaabil.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-20_kaabil-jd-reel/video.json"
+    },
+    "kaabil-2026-05-20-kaabil-jd-walkthrough": {
+      "channel": "kaabil",
+      "title": "What a job description really asks for | Kaabil",
+      "language": "en",
+      "created": "2026-12-27T00:31:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-05-20-kaabil-jd-walkthrough.mp4",
+      "sha256": "fe55112279454cae69004531630b955573b54f17545015610797457f42612723",
+      "bytes": 3523206,
+      "duration_s": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "What a job description really asks for | Kaabil\n\n#kaabil #kaabilai"
+        },
+        "youtube": {
+          "title": "What a job description really asks for | Kaabil",
+          "description": "What a job description really asks for | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+        }
+      },
+      "hashtags": [
+        "#kaabil",
+        "#kaabilai"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://kaabil.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": null
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/kaabil/videos/2026-05-20_kaabil-jd-walkthrough/video.json"
     },
     "kaabil-2026-08-09-kaabil-ad-kinetic-ig": {
       "channel": "kaabil",
