@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:20:47+05:30",
+  "updated": "2026-12-27T00:33:21+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -5881,6 +5881,108 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/chat-organiser/videos/2026-12-25_chat-organiser-explainer-9x16/video.json"
     },
+    "drishan-2026-10-31-pp01-tts-silence-hi": {
+      "channel": "drishan",
+      "title": "Text to speech stays silent on a comic page | Drishan",
+      "language": "hi",
+      "created": "2026-12-27T00:31:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-10-31-pp01-tts-silence-hi.mp4",
+      "sha256": "a5599065f5753349c38afbff8596d40ead66886266b1942c33f7873189eba21e",
+      "bytes": 11308107,
+      "duration_s": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Text to speech stays silent on a comic page | Drishan",
+          "description": "Text to speech stays silent on a comic page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-10-31_pp01-tts-silence-hi/video.json"
+    },
+    "drishan-2026-10-31-pp07-know-the-word-hi": {
+      "channel": "drishan",
+      "title": "Know the word without leaving the page | Drishan",
+      "language": "hi",
+      "created": "2026-12-27T00:31:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-10-31-pp07-know-the-word-hi.mp4",
+      "sha256": "78e6e278a9fbd7834e87487578c1d95f3c6f0130a7f837d8012f260c296fc83a",
+      "bytes": 10890555,
+      "duration_s": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Know the word without leaving the page | Drishan",
+          "description": "Know the word without leaving the page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-10-31_pp07-know-the-word-hi/video.json"
+    },
     "drishan-2026-11-10-reel01-en": {
       "channel": "drishan",
       "title": "Your own pages, read out loud: photos, PDF or CBZ | Drishan",
@@ -6492,6 +6594,210 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-14_web-drishan-myind-ai/video.json"
+    },
+    "drishan-2026-12-24-explainer-en-first-cut": {
+      "channel": "drishan",
+      "title": "Drishan: read manga and manhwa aloud in Chrome",
+      "language": "en",
+      "created": "2026-12-27T00:31:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-24-explainer-en-first-cut.mp4",
+      "sha256": "e41944d90bc8202a9e92b6bd1b41c5c317ba61e1280c5b7f57cabb4865500fb1",
+      "bytes": 5647093,
+      "duration_s": 71.09,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Drishan: read manga and manhwa aloud in Chrome",
+          "description": "Drishan: read manga and manhwa aloud in Chrome\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-24_explainer-en-first-cut/video.json"
+    },
+    "drishan-2026-12-24-explainer-en-short-first-cut": {
+      "channel": "drishan",
+      "title": "Drishan: read manga and manhwa aloud in Chrome",
+      "language": "en",
+      "created": "2026-12-27T00:31:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-24-explainer-en-short-first-cut.mp4",
+      "sha256": "c128e98a45c2c390ff0062bf43df27b1addd1b2b288ed1a8125a86b57d83ed4d",
+      "bytes": 4820079,
+      "duration_s": 52.61,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Drishan: read manga and manhwa aloud in Chrome",
+          "description": "Drishan: read manga and manhwa aloud in Chrome\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-24_explainer-en-short-first-cut/video.json"
+    },
+    "drishan-2026-12-24-pp01-tts-silence-en": {
+      "channel": "drishan",
+      "title": "Text to speech stays silent on a comic page | Drishan",
+      "language": "en",
+      "created": "2026-12-27T00:31:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-24-pp01-tts-silence-en.mp4",
+      "sha256": "d4ca57f0019bebdb491b2ffca4916f71df7a09e7ae5c65ed2711e58078695fb4",
+      "bytes": 11321770,
+      "duration_s": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Text to speech stays silent on a comic page | Drishan",
+          "description": "Text to speech stays silent on a comic page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-24_pp01-tts-silence-en/video.json"
+    },
+    "drishan-2026-12-24-pp07-know-the-word-en": {
+      "channel": "drishan",
+      "title": "Know the word without leaving the page | Drishan",
+      "language": "en",
+      "created": "2026-12-27T00:31:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-24-pp07-know-the-word-en.mp4",
+      "sha256": "aea14a7d7d1720aa7c142bf250221428bd221f000b673b6dd737f437c372f5ff",
+      "bytes": 10931342,
+      "duration_s": 28.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Know the word without leaving the page | Drishan",
+          "description": "Know the word without leaving the page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-24_pp07-know-the-word-en/video.json"
     },
     "drishan-2026-12-25-01-late-night-eyes": {
       "channel": "drishan",
@@ -8144,6 +8450,57 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-4x5/video.json"
     },
+    "drishan-2026-12-25-drishan-ad-9x16": {
+      "channel": "drishan",
+      "title": "Now your eyes are on fire. Meet Drishan.",
+      "language": "en",
+      "created": "2026-12-27T00:31:09+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-drishan-ad-9x16.mp4",
+      "sha256": "405876bd27a5d75691e4e2d23bd2c4eb3a84975daf8cee6baf786591a1ca7d7d",
+      "bytes": 3122364,
+      "duration_s": 32.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Now your eyes are on fire. Meet Drishan.",
+          "description": "Now your eyes are on fire. Meet Drishan.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-9x16/video.json"
+    },
     "drishan-2026-12-25-drishan-ad-xmas-4x5": {
       "channel": "drishan",
       "title": "Christmas break and 300 unread chapters? Just listen | Drishan",
@@ -8194,6 +8551,57 @@
         "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-xmas-4x5/video.json"
+    },
+    "drishan-2026-12-25-drishan-ad-xmas-9x16": {
+      "channel": "drishan",
+      "title": "A Christmas gift for a manhwa reader | Drishan",
+      "language": "en",
+      "created": "2026-12-27T00:31:10+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-25-drishan-ad-xmas-9x16.mp4",
+      "sha256": "aa42758f88052461324992bde57ceee7159b70253dfdafbaa77c0afe07a13aca",
+      "bytes": 5091650,
+      "duration_s": 34.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "A Christmas gift for a manhwa reader | Drishan",
+          "description": "A Christmas gift for a manhwa reader | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+        }
+      },
+      "hashtags": [
+        "#drishan",
+        "#manhwa",
+        "#manga"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_drishan-ad-xmas-9x16/video.json"
     },
     "drishan-2026-12-25-explainer-full": {
       "channel": "drishan",
