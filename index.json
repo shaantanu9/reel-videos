@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:04:29+05:30",
+  "updated": "2026-12-28T10:30:43+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -36251,6 +36251,62 @@
         "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/remyind/videos/2026-12-27_l2-zh-robot/video.json"
+    },
+    "remyind-2026-12-28-block-ad": {
+      "channel": "remyind",
+      "title": "What if your next show taught you English?",
+      "language": "en",
+      "created": "2026-12-28T10:30:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-block-ad.mp4",
+      "sha256": "85e297324ab46b0fee7f3b65041aa7111a3b9fb70901d86bddff245242a5bb39",
+      "bytes": 14459219,
+      "duration_s": 24.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What if your next show taught you English?",
+          "description": "Your next show could be your next English lesson.\n\nremyind starts the subtitles in your language. Then, word by word, they turn into English.\n\nFree, no account. For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.\n\nTry it: https://re.myind.ai\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+        }
+      },
+      "hashtags": [
+        "#LearnEnglish",
+        "#EnglishVocabulary",
+        "#Subtitles",
+        "#LanguageLearning"
+      ],
+      "alt_text": "",
+      "links": {
+        "homepage": "https://re.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/remyind/videos/2026-12-28_block-ad/video.json"
     },
     "shodkk-2026-10-25-shodkk-marathi-launch-ad": {
       "channel": "shodkk",
