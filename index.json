@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:36:06+05:30",
+  "updated": "2026-12-28T19:26:53+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -7086,7 +7086,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_03-lights-off/video.json"
     },
@@ -7136,7 +7136,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_04-miles-behind/video.json"
     },
@@ -7236,7 +7236,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_06-hands-busy/video.json"
     },
@@ -7286,7 +7286,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_07-one-liner/video.json"
     },
@@ -7436,7 +7436,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_10-free-to-hear/video.json"
     },
@@ -7536,7 +7536,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_12-pick-voices/video.json"
     },
@@ -7736,7 +7736,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_16-one-line/video.json"
     },
@@ -7886,7 +7886,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_19-rather-listen/video.json"
     },
@@ -8136,7 +8136,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_24-background/video.json"
     },
@@ -8236,7 +8236,7 @@
         ]
       },
       "status": {
-        "youtube": "scheduled"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_26-before-after/video.json"
     },
@@ -37008,7 +37008,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p02-donor-trust-hi/video.json"
     },
@@ -37058,7 +37058,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p02-donor-trust-mr/video.json"
     },
@@ -37108,7 +37108,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p03-garaj-need-hi/video.json"
     },
@@ -37158,7 +37158,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p03-garaj-need-mr/video.json"
     },
@@ -37208,7 +37208,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p04-real-invite-hi/video.json"
     },
@@ -37258,7 +37258,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_p04-real-invite-mr/video.json"
     },
@@ -37408,7 +37408,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v01-samaj-tour-en/video.json"
     },
@@ -37458,7 +37458,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v01-samaj-tour-hi/video.json"
     },
@@ -37558,7 +37558,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v01-samaj-tour-mr/video.json"
     },
@@ -37708,7 +37708,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v02-student-fees-en/video.json"
     },
@@ -37758,7 +37758,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v02-student-fees-hi/video.json"
     },
@@ -37858,7 +37858,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v02-student-fees-mr/video.json"
     },
@@ -38008,7 +38008,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v03-donor-trust-en/video.json"
     },
@@ -38058,7 +38058,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v03-donor-trust-hi/video.json"
     },
@@ -38158,7 +38158,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v03-donor-trust-mr/video.json"
     },
@@ -38275,7 +38275,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "School books, free Last year's books, free | Shodkk",
+          "title": "School books, free – Last year's books, free | Shodkk",
           "description": "New books every year… the cost!\nBooks move on. Learning moves on.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38325,7 +38325,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "स्कूल की किताबें, मुफ़्त पिछले साल की किताबें, मुफ़्त | Shodkk",
+          "title": "स्कूल की किताबें, मुफ़्त – पिछले साल की किताबें, मुफ़्त | Shodkk",
           "description": "हर साल नई किताबें… कितना खर्च!\nकिताबें आगे, पढ़ाई आगे.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38425,7 +38425,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "शालेय पुस्तकं, मोफत मागच्या वर्षीची पुस्तकं, मोफत | Shodkk",
+          "title": "शालेय पुस्तकं, मोफत – मागच्या वर्षीची पुस्तकं, मोफत | Shodkk",
           "description": "दरवर्षी नवी पुस्तकं… किती खर्च!\nपुस्तकं पुढे, शिक्षण पुढे.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38575,7 +38575,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "Your people, one tap away Ask your Samaj for help | Shodkk",
+          "title": "Your people, one tap away – Ask your Samaj for help | Shodkk",
           "description": "New city. Nobody you know.\nYour people, one tap away.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38625,7 +38625,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "अपने लोग, एक टैप पर समाज से मदद माँगें | Shodkk",
+          "title": "अपने लोग, एक टैप पर – समाज से मदद माँगें | Shodkk",
           "description": "नए शहर में, कोई जान-पहचान नहीं\nअपने लोग, एक टैप पर.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38725,7 +38725,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "आपली माणसं, एका टॅपवर समाजाकडे मदत मागा | Shodkk",
+          "title": "आपली माणसं, एका टॅपवर – समाजाकडे मदत मागा | Shodkk",
           "description": "नव्या शहरात, कोणी ओळखीचं नाही\nआपली माणसं, एका टॅपवर.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38875,7 +38875,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "Your family, your Vansha Your family tree, together | Shodkk",
+          "title": "Your family, your Vansha – Your family tree, together | Shodkk",
           "description": "Don't let grandpa's stories fade\nYour family. Your Vansha.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -38925,7 +38925,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "अपना परिवार, अपना वंश आपका परिवार वृक्ष, एक साथ | Shodkk",
+          "title": "अपना परिवार, अपना वंश – आपका परिवार वृक्ष, एक साथ | Shodkk",
           "description": "दादाजी की कहानियाँ खो न जाएँ\nअपना परिवार. अपना वंश.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -39025,7 +39025,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "आपलं कुटुंब, आपला वंश तुमचा कुटुंब वृक्ष, एकत्र | Shodkk",
+          "title": "आपलं कुटुंब, आपला वंश – तुमचा कुटुंब वृक्ष, एकत्र | Shodkk",
           "description": "आजोबांच्या गोष्टी हरवू नयेत\nआपलं कुटुंब. आपला वंश.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -39208,7 +39208,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v07-join-invite-en/video.json"
     },
@@ -39258,7 +39258,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v07-join-invite-hi/video.json"
     },
@@ -39358,7 +39358,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v07-join-invite-mr/video.json"
     },
@@ -39475,7 +39475,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "You decide who sees what No. You decide. | Shodkk",
+          "title": "You decide who sees what | Shodkk",
           "description": "Will everyone see my number?\nBuilt on trust.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -39508,7 +39508,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v08-trust-privacy-en/video.json"
     },
@@ -39558,7 +39558,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v08-trust-privacy-hi/video.json"
     },
@@ -39658,7 +39658,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v08-trust-privacy-mr/video.json"
     },
@@ -39775,7 +39775,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "भरोसे का इंसान, समाज में ही गूगल पर सब अनजान | Shodkk",
+          "title": "भरोसे का इंसान, समाज में ही – गूगल पर सब अनजान | Shodkk",
           "description": "नया शहर… डॉक्टर, वकील, सीए कौन?\nभरोसा, अपनों पर.\nन्योता माँगें · shodkk.org\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -39825,7 +39825,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "विश्वासाचा माणूस, समाजातच गूगलवर सगळे अनोळखी | Shodkk",
+          "title": "विश्वासाचा माणूस, समाजातच – गूगलवर सगळे अनोळखी | Shodkk",
           "description": "नवीन शहर… डॉक्टर, वकील, सीए कोण?\nविश्वास, आपल्या माणसांवर.\nआमंत्रण मागा · shodkk.org\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -39925,7 +39925,7 @@
       "height": 1920,
       "captions": {
         "youtube": {
-          "title": "पुण्यात नोकरी? समाज आधीच तिथे खोली कुठे? जेवण कुठे? | Shodkk",
+          "title": "पुण्यात नोकरी? समाज आधीच तिथे – खोली कुठे? जेवण कुठे? | Shodkk",
           "description": "पुण्यात नोकरी लागली… तिथे कोणी नाही\nशहर नवीन, माणसं आपली.\nआमंत्रण मागा · shodkk.org\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
         }
       },
@@ -40108,7 +40108,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v15-every-rupee-hi/video.json"
     },
@@ -40158,7 +40158,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v15-every-rupee-mr/video.json"
     },
@@ -40208,7 +40208,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v18-monthly-rounds-hi/video.json"
     },
@@ -40258,7 +40258,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v18-monthly-rounds-mr/video.json"
     },
@@ -40308,7 +40308,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp01-apply-first-hi/video.json"
     },
@@ -40358,7 +40358,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp01-apply-first-mr/video.json"
     },
@@ -40408,7 +40408,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp02-savitri-door-hi/video.json"
     },
@@ -40458,7 +40458,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp02-savitri-door-mr/video.json"
     },
@@ -40508,7 +40508,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp03-next-month-hi/video.json"
     },
@@ -40558,7 +40558,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp03-next-month-mr/video.json"
     },
@@ -40608,7 +40608,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp04-rs200-hi/video.json"
     },
@@ -40658,7 +40658,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp04-rs200-mr/video.json"
     },
@@ -41008,7 +41008,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp08-that-uncle-hi/video.json"
     },
@@ -41058,7 +41058,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp08-that-uncle-mr/video.json"
     },
@@ -41108,7 +41108,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp09-meeting-qr-hi/video.json"
     },
@@ -41158,7 +41158,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp09-meeting-qr-mr/video.json"
     },
@@ -41208,7 +41208,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp10-baba-name-hi/video.json"
     },
@@ -41258,7 +41258,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp10-baba-name-mr/video.json"
     },
@@ -41308,7 +41308,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp11-only-200-hi/video.json"
     },
@@ -41358,7 +41358,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp11-only-200-mr/video.json"
     },
@@ -41408,7 +41408,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp12-not-enough-hi/video.json"
     },
@@ -41458,7 +41458,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp12-not-enough-mr/video.json"
     },
@@ -41608,7 +41608,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp14-shodhak-name-mr/video.json"
     },
@@ -41708,7 +41708,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_shodkk-explainer-mr/video.json"
     },
