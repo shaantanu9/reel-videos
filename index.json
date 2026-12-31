@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:50:11+05:30",
+  "updated": "2026-12-31T10:53:59+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -53703,6 +53703,3006 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-19_web-huggingface-co-mr/video.json"
+    },
+    "vyblyst-2026-12-31-q01-open-source-alternative": {
+      "channel": "vyblyst",
+      "title": "How do I find an open source alternative to an app I pay for?",
+      "language": "en",
+      "created": "2026-12-31T10:33:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q01-open-source-alternative.mp4",
+      "sha256": "781a17034e917a1a8576b424bd81375bdb9a1829821722f98a53db785f0e5dc3",
+      "bytes": 10804690,
+      "duration_s": 42.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Write down the one job you use the app for, search for that job and not the brand, then check three things: the licence, the date of the last update, and how hard it is to set up. VybLyst lists open-source and self-hosted projects with their source links and tags.\n\nThis video answers: open source alternative to popular software, best open source apps, self hosted apps.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I find an open source alternative to an app I pay for?",
+          "description": "Write down the one job you use the app for, search for that job and not the brand, then check three things: the licence, the date of the last update, and how hard it is to set up. VybLyst lists open-source and self-hosted projects with their source links and tags.\n\nThis video answers: open source alternative to popular software, best open source apps, self hosted apps.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q01-open-source-alternative/video.json"
+    },
+    "vyblyst-2026-12-31-q02-photoshop-alternative": {
+      "channel": "vyblyst",
+      "title": "Is there an open source alternative to Photoshop?",
+      "language": "en",
+      "created": "2026-12-31T10:33:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q02-photoshop-alternative.mp4",
+      "sha256": "19b301ae8a0f321eedc09bcf975fc26326b45c61ec9af3311d8f31daaafe963c",
+      "bytes": 12886887,
+      "duration_s": 50.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. GIMP is the well-known open source choice for photo editing, and Krita is strong for drawing and painting. Neither is a copy of Photoshop, so try your real job in one before you cancel anything.\n\nThis video answers: open source alternative to Photoshop, free photo editor open source, gimp vs photoshop, krita for drawing.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there an open source alternative to Photoshop?",
+          "description": "Yes. GIMP is the well-known open source choice for photo editing, and Krita is strong for drawing and painting. Neither is a copy of Photoshop, so try your real job in one before you cancel anything.\n\nThis video answers: open source alternative to Photoshop, free photo editor open source, gimp vs photoshop, krita for drawing.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q02-photoshop-alternative/video.json"
+    },
+    "vyblyst-2026-12-31-q03-office-alternative": {
+      "channel": "vyblyst",
+      "title": "Is there an open source alternative to Microsoft Office?",
+      "language": "en",
+      "created": "2026-12-31T10:33:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q03-office-alternative.mp4",
+      "sha256": "fa0b07f02fa772f143ebfbb747262bba0dd5a806bb7f4da3e7c4a1920093b8b4",
+      "bytes": 14067798,
+      "duration_s": 54.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. LibreOffice is the well-known open source office suite, with a writer, a spreadsheet and slides. It opens most Office files, but test your most complicated document first, because layouts can shift.\n\nThis video answers: open source alternative to Microsoft Office, libreoffice vs microsoft office, free office suite open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there an open source alternative to Microsoft Office?",
+          "description": "Yes. LibreOffice is the well-known open source office suite, with a writer, a spreadsheet and slides. It opens most Office files, but test your most complicated document first, because layouts can shift.\n\nThis video answers: open source alternative to Microsoft Office, libreoffice vs microsoft office, free office suite open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q03-office-alternative/video.json"
+    },
+    "vyblyst-2026-12-31-q04-google-photos-self-hosted": {
+      "channel": "vyblyst",
+      "title": "Is there a self hosted alternative to Google Photos?",
+      "language": "en",
+      "created": "2026-12-31T10:33:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q04-google-photos-self-hosted.mp4",
+      "sha256": "8f38573b7ab160c4f48f8ae67015d58b943259182ba802a251b82137a52bf7fa",
+      "bytes": 13437594,
+      "duration_s": 52.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. Immich is a popular open source choice with a phone app and automatic backup. You need a computer that stays on, and a second copy of the photos somewhere else.\n\nThis video answers: self hosted alternative to Google Photos, immich setup, self hosted photo backup, private photo storage.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there a self hosted alternative to Google Photos?",
+          "description": "Yes. Immich is a popular open source choice with a phone app and automatic backup. You need a computer that stays on, and a second copy of the photos somewhere else.\n\nThis video answers: self hosted alternative to Google Photos, immich setup, self hosted photo backup, private photo storage.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q04-google-photos-self-hosted/video.json"
+    },
+    "vyblyst-2026-12-31-q05-google-drive-self-hosted": {
+      "channel": "vyblyst",
+      "title": "Is there a self hosted alternative to Google Drive?",
+      "language": "en",
+      "created": "2026-12-31T10:33:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q05-google-drive-self-hosted.mp4",
+      "sha256": "17f9e0ad93864e4a0057a983ad36add01e38e15f2effcc558bf79e9b3136bfcc",
+      "bytes": 13739597,
+      "duration_s": 53.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. Nextcloud is a well-known open source option for syncing and sharing files from your own server. You become the person who updates it and backs it up.\n\nThis video answers: self hosted alternative to Google Drive, nextcloud setup, self hosted cloud storage.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there a self hosted alternative to Google Drive?",
+          "description": "Yes. Nextcloud is a well-known open source option for syncing and sharing files from your own server. You become the person who updates it and backs it up.\n\nThis video answers: self hosted alternative to Google Drive, nextcloud setup, self hosted cloud storage.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q05-google-drive-self-hosted/video.json"
+    },
+    "vyblyst-2026-12-31-q06-notion-self-hosted": {
+      "channel": "vyblyst",
+      "title": "Is there a self hosted alternative to Notion?",
+      "language": "en",
+      "created": "2026-12-31T10:33:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q06-notion-self-hosted.mp4",
+      "sha256": "aab0c5eacdc9879205f9c40f7a96db7e85ee4c47a7b694a987d14c1023e995b5",
+      "bytes": 13712744,
+      "duration_s": 53.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. AppFlowy is one open source option for notes and databases, and Joplin is a good one if you mainly need notes. Export your pages first and check what survives the move.\n\nThis video answers: self hosted alternative to Notion, open source notion alternative, appflowy.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there a self hosted alternative to Notion?",
+          "description": "Yes. AppFlowy is one open source option for notes and databases, and Joplin is a good one if you mainly need notes. Export your pages first and check what survives the move.\n\nThis video answers: self hosted alternative to Notion, open source notion alternative, appflowy.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q06-notion-self-hosted/video.json"
+    },
+    "vyblyst-2026-12-31-q07-spotify-self-hosted": {
+      "channel": "vyblyst",
+      "title": "Is there a self hosted alternative to Spotify?",
+      "language": "en",
+      "created": "2026-12-31T10:33:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q07-spotify-self-hosted.mp4",
+      "sha256": "81d74036aef511997e0a437bc92bcf15509c5b96d4b76ff3fc9ac9d20b04937b",
+      "bytes": 13499621,
+      "duration_s": 52.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "You can stream your own music files with an open source server such as Navidrome or Jellyfin. It does not give you Spotify's catalogue. You only get the music you own.\n\nThis video answers: self hosted alternative to Spotify, navidrome, self hosted music server, stream my own music.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there a self hosted alternative to Spotify?",
+          "description": "You can stream your own music files with an open source server such as Navidrome or Jellyfin. It does not give you Spotify's catalogue. You only get the music you own.\n\nThis video answers: self hosted alternative to Spotify, navidrome, self hosted music server, stream my own music.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q07-spotify-self-hosted/video.json"
+    },
+    "vyblyst-2026-12-31-q08-obsidian-alternative": {
+      "channel": "vyblyst",
+      "title": "Is there an open source alternative to Obsidian?",
+      "language": "en",
+      "created": "2026-12-31T10:33:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q08-obsidian-alternative.mp4",
+      "sha256": "a5663a3040b1d678c40fe2451112a85605a77879a078b21412a6bea9134ec3c2",
+      "bytes": 13091748,
+      "duration_s": 51.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. Logseq and Joplin are both open source note apps. Obsidian keeps notes as plain Markdown files, so your writing is easy to take with you, though plugins and special features may not follow.\n\nThis video answers: open source alternative to Obsidian, logseq vs obsidian, joplin notes, markdown notes app open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is there an open source alternative to Obsidian?",
+          "description": "Yes. Logseq and Joplin are both open source note apps. Obsidian keeps notes as plain Markdown files, so your writing is easy to take with you, though plugins and special features may not follow.\n\nThis video answers: open source alternative to Obsidian, logseq vs obsidian, joplin notes, markdown notes app open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q08-obsidian-alternative/video.json"
+    },
+    "vyblyst-2026-12-31-q09-what-are-self-hosted-apps": {
+      "channel": "vyblyst",
+      "title": "What are self hosted apps?",
+      "language": "en",
+      "created": "2026-12-31T10:33:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q09-what-are-self-hosted-apps.mp4",
+      "sha256": "c852a3e47b1dfc18b093fa83d3854eee93e7b8de2d60cf8ae98dabec2c63d25a",
+      "bytes": 13358115,
+      "duration_s": 51.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Self hosted apps are programs you run on a computer you control, at home or on a rented server, instead of using a company's online service. You get control, and also the upkeep.\n\nThis video answers: what are self hosted apps, self hosted apps, what is self hosting, self hosted meaning, self hosting for beginners.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What are self hosted apps?",
+          "description": "Self hosted apps are programs you run on a computer you control, at home or on a rented server, instead of using a company's online service. You get control, and also the upkeep.\n\nThis video answers: what are self hosted apps, self hosted apps, what is self hosting, self hosted meaning, self hosting for beginners.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q09-what-are-self-hosted-apps/video.json"
+    },
+    "vyblyst-2026-12-31-q10-what-to-self-host-first": {
+      "channel": "vyblyst",
+      "title": "What should I self host first?",
+      "language": "en",
+      "created": "2026-12-31T10:33:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q10-what-to-self-host-first.mp4",
+      "sha256": "e679e15aea109c1a730f8ec8f2bd199a2a1c29619c8226980dfb806ab1750daa",
+      "bytes": 13744817,
+      "duration_s": 53.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Start with something useful that will not hurt if it breaks, such as a bookmark manager, a recipe book or an RSS reader. Leave passwords, email and your only photo copy for much later.\n\nThis video answers: self hosting for beginners, self hosting beginners guide, self hosted alternatives, self hosting ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What should I self host first?",
+          "description": "Start with something useful that will not hurt if it breaks, such as a bookmark manager, a recipe book or an RSS reader. Leave passwords, email and your only photo copy for much later.\n\nThis video answers: self hosting for beginners, self hosting beginners guide, self hosted alternatives, self hosting ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q10-what-to-self-host-first/video.json"
+    },
+    "vyblyst-2026-12-31-q11-best-docker-apps-home-server": {
+      "channel": "vyblyst",
+      "title": "What are the best Docker apps for a home server?",
+      "language": "en",
+      "created": "2026-12-31T10:33:48+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q11-best-docker-apps-home-server.mp4",
+      "sha256": "a97317f044cc328f6b343efed3521aa2d1eadf66849507ee8c3ba24ef4c5ed7e",
+      "bytes": 12509360,
+      "duration_s": 48.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "The best ones solve a problem you have at home, usually photo backup, file sync, a media library, a password vault or an ad blocker. Install one at a time and keep the data in folders you back up.\n\nThis video answers: best Docker apps for home server, docker home server, self hosted docker apps, home server ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What are the best Docker apps for a home server?",
+          "description": "The best ones solve a problem you have at home, usually photo backup, file sync, a media library, a password vault or an ad blocker. Install one at a time and keep the data in folders you back up.\n\nThis video answers: best Docker apps for home server, docker home server, self hosted docker apps, home server ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q11-best-docker-apps-home-server/video.json"
+    },
+    "vyblyst-2026-12-31-q12-self-host-old-laptop": {
+      "channel": "vyblyst",
+      "title": "Can I self host on an old laptop?",
+      "language": "en",
+      "created": "2026-12-31T10:33:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q12-self-host-old-laptop.mp4",
+      "sha256": "23cb6e6676ef54080286435ad3d350962b58d6a94b5ac394bcb3a225a9917ccd",
+      "bytes": 14000320,
+      "duration_s": 54.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes, for light jobs like file sync, notes or a music server. Put a current Linux on it, use a cable if you can, keep it cool and check the battery for swelling.\n\nThis video answers: self host on old laptop, old laptop home server, linux server old laptop, repurpose old laptop.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Can I self host on an old laptop?",
+          "description": "Yes, for light jobs like file sync, notes or a music server. Put a current Linux on it, use a cable if you can, keep it cool and check the battery for swelling.\n\nThis video answers: self host on old laptop, old laptop home server, linux server old laptop, repurpose old laptop.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q12-self-host-old-laptop/video.json"
+    },
+    "vyblyst-2026-12-31-q13-self-host-raspberry-pi": {
+      "channel": "vyblyst",
+      "title": "Can I self host on a Raspberry Pi?",
+      "language": "en",
+      "created": "2026-12-31T10:33:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q13-self-host-raspberry-pi.mp4",
+      "sha256": "d850019a2c1234401224363c9538ac12ebe19410d7f265b5bf405dca2f0340b5",
+      "bytes": 12835398,
+      "duration_s": 49.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. A Raspberry Pi handles light services well, such as an ad blocker, notes or file sync. Heavy work like converting video is where it struggles. Use a good power supply and keep a backup of the card.\n\nThis video answers: self host on raspberry pi, raspberry pi home server, raspberry pi self hosted projects, can you self host on a raspberry pi, what can i self host on a raspberry pi.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Can I self host on a Raspberry Pi?",
+          "description": "Yes. A Raspberry Pi handles light services well, such as an ad blocker, notes or file sync. Heavy work like converting video is where it struggles. Use a good power supply and keep a backup of the card.\n\nThis video answers: self host on raspberry pi, raspberry pi home server, raspberry pi self hosted projects, can you self host on a raspberry pi, what can i self host on a raspberry pi.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q13-self-host-raspberry-pi/video.json"
+    },
+    "vyblyst-2026-12-31-q14-is-self-hosting-safe": {
+      "channel": "vyblyst",
+      "title": "Is self hosting safe?",
+      "language": "en",
+      "created": "2026-12-31T10:33:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q14-is-self-hosting-safe.mp4",
+      "sha256": "cede9f4286bdb2218969b631abeee1e65b384c12abb02076e20690485af463ee",
+      "bytes": 13215683,
+      "duration_s": 51.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "It can be, if you keep it updated, use strong unique passwords with two step login, keep backups, and do not open it to the whole internet unless you know why. A VPN is a safer way in.\n\nThis video answers: is self hosting safe, self hosting security, secure home server.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is self hosting safe?",
+          "description": "It can be, if you keep it updated, use strong unique passwords with two step login, keep backups, and do not open it to the whole internet unless you know why. A VPN is a safer way in.\n\nThis video answers: is self hosting safe, self hosting security, secure home server.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q14-is-self-hosting-safe/video.json"
+    },
+    "vyblyst-2026-12-31-q15-self-hosting-cheaper": {
+      "channel": "vyblyst",
+      "title": "Is self hosting cheaper than paying?",
+      "language": "en",
+      "created": "2026-12-31T10:33:54+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q15-self-hosting-cheaper.mp4",
+      "sha256": "3a5fe06b150cb0657531fcae21f1dda6221425b73b03260b32c3cb1b67399bf9",
+      "bytes": 12915792,
+      "duration_s": 50.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Sometimes. Add up the hardware or server rent, electricity, a second backup and your own hours, then compare that with one year of the subscription. For one small service, paying can be cheaper.\n\nThis video answers: self hosting cost, is self hosting cheaper, is self hosting cheaper than cloud, cloud vs self hosted cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is self hosting cheaper than paying?",
+          "description": "Sometimes. Add up the hardware or server rent, electricity, a second backup and your own hours, then compare that with one year of the subscription. For one small service, paying can be cheaper.\n\nThis video answers: self hosting cost, is self hosting cheaper, is self hosting cheaper than cloud, cloud vs self hosted cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q15-self-hosting-cheaper/video.json"
+    },
+    "vyblyst-2026-12-31-q16-what-is-open-source": {
+      "channel": "vyblyst",
+      "title": "What is open source software?",
+      "language": "en",
+      "created": "2026-12-31T10:33:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q16-what-is-open-source.mp4",
+      "sha256": "5be32170fa660bcf6b85959cc8a6131f8cd9a87e82e083d599e27c541ebd4087",
+      "bytes": 13103249,
+      "duration_s": 50.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Open source software publishes its source code under a licence that lets people use, read, change and share it. The licence sets the exact rules.\n\nThis video answers: what is open source software, open source meaning, best open source software.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What is open source software?",
+          "description": "Open source software publishes its source code under a licence that lets people use, read, change and share it. The licence sets the exact rules.\n\nThis video answers: what is open source software, open source meaning, best open source software.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q16-what-is-open-source/video.json"
+    },
+    "vyblyst-2026-12-31-q17-is-open-source-free": {
+      "channel": "vyblyst",
+      "title": "Is open source really free?",
+      "language": "en",
+      "created": "2026-12-31T10:33:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q17-is-open-source-free.mp4",
+      "sha256": "de8bd860b7a00b53238e8c3a537d1b5c8097ff43d885289eb631cb4834ca46cd",
+      "bytes": 12211713,
+      "duration_s": 47.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "The licence usually costs nothing. Running it can still cost you hosting, setup time and support, and some projects sell a hosted version to pay their bills.\n\nThis video answers: is open source really free, is open source free, open source cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Is open source really free?",
+          "description": "The licence usually costs nothing. Running it can still cost you hosting, setup time and support, and some projects sell a hosted version to pay their bills.\n\nThis video answers: is open source really free, is open source free, open source cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q17-is-open-source-free/video.json"
+    },
+    "vyblyst-2026-12-31-q18-open-source-vs-free": {
+      "channel": "vyblyst",
+      "title": "What is the difference between open source and free?",
+      "language": "en",
+      "created": "2026-12-31T10:33:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q18-open-source-vs-free.mp4",
+      "sha256": "b219de29e5a04e4fee0a7c5c3bbeaba2ba15b07ca0b19d764e6fd8dd1f65e20c",
+      "bytes": 12589036,
+      "duration_s": 49.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Free of charge means you pay nothing. Open source means the licence lets you see, change and share the code. A program can be one without the other.\n\nThis video answers: difference between open source and free software, open source vs free software, difference between freeware and open source, is freeware open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What is the difference between open source and free?",
+          "description": "Free of charge means you pay nothing. Open source means the licence lets you see, change and share the code. A program can be one without the other.\n\nThis video answers: difference between open source and free software, open source vs free software, difference between freeware and open source, is freeware open source.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q18-open-source-vs-free/video.json"
+    },
+    "vyblyst-2026-12-31-q19-choose-software-license": {
+      "channel": "vyblyst",
+      "title": "How do I choose a software license?",
+      "language": "en",
+      "created": "2026-12-31T10:34:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q19-choose-software-license.mp4",
+      "sha256": "efb7fc16ad3317f61f55490c2fd31d2405b193ceef1c0df39ec05f2deae5117a",
+      "bytes": 12596642,
+      "duration_s": 48.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Decide what others may do. MIT is short and permissive, Apache 2.0 also covers patents, and GPL asks people who distribute changed versions to share their code too. If money or a company depends on it, ask a lawyer.\n\nThis video answers: how to choose a software license, how to choose software license, mit vs gpl, apache license.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I choose a software license?",
+          "description": "Decide what others may do. MIT is short and permissive, Apache 2.0 also covers patents, and GPL asks people who distribute changed versions to share their code too. If money or a company depends on it, ask a lawyer.\n\nThis video answers: how to choose a software license, how to choose software license, mit vs gpl, apache license.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q19-choose-software-license/video.json"
+    },
+    "vyblyst-2026-12-31-q20-github-project-alive": {
+      "channel": "vyblyst",
+      "title": "How do I know if a GitHub project is still alive?",
+      "language": "en",
+      "created": "2026-12-31T10:34:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q20-github-project-alive.mp4",
+      "sha256": "6b0b3644ef4390d0b66998bdcfe8193e04a14a664d260d7306898c8381152f65",
+      "bytes": 13272158,
+      "duration_s": 51.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Check the date of the last commit and release, whether recent issues get replies, and whether the repository is marked archived. A quiet, finished tool can still be fine.\n\nThis video answers: github last commit, abandoned open source projects, github last commit date.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I know if a GitHub project is still alive?",
+          "description": "Check the date of the last commit and release, whether recent issues get replies, and whether the repository is marked archived. A quiet, finished tool can still be fine.\n\nThis video answers: github last commit, abandoned open source projects, github last commit date.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q20-github-project-alive/video.json"
+    },
+    "vyblyst-2026-12-31-q21-choose-software-no-regret": {
+      "channel": "vyblyst",
+      "title": "How do I choose software without regret?",
+      "language": "en",
+      "created": "2026-12-31T10:34:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q21-choose-software-no-regret.mp4",
+      "sha256": "33017a1a8eba19f4da7b7f230c26f07e93fe45fabc59b0efae1bcbf13f963690",
+      "bytes": 12275991,
+      "duration_s": 48.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Write your three must haves first, try each option with your own real data for a week, and check that you can export everything before you commit.\n\nThis video answers: how to choose software, choosing the right tool, choosing the right tool for the job, how to choose software license.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I choose software without regret?",
+          "description": "Write your three must haves first, try each option with your own real data for a week, and check that you can export everything before you commit.\n\nThis video answers: how to choose software, choosing the right tool, choosing the right tool for the job, how to choose software license.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q21-choose-software-no-regret/video.json"
+    },
+    "vyblyst-2026-12-31-q22-compare-two-tools": {
+      "channel": "vyblyst",
+      "title": "How do I compare two software tools?",
+      "language": "en",
+      "created": "2026-12-31T10:34:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q22-compare-two-tools.mp4",
+      "sha256": "c45457d935493e8abb8650c61709900ef2ac675dc1abc7c3c9ba717d1641c8f6",
+      "bytes": 12498810,
+      "duration_s": 49.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Give both the same real task, then score them on the few things you care about, such as time taken, price, export and who maintains them. Ignore features you will never use.\n\nThis video answers: how to compare software, compare two tools, tool vs tool.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I compare two software tools?",
+          "description": "Give both the same real task, then score them on the few things you care about, such as time taken, price, export and who maintains them. Ignore features you will never use.\n\nThis video answers: how to compare software, compare two tools, tool vs tool.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q22-compare-two-tools/video.json"
+    },
+    "vyblyst-2026-12-31-q23-stop-paying-subscriptions": {
+      "channel": "vyblyst",
+      "title": "How do I stop paying for so many subscriptions?",
+      "language": "en",
+      "created": "2026-12-31T10:34:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q23-stop-paying-subscriptions.mp4",
+      "sha256": "7346df73ec2e3d06a4db10b272bea6ff6165ff9c4e58c61042cb1b20876d60e9",
+      "bytes": 12606237,
+      "duration_s": 48.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "List every charge from your bank and app store statements, cancel what you did not use last month, and for the rest ask whether one tool or a free open source one can do that job.\n\nThis video answers: how to cancel subscriptions, too many subscriptions, save money on subscriptions.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I stop paying for so many subscriptions?",
+          "description": "List every charge from your bank and app store statements, cancel what you did not use last month, and for the rest ask whether one tool or a free open source one can do that job.\n\nThis video answers: how to cancel subscriptions, too many subscriptions, save money on subscriptions.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q23-stop-paying-subscriptions/video.json"
+    },
+    "vyblyst-2026-12-31-q24-leave-tool-keep-data": {
+      "channel": "vyblyst",
+      "title": "How do I leave a tool without losing my data?",
+      "language": "en",
+      "created": "2026-12-31T10:34:10+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q24-leave-tool-keep-data.mp4",
+      "sha256": "9a4ee4fdb435155df554b6ebbcf01981f1dda5daf4c6b3ee15df2f8afbd071fd",
+      "bytes": 12491289,
+      "duration_s": 48.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Export everything first in a common format such as CSV or plain text, open the export to check it, and keep the old account running until the new tool has worked for a few weeks.\n\nThis video answers: data migration checklist, leave an app, data migration checklist template.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I leave a tool without losing my data?",
+          "description": "Export everything first in a common format such as CSV or plain text, open the export to check it, and keep the old account running until the new tool has worked for a few weeks.\n\nThis video answers: data migration checklist, leave an app, data migration checklist template.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q24-leave-tool-keep-data/video.json"
+    },
+    "vyblyst-2026-12-31-q25-free-tools-developers": {
+      "channel": "vyblyst",
+      "title": "What are the best free tools for developers?",
+      "language": "en",
+      "created": "2026-12-31T10:34:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q25-free-tools-developers.mp4",
+      "sha256": "c8f7d5677d88704df5d657a8ffe433781ca14b4e78cc0bf95f59d002f23adb03",
+      "bytes": 12846096,
+      "duration_s": 49.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Start with the jobs you repeat daily, version control, an editor, testing an API, looking at a database, and pick one well maintained free tool for each. There is no single best list for everyone.\n\nThis video answers: free developer tools, open source dev tools, tools for programmers.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What are the best free tools for developers?",
+          "description": "Start with the jobs you repeat daily, version control, an editor, testing an API, looking at a database, and pick one well maintained free tool for each. There is no single best list for everyone.\n\nThis video answers: free developer tools, open source dev tools, tools for programmers.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q25-free-tools-developers/video.json"
+    },
+    "vyblyst-2026-12-31-q26-open-source-ai-tools": {
+      "channel": "vyblyst",
+      "title": "What are open source AI tools?",
+      "language": "en",
+      "created": "2026-12-31T10:34:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q26-open-source-ai-tools.mp4",
+      "sha256": "88c0a00d9f57e5aea87c269875d59432444916023ca3cdfefb998e4f8cbc6cd7",
+      "bytes": 12794716,
+      "duration_s": 49.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "They are AI programs and models whose code, and sometimes model files, are shared so you can run or change them. Check the licence of the model as well as the code, and see what hardware it needs.\n\nThis video answers: what are open source AI tools, open source ai tools, best open source ai, run ai locally, self hosted ai.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What are open source AI tools?",
+          "description": "They are AI programs and models whose code, and sometimes model files, are shared so you can run or change them. Check the licence of the model as well as the code, and see what hardware it needs.\n\nThis video answers: what are open source AI tools, open source ai tools, best open source ai, run ai locally, self hosted ai.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q26-open-source-ai-tools/video.json"
+    },
+    "vyblyst-2026-12-31-q27-python-tools-github": {
+      "channel": "vyblyst",
+      "title": "How do I find Python tools on GitHub?",
+      "language": "en",
+      "created": "2026-12-31T10:34:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q27-python-tools-github.mp4",
+      "sha256": "420f6db66b63d808700b71a4c3d43ef072c327c8850a1ebb532caf5fb2c88dda",
+      "bytes": 14196121,
+      "duration_s": 54.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "In GitHub search, type what the tool should do, then add language:python, sort by recently updated or stars, and add pushed: with a date to hide old projects. Read the README before installing.\n\nThis video answers: github search python, awesome python libraries, github advanced search.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I find Python tools on GitHub?",
+          "description": "In GitHub search, type what the tool should do, then add language:python, sort by recently updated or stars, and add pushed: with a date to hide old projects. Read the README before installing.\n\nThis video answers: github search python, awesome python libraries, github advanced search.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q27-python-tools-github/video.json"
+    },
+    "vyblyst-2026-12-31-q28-promote-open-source": {
+      "channel": "vyblyst",
+      "title": "How do I promote my open source project?",
+      "language": "en",
+      "created": "2026-12-31T10:34:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q28-promote-open-source.mp4",
+      "sha256": "3d5e883a27ea67359881ea8c36a9a3895f13a68f7c910b8e619fdb99bf90284b",
+      "bytes": 13982796,
+      "duration_s": 54.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Make the first screen of your README show what it does, write one honest post about the problem it solves, share it where people already discuss that problem, and list it in directories.\n\nThis video answers: how to promote an open source project, how to promote open source project, open source marketing.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I promote my open source project?",
+          "description": "Make the first screen of your README show what it does, write one honest post about the problem it solves, share it where people already discuss that problem, and list it in directories.\n\nThis video answers: how to promote an open source project, how to promote open source project, open source marketing.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q28-promote-open-source/video.json"
+    },
+    "vyblyst-2026-12-31-q29-more-github-stars": {
+      "channel": "vyblyst",
+      "title": "How do I get more stars on GitHub?",
+      "language": "en",
+      "created": "2026-12-31T10:34:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q29-more-github-stars.mp4",
+      "sha256": "e8670ac85691c1664ef0a8863c3b139020c681baf8276b197ce8add8c675fdc6",
+      "bytes": 12342231,
+      "duration_s": 47.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Stars follow usefulness that people can see. Give a clear README with a demo, a setup that works on the first try, the right topics, and tell people who have the problem. Never buy or swap stars.\n\nThis video answers: how to get more stars on GitHub, how to get github stars, improve readme.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I get more stars on GitHub?",
+          "description": "Stars follow usefulness that people can see. Give a clear README with a demo, a setup that works on the first try, the right topics, and tell people who have the problem. Never buy or swap stars.\n\nThis video answers: how to get more stars on GitHub, how to get github stars, improve readme.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q29-more-github-stars/video.json"
+    },
+    "vyblyst-2026-12-31-q30-get-first-users": {
+      "channel": "vyblyst",
+      "title": "How do I get my first users?",
+      "language": "en",
+      "created": "2026-12-31T10:34:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q30-get-first-users.mp4",
+      "sha256": "e652efabd0e48cc5f36912530b0df8a577327994676508ede42ab6acddc98292",
+      "bytes": 12224397,
+      "duration_s": 47.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Find ten people who have the problem, ask how they handle it today, and let them try your product while you watch. Do this by hand before spending on ads.\n\nThis video answers: how to get your first users, how to get first users, first ten customers.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I get my first users?",
+          "description": "Find ten people who have the problem, ask how they handle it today, and let them try your product while you watch. Do this by hand before spending on ads.\n\nThis video answers: how to get your first users, how to get first users, first ten customers.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q30-get-first-users/video.json"
+    },
+    "vyblyst-2026-12-31-q31-first-users-app": {
+      "channel": "vyblyst",
+      "title": "How do I get my first users for an app?",
+      "language": "en",
+      "created": "2026-12-31T10:34:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q31-first-users-app.mp4",
+      "sha256": "457032ac9d28795d3a6c4ab23612595d71939d2a40e88c9362050a724b39eb40",
+      "bytes": 13208668,
+      "duration_s": 50.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Ask people who have the exact problem to test it, go where they already gather, make installing take one link, and reply to every early comment. A store listing alone rarely brings anyone.\n\nThis video answers: how to get first users for app, how to get app users, how to get users for new app, app launch guide.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I get my first users for an app?",
+          "description": "Ask people who have the exact problem to test it, go where they already gather, make installing take one link, and reply to every early comment. A store listing alone rarely brings anyone.\n\nThis video answers: how to get first users for app, how to get app users, how to get users for new app, app launch guide.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q31-first-users-app/video.json"
+    },
+    "vyblyst-2026-12-31-q32-first-users-saas": {
+      "channel": "vyblyst",
+      "title": "How do I get first users for a SaaS?",
+      "language": "en",
+      "created": "2026-12-31T10:34:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q32-first-users-saas.mp4",
+      "sha256": "5b0c179aee63e29a4be16d771d2411747bbfe167bf6e2065e31d045d4c951801",
+      "bytes": 11982325,
+      "duration_s": 46.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Pick one narrow kind of customer, find the places they talk about the problem, offer to set it up for them yourself, and ask the happy ones who else needs it.\n\nThis video answers: how to get first users for saas, first saas customers, validate saas idea.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I get first users for a SaaS?",
+          "description": "Pick one narrow kind of customer, find the places they talk about the problem, offer to set it up for them yourself, and ask the happy ones who else needs it.\n\nThis video answers: how to get first users for saas, first saas customers, validate saas idea.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q32-first-users-saas/video.json"
+    },
+    "vyblyst-2026-12-31-q33-submit-startup-free": {
+      "channel": "vyblyst",
+      "title": "Where can I submit my startup for free?",
+      "language": "en",
+      "created": "2026-12-31T10:34:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q33-submit-startup-free.mp4",
+      "sha256": "a4abdecf6606fa3becf902c98e13a55abe780eab8cb049eb3a0ee54f04ce27f5",
+      "bytes": 13181005,
+      "duration_s": 50.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Look for directories that fit your kind of product, check that listing is free and the site is still updated, and prepare one short and one long description once. VybLyst lists products free, with review within forty eight hours.\n\nThis video answers: free startup directories, startup listing sites, free startup listing sites.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Where can I submit my startup for free?",
+          "description": "Look for directories that fit your kind of product, check that listing is free and the site is still updated, and prepare one short and one long description once. VybLyst lists products free, with review within forty eight hours.\n\nThis video answers: free startup directories, startup listing sites, free startup listing sites.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q33-submit-startup-free/video.json"
+    },
+    "vyblyst-2026-12-31-q34-free-product-hunt-alternatives": {
+      "channel": "vyblyst",
+      "title": "What are free Product Hunt alternatives?",
+      "language": "en",
+      "created": "2026-12-31T10:34:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q34-free-product-hunt-alternatives.mp4",
+      "sha256": "c8d521916808ae0b2be6af119e33073b30f97a5e5c1ac9ea6a0e854b5a8e318d",
+      "bytes": 13391279,
+      "duration_s": 51.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Launch directories, niche communities, developer forums and your own list all work. VybLyst is one small directory where listing is free. No single site replaces talking to the people who need your product.\n\nThis video answers: free Product Hunt alternatives, best product hunt alternatives, product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What are free Product Hunt alternatives?",
+          "description": "Launch directories, niche communities, developer forums and your own list all work. VybLyst is one small directory where listing is free. No single site replaces talking to the people who need your product.\n\nThis video answers: free Product Hunt alternatives, best product hunt alternatives, product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q34-free-product-hunt-alternatives/video.json"
+    },
+    "vyblyst-2026-12-31-q35-what-is-saas-directory": {
+      "channel": "vyblyst",
+      "title": "What is a SaaS directory?",
+      "language": "en",
+      "created": "2026-12-31T10:34:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q35-what-is-saas-directory.mp4",
+      "sha256": "30b6e3264185d7b8722d32794a2b8bc95ce9c944ea4cd3b07e1931d6e24ced7d",
+      "bytes": 13712462,
+      "duration_s": 52.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "A SaaS directory is a website that lists software products, sorted by category or tags, so people can find and compare them. Makers usually submit their own product.\n\nThis video answers: saas directory, what is a software directory, saas listing sites.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What is a SaaS directory?",
+          "description": "A SaaS directory is a website that lists software products, sorted by category or tags, so people can find and compare them. Makers usually submit their own product.\n\nThis video answers: saas directory, what is a software directory, saas listing sites.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q35-what-is-saas-directory/video.json"
+    },
+    "vyblyst-2026-12-31-q36-directories-worth-it": {
+      "channel": "vyblyst",
+      "title": "Are startup directories worth it?",
+      "language": "en",
+      "created": "2026-12-31T10:34:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q36-directories-worth-it.mp4",
+      "sha256": "9d44c24a562fba64b667d1b7a7930add4a2ce894c6f90cd9600cecdbd2e6412e",
+      "bytes": 12808094,
+      "duration_s": 49.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "A few relevant free ones are worth an afternoon, mostly for a findable page and a link. Do not expect a flood of users, and be careful with paid packages promising results.\n\nThis video answers: startup directories, startup directories list, free startup directories, directory submission for saas startups.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Are startup directories worth it?",
+          "description": "A few relevant free ones are worth an afternoon, mostly for a findable page and a link. Do not expect a flood of users, and be careful with paid packages promising results.\n\nThis video answers: startup directories, startup directories list, free startup directories, directory submission for saas startups.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q36-directories-worth-it/video.json"
+    },
+    "vyblyst-2026-12-31-q37-launch-a-saas": {
+      "channel": "vyblyst",
+      "title": "How do I launch a SaaS?",
+      "language": "en",
+      "created": "2026-12-31T10:34:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q37-launch-a-saas.mp4",
+      "sha256": "7bcb03dbaa3a7443b4551a00bfe3f8b3a786c1381e50aa5762814f2246f0ec00",
+      "bytes": 12528770,
+      "duration_s": 48.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Get a few people using it first, make sign up and payment work from a stranger's device, write a page that says what it does and costs, then announce it in the places your users read.\n\nThis video answers: how to launch a saas, saas launch checklist, launch a software product, saas go to market for beginners.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I launch a SaaS?",
+          "description": "Get a few people using it first, make sign up and payment work from a stranger's device, write a page that says what it does and costs, then announce it in the places your users read.\n\nThis video answers: how to launch a saas, saas launch checklist, launch a software product, saas go to market for beginners.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q37-launch-a-saas/video.json"
+    },
+    "vyblyst-2026-12-31-q38-launch-no-audience": {
+      "channel": "vyblyst",
+      "title": "How do I launch with no audience?",
+      "language": "en",
+      "created": "2026-12-31T10:34:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q38-launch-no-audience.mp4",
+      "sha256": "a328073946b8bc17f545479a283965c65950c1177354641dd62de2d5d5abe66f",
+      "bytes": 12410690,
+      "duration_s": 47.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Borrow attention honestly. Talk one to one with people who have the problem, help in communities where they are, write pages people can find by searching, and list your product. Audience grows from that.\n\nThis video answers: how to get users for new app, how to get app users, app launch guide, best product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I launch with no audience?",
+          "description": "Borrow attention honestly. Talk one to one with people who have the problem, help in communities where they are, write pages people can find by searching, and list your product. Audience grows from that.\n\nThis video answers: how to get users for new app, how to get app users, app launch guide, best product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q38-launch-no-audience/video.json"
+    },
+    "vyblyst-2026-12-31-q39-what-is-build-in-public": {
+      "channel": "vyblyst",
+      "title": "What does build in public mean?",
+      "language": "en",
+      "created": "2026-12-31T10:34:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q39-what-is-build-in-public.mp4",
+      "sha256": "2ee9c131b7b0344e30514cd0c1600a2799c6b9c56e02d2e8b5779a27a9e05ebe",
+      "bytes": 13445104,
+      "duration_s": 51.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Build in public means sharing the making of your product as it happens, what you shipped, what broke and what you learned, without giving away secrets or private data.\n\nThis video answers: what does build in public mean, build in public, what is building in public, build in public meaning.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What does build in public mean?",
+          "description": "Build in public means sharing the making of your product as it happens, what you shipped, what broke and what you learned, without giving away secrets or private data.\n\nThis video answers: what does build in public mean, build in public, what is building in public, build in public meaning.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q39-what-is-build-in-public/video.json"
+    },
+    "vyblyst-2026-12-31-q40-what-to-post-build-in-public": {
+      "channel": "vyblyst",
+      "title": "What do I post when building in public?",
+      "language": "en",
+      "created": "2026-12-31T10:34:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q40-what-to-post-build-in-public.mp4",
+      "sha256": "5e6a2c4e48ee2d3ba0b09415f609328d93f4dd3972c4d3292cbc4b09a83bb174",
+      "bytes": 13248649,
+      "duration_s": 50.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Post one small true thing at a time, a fix with a before and after, a question you are stuck on, something a user said with permission, or a lesson from a mistake.\n\nThis video answers: build in public examples, founder content ideas, how to build in public, founder post ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What do I post when building in public?",
+          "description": "Post one small true thing at a time, a fix with a before and after, a question you are stuck on, something a user said with permission, or a lesson from a mistake.\n\nThis video answers: build in public examples, founder content ideas, how to build in public, founder post ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q40-what-to-post-build-in-public/video.json"
+    },
+    "vyblyst-2026-12-31-q41-build-in-public-hate-social": {
+      "channel": "vyblyst",
+      "title": "How do I build in public if I hate social media?",
+      "language": "en",
+      "created": "2026-12-31T10:34:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q41-build-in-public-hate-social.mp4",
+      "sha256": "c4aabf697e74dfdb1428b8061e5a6dfe6712015ef1cd109beb508461d03c17d9",
+      "bytes": 12595573,
+      "duration_s": 48.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Use quieter places, a public changelog, a short monthly email, clear release notes or automatic updates from your commits. You still have to tell people where to look.\n\nThis video answers: how to build in public, build in public examples, build in public github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I build in public if I hate social media?",
+          "description": "Use quieter places, a public changelog, a short monthly email, clear release notes or automatic updates from your commits. You still have to tell people where to look.\n\nThis video answers: how to build in public, build in public examples, build in public github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q41-build-in-public-hate-social/video.json"
+    },
+    "vyblyst-2026-12-31-q42-github-commits-updates": {
+      "channel": "vyblyst",
+      "title": "Can my GitHub commits become updates?",
+      "language": "en",
+      "created": "2026-12-31T10:34:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q42-github-commits-updates.mp4",
+      "sha256": "477b957dc5eebad448b835de20b5e065a3c7bf17e8623b3a53d3b69679a8c68a",
+      "bytes": 12581698,
+      "duration_s": 48.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Yes. Release notes can be drafted from commits, and on VybLyst a claimed open-source project can post them as updates, by pressing a button or automatically on each push. Keep secrets out of commit messages.\n\nThis video answers: build in public github, automatic changelog from conventional commits, auto generate changelog from commits.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Can my GitHub commits become updates?",
+          "description": "Yes. Release notes can be drafted from commits, and on VybLyst a claimed open-source project can post them as updates, by pressing a button or automatically on each push. Keep secrets out of commit messages.\n\nThis video answers: build in public github, automatic changelog from conventional commits, auto generate changelog from commits.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q42-github-commits-updates/video.json"
+    },
+    "vyblyst-2026-12-31-q43-write-product-tagline": {
+      "channel": "vyblyst",
+      "title": "How do I write a tagline for my product?",
+      "language": "en",
+      "created": "2026-12-31T10:34:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q43-write-product-tagline.mp4",
+      "sha256": "498858e0235ae6e9cbaafc56991144c261c81bb04d1ff7da48c6a0da6c7a9506",
+      "bytes": 13295284,
+      "duration_s": 51.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Say what it does and for whom in plain words, keep it under about sixty characters, and test it by asking a stranger what they think the product is.\n\nThis video answers: how to write a tagline, product tagline examples, one line pitch.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I write a tagline for my product?",
+          "description": "Say what it does and for whom in plain words, keep it under about sixty characters, and test it by asking a stranger what they think the product is.\n\nThis video answers: how to write a tagline, product tagline examples, one line pitch.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q43-write-product-tagline/video.json"
+    },
+    "vyblyst-2026-12-31-q44-one-sentence-description": {
+      "channel": "vyblyst",
+      "title": "How do I describe my product in one sentence?",
+      "language": "en",
+      "created": "2026-12-31T10:34:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q44-one-sentence-description.mp4",
+      "sha256": "84d17adeb82fe253204579bc526510eae16169ba4ae213e064497957e730a035",
+      "bytes": 13546939,
+      "duration_s": 52.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Try this shape. It helps a certain person do a certain job without a certain pain. Use words your user says, then cut anything that could describe every other product.\n\nThis video answers: one sentence pitch, product description formula, one sentence pitch formula, elevator pitch for an app.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I describe my product in one sentence?",
+          "description": "Try this shape. It helps a certain person do a certain job without a certain pain. Use words your user says, then cut anything that could describe every other product.\n\nThis video answers: one sentence pitch, product description formula, one sentence pitch formula, elevator pitch for an app.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q44-one-sentence-description/video.json"
+    },
+    "vyblyst-2026-12-31-q45-product-page-content": {
+      "channel": "vyblyst",
+      "title": "What should a product page say?",
+      "language": "en",
+      "created": "2026-12-31T10:34:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q45-product-page-content.mp4",
+      "sha256": "484c420a864fa15b094aa78d336782b8a901449c7c6b1869e645b77852e09ee3",
+      "bytes": 13582671,
+      "duration_s": 52.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Say what it is and who it is for, show the real screen, give the price, explain how to start in a few steps, and be honest about what it does not do yet.\n\nThis video answers: product page copy, landing page for app, landing page for app examples.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What should a product page say?",
+          "description": "Say what it is and who it is for, show the real screen, give the price, explain how to start in a few steps, and be honest about what it does not do yet.\n\nThis video answers: product page copy, landing page for app, landing page for app examples.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q45-product-page-content/video.json"
+    },
+    "vyblyst-2026-12-31-q46-nobody-uses-side-project": {
+      "channel": "vyblyst",
+      "title": "Why does nobody use my side project?",
+      "language": "en",
+      "created": "2026-12-31T10:34:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q46-nobody-uses-side-project.mp4",
+      "sha256": "98fe7e2a06f443a7ab3a1d9fd2b3732f9c5037e1efad727958b0e23d4fde3c59",
+      "bytes": 12758304,
+      "duration_s": 49.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Usually people have not heard of it, do not have the problem strongly, or get stuck in the first minute. Watch five people try it to find out which one.\n\nThis video answers: how to get users for new app, how to get app users, how to get first users for app.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "Why does nobody use my side project?",
+          "description": "Usually people have not heard of it, do not have the problem strongly, or get stuck in the first minute. Watch five people try it to find out which one.\n\nThis video answers: how to get users for new app, how to get app users, how to get first users for app.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q46-nobody-uses-side-project/video.json"
+    },
+    "vyblyst-2026-12-31-q47-what-is-indie-hacker": {
+      "channel": "vyblyst",
+      "title": "What is an indie hacker?",
+      "language": "en",
+      "created": "2026-12-31T10:34:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q47-what-is-indie-hacker.mp4",
+      "sha256": "f2b47a707ac5ae0bc7c1bc286633432b95ed3bc7157c7eea997de441879a9c1f",
+      "bytes": 13544214,
+      "duration_s": 52.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "An indie hacker is someone who builds and sells their own small software or internet business, usually alone or in a tiny team, often without outside investors. It has nothing to do with breaking into computers.\n\nThis video answers: what is an indie hacker, indie hackers, indie maker meaning, solo founder.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "What is an indie hacker?",
+          "description": "An indie hacker is someone who builds and sells their own small software or internet business, usually alone or in a tiny team, often without outside investors. It has nothing to do with breaking into computers.\n\nThis video answers: what is an indie hacker, indie hackers, indie maker meaning, solo founder.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q47-what-is-indie-hacker/video.json"
+    },
+    "vyblyst-2026-12-31-q48-find-indie-made-tools": {
+      "channel": "vyblyst",
+      "title": "How do I find indie made tools?",
+      "language": "en",
+      "created": "2026-12-31T10:34:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q48-find-indie-made-tools.mp4",
+      "sha256": "08ce22ac390dbe36843ae125f6d42051526cf59953f827eb569d834dad010584",
+      "bytes": 14464312,
+      "duration_s": 55.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Look in launch directories and tag pages, read who maintains the project, follow makers who share their work, and check the last update and a contact before relying on a small tool.\n\nThis video answers: get indie apps, self hosted alternatives, best product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I find indie made tools?",
+          "description": "Look in launch directories and tag pages, read who maintains the project, follow makers who share their work, and check the last update and a contact before relying on a small tool.\n\nThis video answers: get indie apps, self hosted alternatives, best product hunt alternatives.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q48-find-indie-made-tools/video.json"
+    },
+    "vyblyst-2026-12-31-q49-badge-in-readme": {
+      "channel": "vyblyst",
+      "title": "How do I add a badge to my README?",
+      "language": "en",
+      "created": "2026-12-31T10:34:48+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q49-badge-in-readme.mp4",
+      "sha256": "56ca0fe5a1b5700c616324f9d7efb4a88938684c0fdac3fb71de3f857b7d875f",
+      "bytes": 13214046,
+      "duration_s": 51.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "In README.md, add an image inside a link using Markdown, with the badge image address and then the page address. On VybLyst, claim your listed open-source project to get its badge.\n\nThis video answers: add badge to readme, how to add badge to github readme, add badges to readme github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I add a badge to my README?",
+          "description": "In README.md, add an image inside a link using Markdown, with the badge image address and then the page address. On VybLyst, claim your listed open-source project to get its badge.\n\nThis video answers: add badge to readme, how to add badge to github readme, add badges to readme github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q49-badge-in-readme/video.json"
+    },
+    "vyblyst-2026-12-31-q50-list-tool-directory": {
+      "channel": "vyblyst",
+      "title": "How do I list my tool in a directory?",
+      "language": "en",
+      "created": "2026-12-31T10:34:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q50-list-tool-directory.mp4",
+      "sha256": "f34f8cdc07b1d91b529dc4a7fb52c3a0e095daa8f05e20e9febac7ac60f15909",
+      "bytes": 12279712,
+      "duration_s": 47.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Prepare the name, working link, a short tagline and a clear description, choose an honest category and price type, submit, then check the live page. On VybLyst it is free, reviewed within forty eight hours.\n\nThis video answers: startup directories list, free startup listing sites, free startup directories.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        },
+        "youtube": {
+          "title": "How do I list my tool in a directory?",
+          "description": "Prepare the name, working link, a short tagline and a clear description, choose an honest category and price type, submit, then check the live page. On VybLyst it is free, reviewed within forty eight hours.\n\nThis video answers: startup directories list, free startup listing sites, free startup directories.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#opensource",
+        "#selfhosted",
+        "#indiehackers",
+        "#buildinpublic",
+        "#devtools"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://vyblyst.com"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_q50-list-tool-directory/video.json"
     },
     "workpulse-2026-12-23-workpulse-backup-tall": {
       "channel": "workpulse",
