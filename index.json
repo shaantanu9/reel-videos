@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:57:48+05:30",
+  "updated": "2027-01-01T00:46:03+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -339,7 +339,7 @@
         },
         "youtube": {
           "handle": "@vyblyst",
-          "daily_cap": 1,
+          "daily_cap": 100,
           "times": [
             "18:00"
           ]
@@ -6208,7 +6208,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep2-en/video.json"
     },
@@ -6260,7 +6260,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep3-en/video.json"
     },
@@ -6312,7 +6312,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep4-en/video.json"
     },
@@ -6364,7 +6364,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep5-en/video.json"
     },
@@ -9127,7 +9127,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_learn-setup/video.json"
     },
@@ -9490,9 +9490,9 @@
       "language": "en",
       "created": "2026-12-31T10:38:20+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q01-read-manga-aloud.mp4",
-      "sha256": "20487bc80e44200485918303b11a8d99a95c4eee358c00cb57e08c246e6d2292",
-      "bytes": 11879141,
-      "duration_s": 46.8,
+      "sha256": "ff58391b336829084ee1d519ed0c45555543c5a69f80043b61ecf9668833efbd",
+      "bytes": 12392818,
+      "duration_s": 46.83,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -9760,9 +9760,9 @@
       "language": "en",
       "created": "2026-12-31T10:38:29+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q06-translate-manga-page.mp4",
-      "sha256": "0031a637d3a0cc4891d7b8f4758b2aabbe96ab32ac138c2d3a9bab3fb760d06b",
-      "bytes": 12957834,
-      "duration_s": 50.83,
+      "sha256": "f7c7ff647adf3ca93a70e9c5ec554593a9ffd8b3253e76614f951536e1e25b98",
+      "bytes": 13509648,
+      "duration_s": 51.13,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -9922,9 +9922,9 @@
       "language": "en",
       "created": "2026-12-31T10:38:33+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q09-manhwa-in-hindi.mp4",
-      "sha256": "bd11d2f40126c8baf429caa1646c366273502da6a7d00940b4a6def0856324c4",
-      "bytes": 13179860,
-      "duration_s": 51.57,
+      "sha256": "d6cc31ce85480b3cf5190f77dcd404e47e93a11f117991ac922053561b7edeaf",
+      "bytes": 13760138,
+      "duration_s": 52.1,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -10084,9 +10084,9 @@
       "language": "en",
       "created": "2026-12-31T10:38:42+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q12-manga-panel-order.mp4",
-      "sha256": "a5b2a032f0b309a5b1c37b1a74247d63414d5985b795f01214755efdc5d630a2",
-      "bytes": 12705059,
-      "duration_s": 50.03,
+      "sha256": "c2b31c4d2c9676b70251ef36ca7eca10dd8f04df7b5536401748bd46851b5ae2",
+      "bytes": 13313483,
+      "duration_s": 50.43,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -27476,9 +27476,9 @@
       "language": "en",
       "created": "2026-12-31T10:31:54+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-31-q02-qualified-but-no-calls.mp4",
-      "sha256": "3faf11c62fd6ad387a68950eeb65a542a8649125a7695dd3eba09a020938f918",
-      "bytes": 11726721,
-      "duration_s": 48.77,
+      "sha256": "e84cd502a37d1decd457d322e0fdb3ee91cf9b7584554cf69176aa64a2adb908",
+      "bytes": 12959917,
+      "duration_s": 49.2,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -27608,9 +27608,9 @@
       "language": "en",
       "created": "2026-12-31T10:31:59+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-31-q04-hundred-jobs-no-response.mp4",
-      "sha256": "7c49fea6a02ecd9441945aa1ecb76802310a90f03470b020ffe0b560630a62da",
-      "bytes": 12559131,
-      "duration_s": 50.8,
+      "sha256": "f1bd06317652f116c2bcfb909020b43ec01952a0b641436a606e14e9653b31d1",
+      "bytes": 13436923,
+      "duration_s": 51.1,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -27872,9 +27872,9 @@
       "language": "en",
       "created": "2026-12-31T10:32:10+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-31-q08-what-ats-does.mp4",
-      "sha256": "9cc0ee912eb8242cdecb340c89c0f51ec309d2bf168c750855129e0dcbffba3c",
-      "bytes": 12625585,
-      "duration_s": 51.93,
+      "sha256": "22d598edb50768147d66e6da436e3e00e1485d03c6f14bd511508df53684b6cb",
+      "bytes": 13723471,
+      "duration_s": 52.2,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -28070,9 +28070,9 @@
       "language": "en",
       "created": "2026-12-31T10:32:14+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-31-q11-resume-with-no-experience.mp4",
-      "sha256": "85dbb29b616d7011eed0554ace3733d85519e08268cff30d1122c3832a0c3083",
-      "bytes": 12887072,
-      "duration_s": 51.4,
+      "sha256": "0b1215700a508cac6dcf99ca231717fb636b026f0946f9f450d6f25908522e74",
+      "bytes": 13658069,
+      "duration_s": 51.77,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -36002,9 +36002,9 @@
       "language": "en",
       "created": "2026-12-31T10:30:56+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q01-search-inside-files.mp4",
-      "sha256": "ebc8557c544944df1205855671623ed7af88ec8434510767229f27ecf1fe7e1e",
-      "bytes": 13219540,
-      "duration_s": 53.4,
+      "sha256": "608793897c2577c733793e981aac5ec33341675ebef025649f4fca2312e9b3ed",
+      "bytes": 13918960,
+      "duration_s": 52.83,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -36056,9 +36056,9 @@
       "language": "en",
       "created": "2026-12-31T10:30:57+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q02-where-downloads-go.mp4",
-      "sha256": "e1304691dd056a96fcf08718574227129878a47c7650214ab22f03d24b831918",
-      "bytes": 12775532,
-      "duration_s": 51.53,
+      "sha256": "9d78e2a6c003e01ff873f67d79565c5f201c9a698f9c37aea85d3079b4c36135",
+      "bytes": 13628311,
+      "duration_s": 51.7,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -36218,9 +36218,9 @@
       "language": "en",
       "created": "2026-12-31T10:31:01+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q05-storage-full-first.mp4",
-      "sha256": "b4cb5e75608ba32b04cf9e5ecef0d5e68b75399d2f673a8aa7f1ce9d37ecc4d7",
-      "bytes": 13279960,
-      "duration_s": 53.6,
+      "sha256": "9ae9282cb73c6e1aad89bf480de14a9ab3f59583d4a6e2c967e0c23684a66adc",
+      "bytes": 14262279,
+      "duration_s": 54.53,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -36434,9 +36434,9 @@
       "language": "en",
       "created": "2026-12-31T10:31:09+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q09-delete-duplicate-photos.mp4",
-      "sha256": "923441e1650f838fb997ec016721210061e4568ee73831d6542e247c504909a6",
-      "bytes": 12775059,
-      "duration_s": 51.53,
+      "sha256": "0383d1366fd27d346bb6b30d7b79c4bb8d3782cf99041e6b8ffe1925e67e89e8",
+      "bytes": 13520000,
+      "duration_s": 51.4,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -38855,9 +38855,9 @@
       "language": "en",
       "created": "2026-12-31T10:40:16+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/relog/relog-2026-12-31-q01-did-i-take-my-pill.mp4",
-      "sha256": "a2bc25863af5a3df53de6d9ac2775b9fd6802aca291cc546fed2442ac3925de0",
-      "bytes": 11856735,
-      "duration_s": 47.9,
+      "sha256": "76413b7ba35118f70e6cfbd8e9f51e755da82281da0d499e77ade363cf6459e7",
+      "bytes": 12633172,
+      "duration_s": 48.2,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -38951,9 +38951,9 @@
       "language": "en",
       "created": "2026-12-31T10:40:19+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/relog/relog-2026-12-31-q03-remind-parents-medicine.mp4",
-      "sha256": "fe932b2336898b1a0047226a9df6779769ad8ea3d2045da4f9009f0be542ffb4",
-      "bytes": 13567975,
-      "duration_s": 54.43,
+      "sha256": "a3ac9e87a1b45ce474c12bb3794862d67c1ff75eb3ba09a3b337db81e2e43241",
+      "bytes": 14358992,
+      "duration_s": 54.73,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -39095,9 +39095,9 @@
       "language": "en",
       "created": "2026-12-31T10:40:23+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/relog/relog-2026-12-31-q06-stick-to-habits-adhd.mp4",
-      "sha256": "dcfdf74820c288d1062c8a782fd6cbf60866cc4bb8a64dd2228636cc27686cff",
-      "bytes": 13438567,
-      "duration_s": 53.63,
+      "sha256": "ff4164752094cfb335a5e4fb653a3c8794d2c362cdc96bfe989f3486738ff971",
+      "bytes": 14209820,
+      "duration_s": 54.07,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -39143,9 +39143,9 @@
       "language": "en",
       "created": "2026-12-31T10:40:24+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/relog/relog-2026-12-31-q07-why-ignore-reminders.mp4",
-      "sha256": "f0d2bf39e6363f1ca480f0cb8f3544559dba97c52e620764f9a88924830c25d6",
-      "bytes": 12333204,
-      "duration_s": 49.43,
+      "sha256": "f6e76aac95aeaea6959bd6f64d5d26b4d298a6a59dd38ae9d6da5d6929051cd8",
+      "bytes": 13067726,
+      "duration_s": 49.8,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -53685,9 +53685,9 @@
       "language": "en",
       "created": "2026-12-31T10:45:21+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q02-no-um-interview.mp4",
-      "sha256": "41f2d3edc9619214d90932cc22352c8403f09296aa10cafe2a8e1d37cf74cb83",
-      "bytes": 12767344,
-      "duration_s": 49.77,
+      "sha256": "8d67034feea50ffc1764aca9fe3631617252198db0351939cc9b427b3c42ad88",
+      "bytes": 12864069,
+      "duration_s": 48.93,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -53801,9 +53801,9 @@
       "language": "en",
       "created": "2026-12-31T10:45:22+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q04-confident-in-public.mp4",
-      "sha256": "022bfcfa9f56062624e17d5df31a2dc25fe089c511273c68d04aec7d87bf64b7",
-      "bytes": 12322857,
-      "duration_s": 48.0,
+      "sha256": "1cea2767e166616fced33ea2c311fb9917eda7543658913f89cc58ce24f1031f",
+      "bytes": 12546539,
+      "duration_s": 47.67,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -54033,9 +54033,9 @@
       "language": "en",
       "created": "2026-12-31T10:45:24+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q08-fear-public-speaking.mp4",
-      "sha256": "a7342eade629b5f5d4f46ffb57ae666839c3457f42f947df33d454107d1abb29",
-      "bytes": 12867019,
-      "duration_s": 49.8,
+      "sha256": "ce886093bb3ca506bf42830259a2af4dfb31cd8c0485bd1f606c54613ed82232",
+      "bytes": 13040341,
+      "duration_s": 49.43,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -54149,9 +54149,9 @@
       "language": "en",
       "created": "2026-12-31T10:45:26+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q10-why-talk-fast.mp4",
-      "sha256": "6213d181e48ff30c7bd2e2d3d7c0a61a2cfef025f1fb6cff07056a93a5a903d2",
-      "bytes": 12444702,
-      "duration_s": 48.47,
+      "sha256": "c9b7b26892d6ec1ed808336a407f1fe17db82b0c342b92357c1cfbba47ea67de",
+      "bytes": 12789113,
+      "duration_s": 48.6,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -64428,8 +64428,8 @@
         ]
       },
       "status": {
-        "instagram": "ready",
-        "youtube": "ready"
+        "instagram": "hold",
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_better-auth-skills-en/video.json"
     },
@@ -65738,8 +65738,8 @@
         ]
       },
       "status": {
-        "instagram": "ready",
-        "youtube": "ready"
+        "instagram": "hold",
+        "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_chrisvoncsefalvay-claude-d3js-skill-en/video.json"
     },
@@ -79519,9 +79519,9 @@
       "language": "en",
       "created": "2026-12-31T10:33:30+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q02-photoshop-alternative.mp4",
-      "sha256": "19b301ae8a0f321eedc09bcf975fc26326b45c61ec9af3311d8f31daaafe963c",
-      "bytes": 12886887,
-      "duration_s": 50.23,
+      "sha256": "eaa2e4ad50e7ce73c36cd2c427baa381fea56f4a9cd138057ed564be8c5c1ea0",
+      "bytes": 13744613,
+      "duration_s": 52.3,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -79579,9 +79579,9 @@
       "language": "en",
       "created": "2026-12-31T10:33:32+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q03-office-alternative.mp4",
-      "sha256": "fa0b07f02fa772f143ebfbb747262bba0dd5a806bb7f4da3e7c4a1920093b8b4",
-      "bytes": 14067798,
-      "duration_s": 54.77,
+      "sha256": "6b749bc9badc414b053756b26dbabc6ac47033e519a537aa3ee3fd8fe6177e17",
+      "bytes": 14440162,
+      "duration_s": 54.8,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -79639,8 +79639,8 @@
       "language": "en",
       "created": "2026-12-31T10:33:34+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q04-google-photos-self-hosted.mp4",
-      "sha256": "8f38573b7ab160c4f48f8ae67015d58b943259182ba802a251b82137a52bf7fa",
-      "bytes": 13437594,
+      "sha256": "708d70f8f549161f435cbb796195d38e0393bd04ee4beda16c339fb680ee9974",
+      "bytes": 13811688,
       "duration_s": 52.53,
       "width": 1080,
       "height": 1920,
@@ -79939,9 +79939,9 @@
       "language": "en",
       "created": "2026-12-31T10:33:42+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-q09-what-are-self-hosted-apps.mp4",
-      "sha256": "c852a3e47b1dfc18b093fa83d3854eee93e7b8de2d60cf8ae98dabec2c63d25a",
-      "bytes": 13358115,
-      "duration_s": 51.83,
+      "sha256": "bcf2495e84383dcb39fe5c38e6389bc34b352e8f8488fd5c49f69af41383a605",
+      "bytes": 14162599,
+      "duration_s": 53.73,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -84606,6 +84606,301 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_supabase-agent-skills-supabase-postgres-best-practices-en/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-clip-ask-first": {
+      "channel": "vyblyst",
+      "title": "AI agent builds the wrong thing? Make it ask you first",
+      "language": "en",
+      "created": "2027-01-01T00:42:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-clip-ask-first.mp4",
+      "sha256": "2840efede7e65fd441159de1184dc9ce001f693313c6e63a7052378703ca4972",
+      "bytes": 12276839,
+      "duration_s": 34.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "The brainstorming skill in the free Superpowers plugin asks what you want, says it back and writes a short design. Nothing gets built until you approve it.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\n#shorts #claudecode #aicoding #superpowers #vibecoding"
+        },
+        "youtube": {
+          "title": "AI agent builds the wrong thing? Make it ask you first",
+          "description": "The brainstorming skill in the free Superpowers plugin asks what you want, says it back and writes a short design. Nothing gets built until you approve it.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\nSource: https://github.com/obra/superpowers\nWebsite: https://claude.com/plugins/superpowers\n\n#shorts #claudecode #aicoding #superpowers #vibecoding"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#claudecode",
+        "#aicoding",
+        "#superpowers",
+        "#vibecoding"
+      ],
+      "alt_text": "",
+      "links": {
+        "source": "https://github.com/obra/superpowers",
+        "homepage": "https://claude.com/plugins/superpowers"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-clip-ask-first/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-clip-bug": {
+      "channel": "vyblyst",
+      "title": "Stop your AI agent from guessing at bugs",
+      "language": "en",
+      "created": "2027-01-01T00:42:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-clip-bug.mp4",
+      "sha256": "cb79201e0f273313c88a61182e2c436ba2dc96353235bed629d766a3b419ffd0",
+      "bytes": 12050794,
+      "duration_s": 34.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "The systematic-debugging skill in the free Superpowers plugin finds the cause first, tests one idea at a time, and stops to question the design after three failed fixes.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\n#shorts #claudecode #debugging #aicoding #superpowers"
+        },
+        "youtube": {
+          "title": "Stop your AI agent from guessing at bugs",
+          "description": "The systematic-debugging skill in the free Superpowers plugin finds the cause first, tests one idea at a time, and stops to question the design after three failed fixes.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\nSource: https://github.com/obra/superpowers\nWebsite: https://claude.com/plugins/superpowers\n\n#shorts #claudecode #debugging #aicoding #superpowers"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#claudecode",
+        "#debugging",
+        "#aicoding",
+        "#superpowers"
+      ],
+      "alt_text": "",
+      "links": {
+        "source": "https://github.com/obra/superpowers",
+        "homepage": "https://claude.com/plugins/superpowers"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-clip-bug/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-clip-proof": {
+      "channel": "vyblyst",
+      "title": "Your AI agent says \"done\". Is it? Make it prove it",
+      "language": "en",
+      "created": "2027-01-01T00:42:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-clip-proof.mp4",
+      "sha256": "fda0332bd11a08e3334b02b9305eae1b03aac6fa3f4d8d8617bee10086aa862c",
+      "bytes": 10744029,
+      "duration_s": 30.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "\"It should work\" is not proof. The free Superpowers plugin has a skill, verification-before-completion: the agent must run the check and read the result before it may say done.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\n#shorts #claudecode #aicoding #superpowers #codingagent"
+        },
+        "youtube": {
+          "title": "Your AI agent says \"done\". Is it? Make it prove it",
+          "description": "\"It should work\" is not proof. The free Superpowers plugin has a skill, verification-before-completion: the agent must run the check and read the result before it may say done.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\nSource: https://github.com/obra/superpowers\nWebsite: https://claude.com/plugins/superpowers\n\n#shorts #claudecode #aicoding #superpowers #codingagent"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#claudecode",
+        "#aicoding",
+        "#superpowers",
+        "#codingagent"
+      ],
+      "alt_text": "",
+      "links": {
+        "source": "https://github.com/obra/superpowers",
+        "homepage": "https://claude.com/plugins/superpowers"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-clip-proof/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-clip-test-first": {
+      "channel": "vyblyst",
+      "title": "Make your AI write the test first (red, green, refactor)",
+      "language": "en",
+      "created": "2027-01-01T00:42:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-clip-test-first.mp4",
+      "sha256": "09dec47d9f100de90a95667ae0f25fefe7f18b3cc89451cae60a4a49a66c4f86",
+      "bytes": 12490575,
+      "duration_s": 35.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Want AI code you can check? The free Superpowers plugin makes the agent write a failing test first, then just enough code to pass it, then tidy up.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\n#shorts #claudecode #tdd #aicoding #superpowers"
+        },
+        "youtube": {
+          "title": "Make your AI write the test first (red, green, refactor)",
+          "description": "Want AI code you can check? The free Superpowers plugin makes the agent write a failing test first, then just enough code to pass it, then tidy up.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\nSource: https://github.com/obra/superpowers\nWebsite: https://claude.com/plugins/superpowers\n\n#shorts #claudecode #tdd #aicoding #superpowers"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#claudecode",
+        "#tdd",
+        "#aicoding",
+        "#superpowers"
+      ],
+      "alt_text": "",
+      "links": {
+        "source": "https://github.com/obra/superpowers",
+        "homepage": "https://claude.com/plugins/superpowers"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-clip-test-first/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-explained": {
+      "channel": "vyblyst",
+      "title": "Superpowers for Claude Code, Explained: All 15 Skills in 4 Minutes",
+      "language": "en",
+      "created": "2027-01-01T00:42:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-explained.mp4",
+      "sha256": "8d756a371f2d553288228e2dd93a128063b17e10b023f7d9faee5cd0faa8ecab",
+      "bytes": 165783677,
+      "duration_s": 223.43,
+      "width": 1920,
+      "height": 1080,
+      "captions": {
+        "instagram": {
+          "text": "Install (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nSuperpowers is a free, open source plugin (MIT licence) that gives AI coding agents a way of working: ask first, plan, build in a separate workspace, test first, review, and prove it before saying done.\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps for each are on the project page.\n\nCHAPTERS\n0:00 With and without Superpowers\n0:22 What it is\n0:50 The seven steps, and brainstorming\n1:23 The plan and the git worktree\n1:40 Building with helper agents\n1:59 Test first\n2:16 Code review and finishing\n2:32 When there is a bug\n2:52 Proof before \"done\"\n3:06 All 15 skills, and when not to use them\n3:26 How to install\n\nGood to know: the optional visual companion loads a logo from the makers' website, which tells them the version in use. Set SUPERPOWERS_DISABLE_TELEMETRY=1 to turn that off.\n\nSOURCES\nProject page and install steps: https://github.com/obra/superpowers\nPlugin page: https://claude.com/plugins/superpowers\nFirst announcement: https://blog.fsck.com/2025/10/09/superpowers/\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop, the files and the test results in it are made-up examples. Characters are animated and voices are computer generated.\n\n#claudecode #superpowers #aicoding"
+        },
+        "youtube": {
+          "title": "Superpowers for Claude Code, Explained: All 15 Skills in 4 Minutes",
+          "description": "Install (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nSuperpowers is a free, open source plugin (MIT licence) that gives AI coding agents a way of working: ask first, plan, build in a separate workspace, test first, review, and prove it before saying done.\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps for each are on the project page.\n\nCHAPTERS\n0:00 With and without Superpowers\n0:22 What it is\n0:50 The seven steps, and brainstorming\n1:23 The plan and the git worktree\n1:40 Building with helper agents\n1:59 Test first\n2:16 Code review and finishing\n2:32 When there is a bug\n2:52 Proof before \"done\"\n3:06 All 15 skills, and when not to use them\n3:26 How to install\n\nGood to know: the optional visual companion loads a logo from the makers' website, which tells them the version in use. Set SUPERPOWERS_DISABLE_TELEMETRY=1 to turn that off.\n\nSOURCES\nProject page and install steps: https://github.com/obra/superpowers\nPlugin page: https://claude.com/plugins/superpowers\nFirst announcement: https://blog.fsck.com/2025/10/09/superpowers/\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop, the files and the test results in it are made-up examples. Characters are animated and voices are computer generated.\n\n#claudecode #superpowers #aicoding"
+        }
+      },
+      "hashtags": [
+        "#claudecode",
+        "#superpowers",
+        "#aicoding"
+      ],
+      "alt_text": "",
+      "links": {},
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-explained/video.json"
     },
     "vyblyst-2026-12-31-superpowers-explained-en": {
       "channel": "vyblyst",
@@ -89760,9 +90055,9 @@
       "language": "en",
       "created": "2026-12-31T11:07:16+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q01-forgot-timesheet.mp4",
-      "sha256": "a83c58f737fb4933d3b86d5872e14afa6abb96469c342416bcb8017b53659fd6",
-      "bytes": 12239873,
-      "duration_s": 50.9,
+      "sha256": "691cfac98cff60d9b833bb0350522c52ca852e5ef39a61a030d68867e486720b",
+      "bytes": 13117189,
+      "duration_s": 49.83,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -89818,9 +90113,9 @@
       "language": "en",
       "created": "2026-12-31T11:07:17+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q02-zoho-fill-timesheet.mp4",
-      "sha256": "5ad0c4f10cba52abb524976f2dd7d073a01ef40022ae33911ae307a35d0fc423",
-      "bytes": 12236706,
-      "duration_s": 49.77,
+      "sha256": "b5d3d1480b81c12accd0fdbc139ed156722b9d88d0492424e6463562db3d1ef8",
+      "bytes": 13182719,
+      "duration_s": 50.13,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -89992,9 +90287,9 @@
       "language": "en",
       "created": "2026-12-31T11:07:18+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q05-stop-forgetting-timesheet.mp4",
-      "sha256": "219ff89cd46ad6291bd350bca4b49c1994b8d5c00917c31c5a429f177a41d5f7",
-      "bytes": 12406946,
-      "duration_s": 49.17,
+      "sha256": "84236b6813ce171fbf7daeac2b04a49c39240d2b039c37dbe1747bcc70208d07",
+      "bytes": 12913460,
+      "duration_s": 49.07,
       "width": 1080,
       "height": 1920,
       "captions": {
@@ -90224,9 +90519,9 @@
       "language": "en",
       "created": "2026-12-31T11:07:18+05:30",
       "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q09-what-is-regularization.mp4",
-      "sha256": "bbeaf225e75039d1d37123e0586fa196ccedf9b125194163c2ad4bfd096d094d",
-      "bytes": 12315740,
-      "duration_s": 52.43,
+      "sha256": "4f67686d8af8bf8ea96f537762f1e9c4c717f59544adf6a099dd7bd014ea06ed",
+      "bytes": 13852056,
+      "duration_s": 52.73,
       "width": 1080,
       "height": 1920,
       "captions": {
