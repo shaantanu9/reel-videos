@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:06:04+05:30",
+  "updated": "2026-12-31T11:11:45+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -67161,6 +67161,2906 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-23_workpulse-tabs-wide/video.json"
+    },
+    "workpulse-2026-12-31-q01-forgot-timesheet": {
+      "channel": "workpulse",
+      "title": "How do I fill a timesheet when I forgot what I did?",
+      "language": "en",
+      "created": "2026-12-31T11:07:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q01-forgot-timesheet.mp4",
+      "sha256": "a83c58f737fb4933d3b86d5872e14afa6abb96469c342416bcb8017b53659fd6",
+      "bytes": 12239873,
+      "duration_s": 50.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I fill a timesheet when I forgot what I did?",
+          "description": "Rebuild the week from things with a time on them: calendar, sent messages, commits and tickets. To avoid it next week, write one line an hour while you still remember.\n\nThis video answers: forgot to fill timesheet, how to fill timesheet, how to fill timesheet in zoho, zoho people timesheet.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q01-forgot-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q02-zoho-fill-timesheet": {
+      "channel": "workpulse",
+      "title": "How do I fill a timesheet in Zoho People?",
+      "language": "en",
+      "created": "2026-12-31T11:07:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q02-zoho-fill-timesheet.mp4",
+      "sha256": "5ad0c4f10cba52abb524976f2dd7d073a01ef40022ae33911ae307a35d0fc423",
+      "bytes": 12236706,
+      "duration_s": 49.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I fill a timesheet in Zoho People?",
+          "description": "In Zoho People, open Time Tracker, add a time log with the date, project or job, hours and a short note, then create the timesheet and submit it. Your company's screens may differ a little.\n\nThis video answers: how to fill timesheet in zoho people, zoho people timesheet, zoho people time tracker.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q02-zoho-fill-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q03-forgot-to-submit-timesheet": {
+      "channel": "workpulse",
+      "title": "What happens if I forget to fill my timesheet?",
+      "language": "en",
+      "created": "2026-12-31T11:07:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q03-forgot-to-submit-timesheet.mp4",
+      "sha256": "21fa369e13f0c8d6cb8b38110d7fa786cb5bfefd9b5dbcf1112114a4cc272e33",
+      "bytes": 11895486,
+      "duration_s": 51.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What happens if I forget to fill my timesheet?",
+          "description": "It depends on your company. You may get reminders, a late approval, or a problem with attendance or pay records. Tell your manager early and ask HR what the rule is.\n\nThis video answers: forgot to submit timesheet, what happens if you forgot to submit timesheet, forgot to fill timesheet, what happens if your timesheet is late.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q03-forgot-to-submit-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q04-tell-manager-forgot-timesheet": {
+      "channel": "workpulse",
+      "title": "How do I tell my manager I forgot my timesheet?",
+      "language": "en",
+      "created": "2026-12-31T11:07:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q04-tell-manager-forgot-timesheet.mp4",
+      "sha256": "592a65ce481446309250a9928b907db54761c766d42d1947ab36292b25281984",
+      "bytes": 12039159,
+      "duration_s": 47.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I tell my manager I forgot my timesheet?",
+          "description": "Keep it short and honest. Say which dates are missing, that you will fill them by a named time, and ask if they need to reopen or approve anything.\n\nThis video answers: forgot to fill timesheet mail to manager, forgot to fill timesheet, what happens if you submit your timesheet late.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q04-tell-manager-forgot-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q05-stop-forgetting-timesheet": {
+      "channel": "workpulse",
+      "title": "How do I stop forgetting my timesheet?",
+      "language": "en",
+      "created": "2026-12-31T11:07:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q05-stop-forgetting-timesheet.mp4",
+      "sha256": "219ff89cd46ad6291bd350bca4b49c1994b8d5c00917c31c5a429f177a41d5f7",
+      "bytes": 12406946,
+      "duration_s": 49.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop forgetting my timesheet?",
+          "description": "Attach it to something you already do, such as shutting your laptop, and write one line while the work is fresh instead of saving it all for Friday.\n\nThis video answers: timesheet reminder, forgot to fill timesheet, forgot to submit timesheet.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q05-stop-forgetting-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q06-zoho-check-in-out": {
+      "channel": "workpulse",
+      "title": "How do I check in and check out in Zoho People?",
+      "language": "en",
+      "created": "2026-12-31T11:07:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q06-zoho-check-in-out.mp4",
+      "sha256": "09fefb7cb65b40a837a839239b6f773aa6eaccab01ccb10c2afe4073bea3fa19",
+      "bytes": 11123686,
+      "duration_s": 46.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I check in and check out in Zoho People?",
+          "description": "In Zoho People, use the Check in button, usually near the top of the page or under Attendance, and press Check out when you finish. Some companies use a device instead, so ask HR.\n\nThis video answers: check in and check out in Zoho People, zoho people check in, how to check in zoho people, zoho people attendance.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q06-zoho-check-in-out/video.json"
+    },
+    "workpulse-2026-12-31-q07-remember-morning-check-in": {
+      "channel": "workpulse",
+      "title": "How do I remember to check in every morning?",
+      "language": "en",
+      "created": "2026-12-31T11:07:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q07-remember-morning-check-in.mp4",
+      "sha256": "54f26315948a8b75db565b12e63297178351b6f1d47038f48dbc6eaa107ed88e",
+      "bytes": 11747303,
+      "duration_s": 50.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I remember to check in every morning?",
+          "description": "Make check in the first thing you do when the browser opens, before mail or chat, or use a reminder that stays until you act on it.\n\nThis video answers: forgot to check in, check in reminder, check in reminder app, daily check in reminder.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q07-remember-morning-check-in/video.json"
+    },
+    "workpulse-2026-12-31-q08-forgot-to-check-out": {
+      "channel": "workpulse",
+      "title": "I forgot to check out. What do I do?",
+      "language": "en",
+      "created": "2026-12-31T11:07:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q08-forgot-to-check-out.mp4",
+      "sha256": "1fbc1f70bd67350fe12be9e1075dd23a30ae6ee7b3a7a429955b7ef81b055ed2",
+      "bytes": 11834661,
+      "duration_s": 49.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "I forgot to check out. What do I do?",
+          "description": "Note the real time you left, then raise a regularisation request with your company, usually in Zoho People under Attendance. Ask HR if you're unsure of the rule.\n\nThis video answers: forgot to punch out, forgot to check out, forgot to punch out reason.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q08-forgot-to-check-out/video.json"
+    },
+    "workpulse-2026-12-31-q09-what-is-regularization": {
+      "channel": "workpulse",
+      "title": "What is attendance regularization?",
+      "language": "en",
+      "created": "2026-12-31T11:07:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q09-what-is-regularization.mp4",
+      "sha256": "bbeaf225e75039d1d37123e0586fa196ccedf9b125194163c2ad4bfd096d094d",
+      "bytes": 12315740,
+      "duration_s": 52.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is attendance regularization?",
+          "description": "It is a request to correct an attendance record that is missing or wrong, such as a forgotten check out. Your manager or HR approves it, under your company's rules.\n\nThis video answers: what is attendance regularization, attendance regularization, what is regularization in attendance, attendance regularisation meaning.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q09-what-is-regularization/video.json"
+    },
+    "workpulse-2026-12-31-q10-regularization-reason": {
+      "channel": "workpulse",
+      "title": "What reason do I give for attendance regularization?",
+      "language": "en",
+      "created": "2026-12-31T11:07:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q10-regularization-reason.mp4",
+      "sha256": "b188671d32fcc60ba6a71a6757e06070e7e9806cd4d1f233d81c6f8f1278a00a",
+      "bytes": 12346594,
+      "duration_s": 52.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What reason do I give for attendance regularization?",
+          "description": "Give the true reason in one plain line, for example you forgot to check out, the device didn't record you, or you were at a client visit, with the correct time.\n\nThis video answers: reason for attendance regularization, attendance regularization reason, reason for missed punch.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q10-regularization-reason/video.json"
+    },
+    "workpulse-2026-12-31-q11-missed-punch-note": {
+      "channel": "workpulse",
+      "title": "What do I write for a missed punch?",
+      "language": "en",
+      "created": "2026-12-31T11:07:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q11-missed-punch-note.mp4",
+      "sha256": "76d2f01896073fdd608b93af6bfe70256117225b7e33e3a20ef368f902b26d8b",
+      "bytes": 11303369,
+      "duration_s": 47.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What do I write for a missed punch?",
+          "description": "Write the date, whether the in or out punch is missing, the real time, a short true reason, and any proof you have. Then send it the way your company asks.\n\nThis video answers: missed punch, missed punch reason, missed punch email, missed punch form.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q11-missed-punch-note/video.json"
+    },
+    "workpulse-2026-12-31-q12-find-missing-punch-days": {
+      "channel": "workpulse",
+      "title": "How do I find days with a missing punch?",
+      "language": "en",
+      "created": "2026-12-31T11:07:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q12-find-missing-punch-days.mp4",
+      "sha256": "d251605e348964da69b5c0fdf3cf23ac0c105f9c65c20fba577c0fbcbc95a545",
+      "bytes": 12428265,
+      "duration_s": 52.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find days with a missing punch?",
+          "description": "Open your attendance view for the month and look for days with an in time but no out time, absent marks without leave, and short hours. Do it weekly, not at month end.\n\nThis video answers: missed punch, forgot to punch out, zoho people attendance, missed punch reason.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q12-find-missing-punch-days/video.json"
+    },
+    "workpulse-2026-12-31-q13-auto-check-in-zoho": {
+      "channel": "workpulse",
+      "title": "Can I auto check in on Zoho People?",
+      "language": "en",
+      "created": "2026-12-31T11:07:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q13-auto-check-in-zoho.mp4",
+      "sha256": "5bac3fcba540b0621afbc24d4886f1c22d74ad33942e449d66d7ac0055f00fdc",
+      "bytes": 11701048,
+      "duration_s": 51.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I auto check in on Zoho People?",
+          "description": "WorkPulse never checks in on its own. It reminds you and opens Zoho People, and you click. Automating attendance may break company rules, so ask HR.\n\nThis video answers: zoho people auto check in, auto check out in zoho people, zoho people check in.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q13-auto-check-in-zoho/video.json"
+    },
+    "workpulse-2026-12-31-q14-track-hours-free": {
+      "channel": "workpulse",
+      "title": "How do I track my work hours for free?",
+      "language": "en",
+      "created": "2026-12-31T11:07:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q14-track-hours-free.mp4",
+      "sha256": "c955beb990267ff4f078e6b8533dbaccfcd954bd9eb768f33ebddc26f50eecfe",
+      "bytes": 11807409,
+      "duration_s": 46.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I track my work hours for free?",
+          "description": "A notebook or a note with start time, stop time and one line per task is free. A browser tool can ask you once an hour and keep the list for you.\n\nThis video answers: track my work hours free, how to track work hours free, free work hours tracker, free work hours tracker app, app to track work hours free.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q14-track-hours-free/video.json"
+    },
+    "workpulse-2026-12-31-q15-track-hours-no-spreadsheet": {
+      "channel": "workpulse",
+      "title": "How do I track work hours without a spreadsheet?",
+      "language": "en",
+      "created": "2026-12-31T11:07:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q15-track-hours-no-spreadsheet.mp4",
+      "sha256": "f6497d44320853483d33b9fa426faeca6575fe27c54a4e804422b453b65b8090",
+      "bytes": 12079472,
+      "duration_s": 47.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I track work hours without a spreadsheet?",
+          "description": "Capture as you go instead of filling cells later. Write one line each time you switch tasks, or answer an hourly prompt, then total it at the end of the day.\n\nThis video answers: how to track work hours, simple hours tracker, track work hours spreadsheet, simple work hours tracker.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q15-track-hours-no-spreadsheet/video.json"
+    },
+    "workpulse-2026-12-31-q16-what-did-i-do-today": {
+      "channel": "workpulse",
+      "title": "What did I do today at work?",
+      "language": "en",
+      "created": "2026-12-31T11:07:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q16-what-did-i-do-today.mp4",
+      "sha256": "4cf8bad3a385697d439fbd8d8b8a74503f406ba7feb48c5069a462916c418729",
+      "bytes": 13122655,
+      "duration_s": 51.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did I do today at work?",
+          "description": "Check the things with timestamps: sent messages, calendar, tickets and commits. Tomorrow, note one line after each task so you never have to dig.\n\nThis video answers: what did you do today at work, daily work summary, i forgot what i did today, daily work summary report.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q16-what-did-i-do-today/video.json"
+    },
+    "workpulse-2026-12-31-q17-busy-day-did-nothing": {
+      "channel": "workpulse",
+      "title": "Why does a busy day feel like I did nothing?",
+      "language": "en",
+      "created": "2026-12-31T11:07:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q17-busy-day-did-nothing.mp4",
+      "sha256": "c33b5ac73fbd31655087e55c77b71cbbf61bedb800feaa4eca47834b4a26bd5c",
+      "bytes": 12774702,
+      "duration_s": 50.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why does a busy day feel like I did nothing?",
+          "description": "Small interruptions don't leave a finished thing to point at, so memory drops them. Writing them down shows where the day actually went.\n\nThis video answers: always busy but not productive, busy but not productive, feel like i do nothing at work, i feel like i get nothing done at work.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q17-busy-day-did-nothing/video.json"
+    },
+    "workpulse-2026-12-31-q18-keep-a-work-log": {
+      "channel": "workpulse",
+      "title": "How do I keep a work log?",
+      "language": "en",
+      "created": "2026-12-31T11:07:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q18-keep-a-work-log.mp4",
+      "sha256": "99b1eaeec62e34085edcb0a33f13b18ccd7657e8ee7e149f3b5483f5015eddf7",
+      "bytes": 11820241,
+      "duration_s": 46.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I keep a work log?",
+          "description": "One dated line per task: what you did, for which project, and the result or next step. Write it during the day, not from memory at night.\n\nThis video answers: how to keep a daily work log, how to keep a work log, work log, daily work log, how to keep a work diary, work journal template.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q18-keep-a-work-log/video.json"
+    },
+    "workpulse-2026-12-31-q19-daily-standup-what-to-say": {
+      "channel": "workpulse",
+      "title": "What do I say in a daily standup?",
+      "language": "en",
+      "created": "2026-12-31T11:07:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q19-daily-standup-what-to-say.mp4",
+      "sha256": "7b5cedf84b76f2cd9b7dc21b36747c55e8607a93569df8c7bbd99e0101c80386",
+      "bytes": 13654151,
+      "duration_s": 54.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What do I say in a daily standup?",
+          "description": "Say what you finished, what you will do today, and what is blocking you. Name real tasks, keep it under a minute, and take long discussions aside afterwards.\n\nThis video answers: what to say in daily standup, daily standup what to say, how to give a good standup update, daily scrum what to say.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q19-daily-standup-what-to-say/video.json"
+    },
+    "workpulse-2026-12-31-q20-standup-two-minutes": {
+      "channel": "workpulse",
+      "title": "What did I do yesterday? Standup is in two minutes.",
+      "language": "en",
+      "created": "2026-12-31T11:07:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q20-standup-two-minutes.mp4",
+      "sha256": "5ee7d1edff33159a05e7ce9575b91336d4b2229931b27a49361d6ad67f7cc43c",
+      "bytes": 13398791,
+      "duration_s": 53.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did I do yesterday? Standup is in two minutes.",
+          "description": "Open your sent messages, commit history or ticket activity for yesterday and pick two things. If there's nothing clear, say what you're working on now and be honest.\n\nThis video answers: daily standup what to say, how to give a good standup update, daily work log.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q20-standup-two-minutes/video.json"
+    },
+    "workpulse-2026-12-31-q21-weekly-report-to-manager": {
+      "channel": "workpulse",
+      "title": "How do I write a weekly report to my manager?",
+      "language": "en",
+      "created": "2026-12-31T11:07:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q21-weekly-report-to-manager.mp4",
+      "sha256": "3ac011d78de62789f3e837c7ec7cbbf2d3d3f02528b5f5e112adbb0aa5130e9d",
+      "bytes": 13014343,
+      "duration_s": 51.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I write a weekly report to my manager?",
+          "description": "Lead with what got done and why it matters, then what's next, then what's blocked and what you need. Keep it short enough to read on a phone.\n\nThis video answers: how do i write a weekly report to my manager, weekly report to manager, weekly update email to manager, weekly report email to manager.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q21-weekly-report-to-manager/video.json"
+    },
+    "workpulse-2026-12-31-q22-good-time-log-description": {
+      "channel": "workpulse",
+      "title": "How do I write a good time log description?",
+      "language": "en",
+      "created": "2026-12-31T11:07:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q22-good-time-log-description.mp4",
+      "sha256": "e4299c537510cc420aa668a178d3dd69c0e4f0e6b4a0fcbf17e483341ef57044",
+      "bytes": 12718918,
+      "duration_s": 50.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I write a good time log description?",
+          "description": "Use a verb, the thing you worked on, and the outcome, plus a ticket number if there is one. A stranger should understand it in a month.\n\nThis video answers: timesheet description, how to fill timesheet, how to log work hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q22-good-time-log-description/video.json"
+    },
+    "workpulse-2026-12-31-q23-how-detailed-timesheet": {
+      "channel": "workpulse",
+      "title": "How detailed should a timesheet be?",
+      "language": "en",
+      "created": "2026-12-31T11:07:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q23-how-detailed-timesheet.mp4",
+      "sha256": "51609e1416b283f1302b5eb595bcd78441a4a2662cae4f6a878d15b328ab01d8",
+      "bytes": 12420298,
+      "duration_s": 49.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How detailed should a timesheet be?",
+          "description": "Detailed enough that someone can see the project and the result, usually one line per task or block. Follow your company or client's rule if they set one.\n\nThis video answers: timesheet description, how to fill timesheet, how to log work hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q23-how-detailed-timesheet/video.json"
+    },
+    "workpulse-2026-12-31-q24-developers-track-time": {
+      "channel": "workpulse",
+      "title": "How do developers track their time?",
+      "language": "en",
+      "created": "2026-12-31T11:07:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q24-developers-track-time.mp4",
+      "sha256": "732269ca41cf582c286b000cd87344792345d2e630366d00657d5a7e70fdc95b",
+      "bytes": 13015422,
+      "duration_s": 51.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do developers track their time?",
+          "description": "Many use ticket numbers, commit history and short notes, or a timer per task. What works is capturing it as you go, without breaking focus.\n\nThis video answers: developer time tracking, time tracking for developers, developer time tracker.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q24-developers-track-time/video.json"
+    },
+    "workpulse-2026-12-31-q25-log-time-in-meetings": {
+      "channel": "workpulse",
+      "title": "How do I log time spent in meetings?",
+      "language": "en",
+      "created": "2026-12-31T11:07:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q25-log-time-in-meetings.mp4",
+      "sha256": "4bdbd81224ccb80292a42c0ab5ab9b8faa524fcf820acf56efa07d381ee8eeac",
+      "bytes": 12483907,
+      "duration_s": 49.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I log time spent in meetings?",
+          "description": "Log meetings as their own entries with the real start and end, the project they belong to, and what was decided or what you must do next.\n\nThis video answers: meeting time sheet, how to log work hours, how to track work hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q25-log-time-in-meetings/video.json"
+    },
+    "workpulse-2026-12-31-q26-log-time-helping-others": {
+      "channel": "workpulse",
+      "title": "How do I log time spent helping others?",
+      "language": "en",
+      "created": "2026-12-31T11:07:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q26-log-time-helping-others.mp4",
+      "sha256": "0f32847c48c769973672a38abdc262b75ccea616785c367e5570af7518af4798",
+      "bytes": 12155338,
+      "duration_s": 47.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I log time spent helping others?",
+          "description": "Write who you helped and what problem it solved, under the project it served. It is real work, so ask your manager which job code to use for it.\n\nThis video answers: how to log work hours, daily work log, timesheet description.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q26-log-time-helping-others/video.json"
+    },
+    "workpulse-2026-12-31-q27-log-bug-fixing-time": {
+      "channel": "workpulse",
+      "title": "How do I log bug fixing time?",
+      "language": "en",
+      "created": "2026-12-31T11:07:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q27-log-bug-fixing-time.mp4",
+      "sha256": "292d1d268933c2192ae4cb3caf04f14342aa67703284461d76f12a02c66e4f8c",
+      "bytes": 12602217,
+      "duration_s": 50.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I log bug fixing time?",
+          "description": "Log it against the ticket, split into finding, fixing and testing if you can, and say what was ruled out. An unfinished investigation still counts.\n\nThis video answers: developer time tracking, time tracking for developers, how to log work hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q27-log-bug-fixing-time/video.json"
+    },
+    "workpulse-2026-12-31-q28-log-small-tasks": {
+      "channel": "workpulse",
+      "title": "How do I log small tasks?",
+      "language": "en",
+      "created": "2026-12-31T11:07:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q28-log-small-tasks.mp4",
+      "sha256": "24927d6dff8453dbf65b819ed3fc15b0c6a1422b7772eadcfb62c8c494bd54cc",
+      "bytes": 12937138,
+      "duration_s": 51.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I log small tasks?",
+          "description": "Group tiny items into one entry per project and list them briefly, for example three reviews and two replies. Don't write only the word miscellaneous.\n\nThis video answers: how to log work hours, daily work log, how to keep a daily work log.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q28-log-small-tasks/video.json"
+    },
+    "workpulse-2026-12-31-q29-handle-interruptions": {
+      "channel": "workpulse",
+      "title": "How do I handle interruptions at work?",
+      "language": "en",
+      "created": "2026-12-31T11:07:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q29-handle-interruptions.mp4",
+      "sha256": "37295c6bb6d79499ca6799a5cb8feae89b7ceffc3a9078a7da2c8b54d4d01d25",
+      "bytes": 12212722,
+      "duration_s": 48.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I handle interruptions at work?",
+          "description": "Note your next step before you answer, agree a time for non-urgent questions, and set a status that says when you're free. Some interruptions are your job, so log them.\n\nThis video answers: how to handle constant interruptions at work, how to handle interruptions at work, constant interruptions, how to deal with interruptions at work.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q29-handle-interruptions/video.json"
+    },
+    "workpulse-2026-12-31-q30-track-many-tickets": {
+      "channel": "workpulse",
+      "title": "How do I track time on many tickets?",
+      "language": "en",
+      "created": "2026-12-31T11:07:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q30-track-many-tickets.mp4",
+      "sha256": "7f5383e1e9154bbaf10163465fc887764baed7b7ad743e25875dfb68a0aabd67",
+      "bytes": 12967926,
+      "duration_s": 50.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I track time on many tickets?",
+          "description": "Put the ticket number in each note, change it when you switch, and add up per ticket at day end. Don't split hours evenly from memory.\n\nThis video answers: ticket time tracking, jira ticket time tracking, developer time tracking.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q30-track-many-tickets/video.json"
+    },
+    "workpulse-2026-12-31-q31-prove-what-i-worked-on": {
+      "channel": "workpulse",
+      "title": "How do I prove what I worked on?",
+      "language": "en",
+      "created": "2026-12-31T11:07:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q31-prove-what-i-worked-on.mp4",
+      "sha256": "5217f8ed21f3a88a0acd0fe6f3ae128cf37bbd6a46998fb5863429cfb376b7a9",
+      "bytes": 12399120,
+      "duration_s": 48.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I prove what I worked on?",
+          "description": "Point to things others can check, such as tickets, commits, documents and messages. Your own dated log helps you find them, but on its own it is just your note.\n\nThis video answers: document my work, how to document my work, document your work.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q31-prove-what-i-worked-on/video.json"
+    },
+    "workpulse-2026-12-31-q32-prepare-performance-review": {
+      "channel": "workpulse",
+      "title": "How do I prepare for a performance review?",
+      "language": "en",
+      "created": "2026-12-31T11:07:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q32-prepare-performance-review.mp4",
+      "sha256": "15e479e7803a565d64c11445cab57fa2a57bacfd78dbbc17cc2e66c177c40297",
+      "bytes": 12605892,
+      "duration_s": 49.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I prepare for a performance review?",
+          "description": "Collect finished work, problems you solved and help you gave, with examples and results. Add one thing you want to improve and one thing you want to ask for.\n\nThis video answers: how to prepare for a performance review, how to prepare for performance review, self appraisal points, performance review examples.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q32-prepare-performance-review/video.json"
+    },
+    "workpulse-2026-12-31-q33-what-did-i-achieve": {
+      "channel": "workpulse",
+      "title": "What did I achieve this year?",
+      "language": "en",
+      "created": "2026-12-31T11:07:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q33-what-did-i-achieve.mp4",
+      "sha256": "8779d003941738217c33f49c67e43f2e4af2de81989d49ff816c6352429595c5",
+      "bytes": 12491425,
+      "duration_s": 49.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What did I achieve this year?",
+          "description": "Go month by month through your calendar, tickets, sent mail and photos, and note each finished thing and who it helped. Start a small log for next year today.\n\nThis video answers: what did I achieve this year, year end work summary, list of accomplishments at work.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q33-what-did-i-achieve/video.json"
+    },
+    "workpulse-2026-12-31-q34-remember-breaks": {
+      "channel": "workpulse",
+      "title": "How do I remember to take breaks at work?",
+      "language": "en",
+      "created": "2026-12-31T11:07:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q34-remember-breaks.mp4",
+      "sha256": "525ac7dbec9f00a48f12ae49bc41ac0bfa401f42df37e53221d54f05dbf6a4f4",
+      "bytes": 11972405,
+      "duration_s": 47.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I remember to take breaks at work?",
+          "description": "Set a repeating phone or computer timer, or tie breaks to a cue like filling your water bottle. WorkPulse is not a break reminder, though its hourly card can be your cue.\n\nThis video answers: apps to remind you to take a break at work, standup break reminder at work, dont forget to take breaks.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q34-remember-breaks/video.json"
+    },
+    "workpulse-2026-12-31-q35-rest-eyes-computer": {
+      "channel": "workpulse",
+      "title": "How often should I rest my eyes at a computer?",
+      "language": "en",
+      "created": "2026-12-31T11:07:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q35-rest-eyes-computer.mp4",
+      "sha256": "fbef6736bf434173a75b5b59f350dd91d592d3e681a9427a13209d5e42482fd5",
+      "bytes": 12174387,
+      "duration_s": 48.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How often should I rest my eyes at a computer?",
+          "description": "A common rule is every twenty minutes, look about twenty feet away for twenty seconds. For pain, blurred vision or headaches, see an eye doctor.\n\nThis video answers: eye strain at work, screen break rule, how often should you rest your eyes from the computer screen.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q35-rest-eyes-computer/video.json"
+    },
+    "workpulse-2026-12-31-q36-when-can-i-leave": {
+      "channel": "workpulse",
+      "title": "When can I leave work today?",
+      "language": "en",
+      "created": "2026-12-31T11:07:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q36-when-can-i-leave.mp4",
+      "sha256": "0722e3416df68503c8f57654b811306209d630644290b5da062282fece277231",
+      "bytes": 11499672,
+      "duration_s": 45.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "When can I leave work today?",
+          "description": "Take your check in time, add your company's required hours, and add breaks if they don't count. Rules differ, so ask HR. WorkPulse shows your hours but doesn't decide your leaving time.\n\nThis video answers: what time can i leave work calculator, office hours calculator, work hours calculator, what time do i leave work calculator.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q36-when-can-i-leave/video.json"
+    },
+    "workpulse-2026-12-31-q37-how-many-hours-really": {
+      "channel": "workpulse",
+      "title": "How many hours did I really work?",
+      "language": "en",
+      "created": "2026-12-31T11:07:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q37-how-many-hours-really.mp4",
+      "sha256": "fb34d3520c029c20d758d0a2abc6216a8cbe678c84372248d69034afa0635f69",
+      "bytes": 12798594,
+      "duration_s": 50.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How many hours did I really work?",
+          "description": "Count from start to finish, take out long breaks, and compare that with the hours you can name tasks for. The gap is usually meetings, help and forgotten small jobs.\n\nThis video answers: actual working hours, how many hours did i work in a day, calculate how many hours i worked today.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q37-how-many-hours-really/video.json"
+    },
+    "workpulse-2026-12-31-q38-time-tracking-vs-watched": {
+      "channel": "workpulse",
+      "title": "Is time tracking the same as being watched?",
+      "language": "en",
+      "created": "2026-12-31T11:07:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q38-time-tracking-vs-watched.mp4",
+      "sha256": "07834dbadc71c4035017ef732fe11194bbacb35a7d9dd2eec0f6af3728241e87",
+      "bytes": 12095085,
+      "duration_s": 47.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is time tracking the same as being watched?",
+          "description": "Not by itself. Writing your own hours is different from software that records your screen or activity. Check what each tool collects, and ask HR what your company uses.\n\nThis video answers: what is employee monitoring, types of employee monitoring, time tracker without screenshots.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q38-time-tracking-vs-watched/video.json"
+    },
+    "workpulse-2026-12-31-q39-no-screenshots-tracking": {
+      "channel": "workpulse",
+      "title": "Can I track time without screenshots of my screen?",
+      "language": "en",
+      "created": "2026-12-31T11:07:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q39-no-screenshots-tracking.mp4",
+      "sha256": "7f05e4542fb0e7068619eeae0c8cbe799c91c836837e2df88a5b47819e0ad70a",
+      "bytes": 13282742,
+      "duration_s": 52.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I track time without screenshots of my screen?",
+          "description": "Yes. A manual log or a tool that only asks what you did needs no screen capture. If your employer requires a particular monitoring tool, that is their rule, so ask HR.\n\nThis video answers: free time tracker without screenshots, time tracker without screenshots, personal time tracking, personal time tracking app.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q39-no-screenshots-tracking/video.json"
+    },
+    "workpulse-2026-12-31-q40-time-tracker-no-account": {
+      "channel": "workpulse",
+      "title": "Is there a time tracker without an account?",
+      "language": "en",
+      "created": "2026-12-31T11:07:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q40-time-tracker-no-account.mp4",
+      "sha256": "8756827098e2f4d7280cb2a8fff000b83d982850d9b58adca7a645bfa1bd2c62",
+      "bytes": 12559008,
+      "duration_s": 49.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is there a time tracker without an account?",
+          "description": "Yes. A paper list needs none, and WorkPulse is a free, open source Chrome extension with no account and no server. Your log stays in your browser.\n\nThis video answers: free offline time tracker, time tracker without login, time tracker online free no sign up.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q40-time-tracker-no-account/video.json"
+    },
+    "workpulse-2026-12-31-q41-end-work-day": {
+      "channel": "workpulse",
+      "title": "How do I end my work day properly?",
+      "language": "en",
+      "created": "2026-12-31T11:07:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q41-end-work-day.mp4",
+      "sha256": "0a968a192ec4d60372db68560f347419ad12a223eaf98bc621d4c336f17a078c",
+      "bytes": 12479294,
+      "duration_s": 49.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I end my work day properly?",
+          "description": "Take five minutes to note what's done and what's left, pick tomorrow's first task, check out, send anything due, then close the laptop.\n\nThis video answers: how to end your work day, work shutdown routine, end of work day routine.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q41-end-work-day/video.json"
+    },
+    "workpulse-2026-12-31-q42-plan-tomorrow": {
+      "channel": "workpulse",
+      "title": "How do I plan tomorrow before I log off?",
+      "language": "en",
+      "created": "2026-12-31T11:07:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q42-plan-tomorrow.mp4",
+      "sha256": "5709d698fdd33e4bd0745afa6751ef2b2808228ca13de2049098169044e148d3",
+      "bytes": 13181398,
+      "duration_s": 52.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I plan tomorrow before I log off?",
+          "description": "Pick one first task, write its very first step, and note anyone you're waiting on. Do it while today's work is still in your head.\n\nThis video answers: plan tomorrow today, end of day planning, plan your tomorrow today.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q42-plan-tomorrow/video.json"
+    },
+    "workpulse-2026-12-31-q43-stop-working-late": {
+      "channel": "workpulse",
+      "title": "How do I stop working late?",
+      "language": "en",
+      "created": "2026-12-31T11:07:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q43-stop-working-late.mp4",
+      "sha256": "2b9b4789a0e555f164a5b40588f3f5740ba6761c9edcbebe6edb5745ff166d67",
+      "bytes": 11489205,
+      "duration_s": 45.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop working late?",
+          "description": "Set a finish time, pick the last task an hour before it, and record where the hours go for a week. If the load is still too big, show your manager.\n\nThis video answers: how to stop working late, leave office on time, leave your office on time, work life balance working hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q43-stop-working-late/video.json"
+    },
+    "workpulse-2026-12-31-q44-focus-one-hour": {
+      "channel": "workpulse",
+      "title": "How do I focus for one hour?",
+      "language": "en",
+      "created": "2026-12-31T11:07:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q44-focus-one-hour.mp4",
+      "sha256": "2a505f7b0dab5c76ae9bf53e9288e30c5fa1a6a9ce87017035540e514c0a8f58",
+      "bytes": 11889285,
+      "duration_s": 46.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I focus for one hour?",
+          "description": "Pick one small task with a clear finish, put the phone in another room, close extra tabs, tell people when you're free, and note the result at the end.\n\nThis video answers: how to focus for one hour, focus at work, focus without distractions.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q44-focus-one-hour/video.json"
+    },
+    "workpulse-2026-12-31-q45-start-monday": {
+      "channel": "workpulse",
+      "title": "How do I start work on Monday morning?",
+      "language": "en",
+      "created": "2026-12-31T11:07:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q45-start-monday.mp4",
+      "sha256": "d16f497ff9809f1b51cdde12f390109b334d7a51fcc159ee9deb7c26e53c02de",
+      "bytes": 12257625,
+      "duration_s": 49.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I start work on Monday morning?",
+          "description": "Read Friday's last note, check your calendar, pick one task you can finish before lunch, and check in. Leave the long inbox for after.\n\nThis video answers: monday motivation office, how to start monday morning, monday morning office motivation.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q45-start-monday/video.json"
+    },
+    "workpulse-2026-12-31-q46-handover-before-leave": {
+      "channel": "workpulse",
+      "title": "How do I hand over my work before leave?",
+      "language": "en",
+      "created": "2026-12-31T11:07:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q46-handover-before-leave.mp4",
+      "sha256": "0129ede1259c4ee6d787ebdf6ff1fd95f8fa9e6922121b45ec2aedad35aebe47",
+      "bytes": 12476107,
+      "duration_s": 48.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I hand over my work before leave?",
+          "description": "List each open task with its status, next step, link, deadline and who covers it. Walk your cover through the risky ones, and set an out of office reply.\n\nThis video answers: handover notes template, handover notes template free, handover document template.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q46-handover-before-leave/video.json"
+    },
+    "workpulse-2026-12-31-q47-freelancers-log-hours": {
+      "channel": "workpulse",
+      "title": "How do freelancers log their hours?",
+      "language": "en",
+      "created": "2026-12-31T11:07:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q47-freelancers-log-hours.mp4",
+      "sha256": "7a417e9bf6652f8e207d93a3720402456ed72aed50cd2c314a550de5330ac811",
+      "bytes": 12469629,
+      "duration_s": 49.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do freelancers log their hours?",
+          "description": "Note the client, the task and the start and end as you work, and agree with the client how to round and report before starting. WorkPulse logs hours, it doesn't make invoices.\n\nThis video answers: freelancer time tracking, log billable hours, freelance time tracking free, track billable hours free.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q47-freelancers-log-hours/video.json"
+    },
+    "workpulse-2026-12-31-q48-work-from-home-hours": {
+      "channel": "workpulse",
+      "title": "How do I log hours when working from home?",
+      "language": "en",
+      "created": "2026-12-31T11:07:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q48-work-from-home-hours.mp4",
+      "sha256": "320e641dc4f709b383373dd68f18d4de8274cc525e65f880a43b1b76bddb4702",
+      "bytes": 11704837,
+      "duration_s": 47.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I log hours when working from home?",
+          "description": "Check in at your real start, note tasks through the day, mark long breaks, and check out when you stop. Follow your company's work from home rule.\n\nThis video answers: work from home timesheet, work from home hours calculator, work from home time tracker free.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q48-work-from-home-hours/video.json"
+    },
+    "workpulse-2026-12-31-q49-need-zoho-work-log": {
+      "channel": "workpulse",
+      "title": "Do I need Zoho to use a work log?",
+      "language": "en",
+      "created": "2026-12-31T11:07:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q49-need-zoho-work-log.mp4",
+      "sha256": "7c1efd31cd01a5325fe870bb3d7575a9a7e534689c17b6e6c4b44b70a9637185",
+      "bytes": 12653607,
+      "duration_s": 49.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Do I need Zoho to use a work log?",
+          "description": "No. WorkPulse was made with Zoho People users in mind, but it works without it too. It's an independent project, not made by Zoho.\n\nThis video answers: work log, how to keep a daily work log, free work hours tracker.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q49-need-zoho-work-log/video.json"
+    },
+    "workpulse-2026-12-31-q50-remember-what-i-learned": {
+      "channel": "workpulse",
+      "title": "How do I remember what I learned at work?",
+      "language": "en",
+      "created": "2026-12-31T11:07:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/workpulse/workpulse-2026-12-31-q50-remember-what-i-learned.mp4",
+      "sha256": "8b3253603da5f49a8ff3539a346d730a90b12f1369b7fc2a05ac3b35591e7db2",
+      "bytes": 12722038,
+      "duration_s": 49.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I remember what I learned at work?",
+          "description": "Write one sentence soon after you learn it, with the problem and the fix, and reread the list once a week. Explaining it to someone helps it stick.\n\nThis video answers: how to keep a work diary, work journal template, learning log examples.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#timesheet",
+        "#zohopeople",
+        "#productivity",
+        "#worklife",
+        "#developer"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://github.com/myind-ai/workpulse-extension"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/workpulse/videos/2026-12-31_q50-remember-what-i-learned/video.json"
     }
   }
 }
