@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:59:12+05:30",
+  "updated": "2026-12-31T13:59:47+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -79573,6 +79573,65 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_supabase-agent-skills-supabase-postgres-best-practices-en/video.json"
+    },
+    "vyblyst-2026-12-31-superpowers-explained-en": {
+      "channel": "vyblyst",
+      "title": "Superpowers for Claude Code explained: all 7 steps, from idea to finished code",
+      "language": "en",
+      "created": "2026-12-31T13:59:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-explained-en.mp4",
+      "sha256": "d1c9249c4c3e491eac75803d15024113fc1498a740f103a0356b5e8f0d9650d6",
+      "bytes": 60893146,
+      "duration_s": 125.75,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Your coding agent is fast. But is it building the right thing?\n\nSuperpowers is a free, open source set of 15 skills that gives your coding agent a way of working. One example, all 7 steps:\n\n1. Brainstorm: it asks what you want, and you approve a design\n2. Plan: small tasks with exact file paths and checks\n3. Workspace: its own branch, your main code untouched\n4. Build: a new agent per task, or one session\n5. Test first: a failing test, then the code\n6. Review: against your plan, critical problems stop the work\n7. Finish: merge, pull request, or keep the branch\n\nInstall in Claude Code:\n/plugin install superpowers@claude-plugins-official\n\ngithub.com/obra/superpowers\nMore: vyblyst.com\n\n#claudecode #superpowers #aicoding"
+        },
+        "youtube": {
+          "title": "Superpowers for Claude Code explained: all 7 steps, from idea to finished code",
+          "description": "Install in Claude Code: /plugin install superpowers@claude-plugins-official\nGet it (free, MIT): https://github.com/obra/superpowers\nOn VybLyst: https://vyblyst.com/saas/superpowers\n\nSuperpowers is a free, open source set of skills that gives your coding agent a way of working: ask first, plan, test, review, prove. This video follows one example, \"add a dark mode button\", through all 7 steps.\n\nHow to install\n1. Open Claude Code.\n2. Paste the command above.\n3. Start a new session. No account with Superpowers is needed.\n\nCheck it works: say \"Let's make a react todo list\". It should ask you questions before it writes code.\n\nThe 7 steps\n1. Brainstorm: it asks what you want, and you approve a design\n2. Plan: small tasks with exact file paths and checks\n3. Workspace: its own branch, your main code untouched\n4. Build: a new agent per task, or one session\n5. Test first: a failing test, then the code\n6. Review: against your plan, critical problems stop the work\n7. Finish: merge, pull request, or keep the branch\n\nAlso works in Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more. The install steps for each are in the project's README.\n\nGood to know\nMade by Jesse Vincent and Prime Radiant, not by VybLyst. 346,000+ GitHub stars on 31 December 2026. The dark mode example is ours. The voice is computer-generated. Read what a skill does before you install it.\n\n#claudecode #superpowers #aicoding",
+          "tags": "superpowers claude code, superpowers skill, obra superpowers, claude code skills, claude code plugins, claude code tutorial, agent skills, ai coding agent, test driven development ai, subagents, codex skills, cursor skills, how to use superpowers"
+        }
+      },
+      "hashtags": [
+        "#claudecode",
+        "#superpowers",
+        "#aicoding"
+      ],
+      "alt_text": "Vertical hand-drawn explainer with captions about the Superpowers skills for coding agents.",
+      "links": {
+        "source": "https://github.com/obra/superpowers",
+        "listing": "https://vyblyst.com/saas/superpowers"
+      },
+      "engagement": {},
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "hold",
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_superpowers-explained-en/video.json"
     },
     "vyblyst-2026-12-31-tanweai-pua-en": {
       "channel": "vyblyst",
