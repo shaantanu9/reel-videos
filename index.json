@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:02:42+05:30",
+  "updated": "2026-12-31T11:06:04+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -53620,6 +53620,2906 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-22_unmute-preview-iphone-pt-br/video.json"
+    },
+    "unmute-2026-12-31-q01-stop-saying-um": {
+      "channel": "unmute",
+      "title": "How do I stop saying um when I speak?",
+      "language": "en",
+      "created": "2026-12-31T10:45:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q01-stop-saying-um.mp4",
+      "sha256": "8f2b23f12ec8332c1f2aaee4027437c90504142436c91b2538d96ae0432830f1",
+      "bytes": 11621022,
+      "duration_s": 45.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop saying um when I speak?",
+          "description": "Do not fight the um. Replace it with a short silent pause: finish the thought, close your mouth, breathe, then start the next sentence. Practise out loud for a minute a day.\n\nThis video answers: how to stop saying um, how to stop saying um when speaking, how to stop saying um in interviews, how to speak confidently.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q01-stop-saying-um/video.json"
+    },
+    "unmute-2026-12-31-q02-no-um-interview": {
+      "channel": "unmute",
+      "title": "How do I stop saying um in interviews?",
+      "language": "en",
+      "created": "2026-12-31T10:45:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q02-no-um-interview.mp4",
+      "sha256": "41f2d3edc9619214d90932cc22352c8403f09296aa10cafe2a8e1d37cf74cb83",
+      "bytes": 12767344,
+      "duration_s": 49.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop saying um in interviews?",
+          "description": "Before you answer, take one quiet breath and pick your first sentence. When you lose the thread, pause instead of filling. Rehearse common questions out loud, not in your head.\n\nThis video answers: how to stop saying um in interviews, how to stop saying um, interview speaking tips, how to sound confident in an interview.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q02-no-um-interview/video.json"
+    },
+    "unmute-2026-12-31-q03-stop-like-you-know": {
+      "channel": "unmute",
+      "title": "How do I stop saying like and you know?",
+      "language": "en",
+      "created": "2026-12-31T10:45:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q03-stop-like-you-know.mp4",
+      "sha256": "8f14d63bba66699ddf19fb416477dedb3fbceefe96510d1940bfbadbde17e672",
+      "bytes": 12131464,
+      "duration_s": 47.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop saying like and you know?",
+          "description": "Notice which word you lean on and when it shows up. Record a short story, listen back, then tell it again and close your mouth where the word was.\n\nThis video answers: how to stop saying like, how to stop saying you know, how to stop saying um like and you know, filler words when speaking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q03-stop-like-you-know/video.json"
+    },
+    "unmute-2026-12-31-q04-confident-in-public": {
+      "channel": "unmute",
+      "title": "How do I speak confidently in public?",
+      "language": "en",
+      "created": "2026-12-31T10:45:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q04-confident-in-public.mp4",
+      "sha256": "022bfcfa9f56062624e17d5df31a2dc25fe089c511273c68d04aec7d87bf64b7",
+      "bytes": 12322857,
+      "duration_s": 48.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak confidently in public?",
+          "description": "Confidence comes mostly from having done it before. Say your opening out loud many times, look at one friendly face at a time, and finish each sentence at full voice.\n\nThis video answers: how to speak confidently in public, public speaking tips for beginners, how to speak confidently, confidence while speaking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q04-confident-in-public/video.json"
+    },
+    "unmute-2026-12-31-q05-confident-interview": {
+      "channel": "unmute",
+      "title": "How do I speak confidently in an interview?",
+      "language": "en",
+      "created": "2026-12-31T10:45:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q05-confident-interview.mp4",
+      "sha256": "8213dff3d08d000c19e89df2785cc9fde6d96b5718807bbd2068b384173d5273",
+      "bytes": 11639504,
+      "duration_s": 45.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak confidently in an interview?",
+          "description": "Prepare three short stories from your own work, say them aloud, and let each answer end on the result. A steady pace and a clean last sentence sound more sure than big words.\n\nThis video answers: how to speak confidently in an interview, interview confidence tips, how to answer interview questions confidently.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q05-confident-interview/video.json"
+    },
+    "unmute-2026-12-31-q06-confident-in-english": {
+      "channel": "unmute",
+      "title": "How do I speak confidently in English?",
+      "language": "en",
+      "created": "2026-12-31T10:45:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q06-confident-in-english.mp4",
+      "sha256": "5c502a4cc9be9112b34246fd11609b40e0013d40376d9edd4aa00ad670c5bcd5",
+      "bytes": 12004921,
+      "duration_s": 46.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak confidently in English?",
+          "description": "Speak a little every day, out loud. Use short sentences you are sure of, finish them, and don't stop to repair every small mistake while you talk.\n\nThis video answers: how to speak confidently in English, how to speak english confidently, english speaking practice, spoken english for beginners.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q06-confident-in-english/video.json"
+    },
+    "unmute-2026-12-31-q07-confident-on-camera": {
+      "channel": "unmute",
+      "title": "How do I speak confidently on camera?",
+      "language": "en",
+      "created": "2026-12-31T10:45:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q07-confident-on-camera.mp4",
+      "sha256": "fd6d0c017ed0d712356f235d79a65a67ea55560eb26e90799f332dc47f5af5e5",
+      "bytes": 11680703,
+      "duration_s": 45.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak confidently on camera?",
+          "description": "Look at the lens, not at yourself. Put your notes close to the lens, record short takes, and watch them back for one thing at a time.\n\nThis video answers: how to speak confidently on camera, how to talk to a camera, camera confidence tips, how to record yourself speaking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q07-confident-on-camera/video.json"
+    },
+    "unmute-2026-12-31-q08-fear-public-speaking": {
+      "channel": "unmute",
+      "title": "How do I get over the fear of public speaking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q08-fear-public-speaking.mp4",
+      "sha256": "a7342eade629b5f5d4f46ffb57ae666839c3457f42f947df33d454107d1abb29",
+      "bytes": 12867019,
+      "duration_s": 49.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get over the fear of public speaking?",
+          "description": "Start smaller than the thing you fear and repeat it until it feels dull, then go one step bigger. No app removes stage fright. If fear stops your work or studies, talk to a professional.\n\nThis video answers: how to get over the fear of public speaking, fear of public speaking, how to overcome stage fear, how to get over public speaking anxiety, stage fright tips.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q08-fear-public-speaking/video.json"
+    },
+    "unmute-2026-12-31-q09-slow-and-clear": {
+      "channel": "unmute",
+      "title": "How do I speak slowly and clearly?",
+      "language": "en",
+      "created": "2026-12-31T10:45:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q09-slow-and-clear.mp4",
+      "sha256": "c0c7960872dc0a5c1f1dfe17c062d2b975dec304b69b7c708af9ce523547ecc4",
+      "bytes": 13517135,
+      "duration_s": 52.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak slowly and clearly?",
+          "description": "Don't stretch every word. Pause at full stops and commas, finish the last sound of each word, and check your words per minute on a recording.\n\nThis video answers: how to speak slowly and clearly, how to speak clearly, how to slow down your speech.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q09-slow-and-clear/video.json"
+    },
+    "unmute-2026-12-31-q10-why-talk-fast": {
+      "channel": "unmute",
+      "title": "Why do I talk so fast?",
+      "language": "en",
+      "created": "2026-12-31T10:45:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q10-why-talk-fast.mp4",
+      "sha256": "6213d181e48ff30c7bd2e2d3d7c0a61a2cfef025f1fb6cff07056a93a5a903d2",
+      "bytes": 12444702,
+      "duration_s": 48.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why do I talk so fast?",
+          "description": "Often it's nerves, excitement or habit: you want to finish before someone cuts in. If fast speech started suddenly or people can rarely follow you, ask a doctor or speech therapist.\n\nThis video answers: why do I talk so fast, how to stop talking fast, how to slow down when speaking, talking too fast when nervous.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q10-why-talk-fast/video.json"
+    },
+    "unmute-2026-12-31-q11-fast-and-stumble": {
+      "channel": "unmute",
+      "title": "Why do I talk so fast and stumble over my words?",
+      "language": "en",
+      "created": "2026-12-31T10:45:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q11-fast-and-stumble.mp4",
+      "sha256": "709e64a046737fb809fc5eba9f9a9e44781d38e1235b88e44972ae9a315ba8b8",
+      "bytes": 12022471,
+      "duration_s": 46.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why do I talk so fast and stumble over my words?",
+          "description": "Your thoughts run ahead of your mouth, so words collide, especially when you're nervous or tired. Slow down at the start of sentences. For a stammer, or a sudden change, see a speech therapist or doctor.\n\nThis video answers: why do I talk so fast and stumble over my words, why do i stumble over my words, how to stop tripping over words.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q11-fast-and-stumble/video.json"
+    },
+    "unmute-2026-12-31-q12-stop-mumbling": {
+      "channel": "unmute",
+      "title": "How do I stop mumbling when talking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q12-stop-mumbling.mp4",
+      "sha256": "2d3f55b4d88bce8fcd2706256dfebdf516e3b1cd0aad9ef758bacd5b679d2453",
+      "bytes": 12495411,
+      "duration_s": 48.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop mumbling when talking?",
+          "description": "Open your mouth a bit more than feels normal, finish the ends of words, and aim your voice at the listener, not the table. Reading aloud is a simple daily drill.\n\nThis video answers: how to stop mumbling when talking, how to stop mumbling, how to speak clearly, mouth exercises for clear speech.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q12-stop-mumbling/video.json"
+    },
+    "unmute-2026-12-31-q13-stop-fumbling-english": {
+      "channel": "unmute",
+      "title": "How do I stop fumbling while speaking English?",
+      "language": "en",
+      "created": "2026-12-31T10:45:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q13-stop-fumbling-english.mp4",
+      "sha256": "3cd3d8fc3dcf448cd6160b635615f66a32762945f6fd7b8ba5168ce1586b3d7e",
+      "bytes": 12778531,
+      "duration_s": 49.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop fumbling while speaking English?",
+          "description": "Fumbling often comes from building long sentences while translating. Keep sentences short, learn whole phrases you use every day, and rehearse them aloud until they come out in one piece.\n\nThis video answers: how to stop fumbling while speaking English, fumbling while speaking english, how to speak english fluently, english fluency practice.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q13-stop-fumbling-english/video.json"
+    },
+    "unmute-2026-12-31-q14-practice-english-alone": {
+      "channel": "unmute",
+      "title": "How can I practice English speaking alone?",
+      "language": "en",
+      "created": "2026-12-31T10:45:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q14-practice-english-alone.mp4",
+      "sha256": "b1abd824c1b2c271edba166a5c9908fa5ea8b3639ca8f352f9c917375d14fe19",
+      "bytes": 11915368,
+      "duration_s": 46.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How can I practice English speaking alone?",
+          "description": "Read a short paragraph aloud, then close it and say it again in your own words. Describe what you see while doing chores. Record a minute and listen back.\n\nThis video answers: how can I practice English speaking alone, practice english speaking alone, how to practise speaking english by yourself, english speaking practice at home, speak english without a partner.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q14-practice-english-alone/video.json"
+    },
+    "unmute-2026-12-31-q15-start-presentation": {
+      "channel": "unmute",
+      "title": "How do I start a presentation?",
+      "language": "en",
+      "created": "2026-12-31T10:45:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q15-start-presentation.mp4",
+      "sha256": "2cc4f0dda43837716900e3dd17e276b487d3ba406b9e4562ffeb2450f3678bf2",
+      "bytes": 12263559,
+      "duration_s": 47.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I start a presentation?",
+          "description": "Skip the long greeting. Open with the one thing your listeners care about, such as a problem, a number from your own work or a question, then say what you will cover.\n\nThis video answers: how to start a presentation, presentation opening lines, how to begin a presentation speech, good ways to open a presentation.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q15-start-presentation/video.json"
+    },
+    "unmute-2026-12-31-q16-start-class-presentation": {
+      "channel": "unmute",
+      "title": "How do I start a presentation in class?",
+      "language": "en",
+      "created": "2026-12-31T10:45:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q16-start-class-presentation.mp4",
+      "sha256": "6782d53eaf9a4385e9c42eccfb2f427efab72359d40a900595af3b9f828b7a8d",
+      "bytes": 12793888,
+      "duration_s": 49.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I start a presentation in class?",
+          "description": "Stand still, look up, and open with a question or a surprising fact from your topic. Then say the topic in one line. Learn those two lines by heart.\n\nThis video answers: how to start a presentation in class, presentation introduction for students, how to start a class presentation, how to begin a presentation in class.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q16-start-class-presentation/video.json"
+    },
+    "unmute-2026-12-31-q17-end-presentation": {
+      "channel": "unmute",
+      "title": "How do I end a presentation?",
+      "language": "en",
+      "created": "2026-12-31T10:45:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q17-end-presentation.mp4",
+      "sha256": "dce4832dc9e227a76eb273e4f8fb5c35240717904a3cf61b64fbd4dd54c62cd7",
+      "bytes": 12982242,
+      "duration_s": 50.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I end a presentation?",
+          "description": "Say your main point once more in one sentence, tell people what you want them to do next, then stop and ask for questions. Don't trail off.\n\nThis video answers: how to end a presentation, how to conclude a speech, what to say at the end of a presentation.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q17-end-presentation/video.json"
+    },
+    "unmute-2026-12-31-q18-introduce-interview": {
+      "channel": "unmute",
+      "title": "How do I introduce myself in an interview?",
+      "language": "en",
+      "created": "2026-12-31T10:45:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q18-introduce-interview.mp4",
+      "sha256": "780f4a330741f3aebb22b60fa13a6a6190717120c0d3700725931f5bc3144156",
+      "bytes": 12846037,
+      "duration_s": 50.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I introduce myself in an interview?",
+          "description": "Use about a minute: what you do now, one or two things you did that fit this job, and why you want it. Don't repeat your whole resume.\n\nThis video answers: how to introduce yourself in an interview, how to introduce yourself in interview, tell me about yourself answer, self introduction for job interview, interview introduction examples.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q18-introduce-interview/video.json"
+    },
+    "unmute-2026-12-31-q19-introduce-fresher": {
+      "channel": "unmute",
+      "title": "How do I introduce myself as a fresher?",
+      "language": "en",
+      "created": "2026-12-31T10:45:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q19-introduce-fresher.mp4",
+      "sha256": "41db0f17408de6a2343ff50e46ad0f3a4dde682bba7940aa2041845151c96b09",
+      "bytes": 12914692,
+      "duration_s": 50.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I introduce myself as a fresher?",
+          "description": "Say what you studied, one project or task you actually did and your part in it, and the kind of work you want to learn. Honest and specific beats hardworking and passionate.\n\nThis video answers: how to introduce yourself as a fresher, how to introduce yourself in interview as a fresher, self introduction for freshers, fresher interview introduction, tell me about yourself fresher.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q19-introduce-fresher/video.json"
+    },
+    "unmute-2026-12-31-q20-monotone-voice": {
+      "channel": "unmute",
+      "title": "How do I fix a monotone voice?",
+      "language": "en",
+      "created": "2026-12-31T10:45:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q20-monotone-voice.mp4",
+      "sha256": "febe3988479d2f52edb9e0bf0c21af10e4804fd1757841ab054d264d41d15aaf",
+      "bytes": 12711616,
+      "duration_s": 49.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I fix a monotone voice?",
+          "description": "Pick one word in each sentence to lean on, let your voice fall at the end of a statement, and change pace for the important part. Read a children's story aloud as practice.\n\nThis video answers: how to fix a monotone voice, monotone voice fix, how to stop speaking in monotone, how to sound more interesting.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q20-monotone-voice/video.json"
+    },
+    "unmute-2026-12-31-q21-speak-up-meetings": {
+      "channel": "unmute",
+      "title": "How do I speak up in meetings?",
+      "language": "en",
+      "created": "2026-12-31T10:45:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q21-speak-up-meetings.mp4",
+      "sha256": "9629d3a9561a7814a42e1ba9a530e54b5b73b7759d2bedcda4022a44a14acf36",
+      "bytes": 12526911,
+      "duration_s": 48.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak up in meetings?",
+          "description": "Prepare one point or question before the meeting and say it in the first few minutes. A short question counts. It gets harder the longer you wait.\n\nThis video answers: how to speak up in meetings, how to contribute in meetings, how to speak in meetings.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q21-speak-up-meetings/video.json"
+    },
+    "unmute-2026-12-31-q22-meetings-with-confidence": {
+      "channel": "unmute",
+      "title": "How do I speak in meetings with confidence?",
+      "language": "en",
+      "created": "2026-12-31T10:45:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q22-meetings-with-confidence.mp4",
+      "sha256": "9729ab0eb09799bbb5751ebc98a920054fc8ec810e7069cffddafe5992535059",
+      "bytes": 12528907,
+      "duration_s": 48.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak in meetings with confidence?",
+          "description": "Say the point first, then one reason, then stop. Drop openers like this may be silly. Keep your pace steady and let your sentence end going down, not up.\n\nThis video answers: how to speak in meetings with confidence, how to sound confident in meetings, meeting communication skills.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q22-meetings-with-confidence/video.json"
+    },
+    "unmute-2026-12-31-q23-virtual-meetings": {
+      "channel": "unmute",
+      "title": "How do I speak better in virtual meetings?",
+      "language": "en",
+      "created": "2026-12-31T10:45:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q23-virtual-meetings.mp4",
+      "sha256": "258e07f544c264bbbd31d040ae3db0946767dd632410334df82a1070cc793063",
+      "bytes": 12578741,
+      "duration_s": 48.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak better in virtual meetings?",
+          "description": "Unmute before you start, look at the camera for your key line, keep points short, and end with a clear handover like that is all from me. Check your sound beforehand.\n\nThis video answers: how to speak better in meetings, online meeting communication, how to speak in virtual meetings, how to speak confidently in virtual meetings.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q23-virtual-meetings/video.json"
+    },
+    "unmute-2026-12-31-q24-ielts-speaking": {
+      "channel": "unmute",
+      "title": "How do I practise for the IELTS speaking test?",
+      "language": "en",
+      "created": "2026-12-31T10:45:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q24-ielts-speaking.mp4",
+      "sha256": "fb54cbc00b64a5d570075b0b22570e1b96a5d86d2572aae745633e308bc3a9d8",
+      "bytes": 12210694,
+      "duration_s": 47.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I practise for the IELTS speaking test?",
+          "description": "Practise all three parts aloud with a timer, using official sample questions, and record yourself. For a band score, ask a qualified IELTS teacher. A general speaking app doesn't give one.\n\nThis video answers: ielts speaking test, ielts speaking practice at home, how to prepare for ielts speaking, ielts speaking tips.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q24-ielts-speaking/video.json"
+    },
+    "unmute-2026-12-31-q25-ielts-part-two": {
+      "channel": "unmute",
+      "title": "How do I get longer answers in IELTS speaking part 2?",
+      "language": "en",
+      "created": "2026-12-31T10:45:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q25-ielts-part-two.mp4",
+      "sha256": "24735b791d608e7f13db2391c5547aa9360aa069fc6c4f54523af38b5b36164b",
+      "bytes": 12167186,
+      "duration_s": 47.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get longer answers in IELTS speaking part 2?",
+          "description": "Use your one minute to note a small story: when, who, what happened, how you felt, and why it matters. Talking about one real moment fills two minutes far better than general opinions.\n\nThis video answers: ielts speaking part 2 tips, ielts cue card practice, ielts speaking part 2 structure, ielts speaking part 2 tips and tricks.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q25-ielts-part-two/video.json"
+    },
+    "unmute-2026-12-31-q26-stop-rambling": {
+      "channel": "unmute",
+      "title": "How do I stop rambling?",
+      "language": "en",
+      "created": "2026-12-31T10:45:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q26-stop-rambling.mp4",
+      "sha256": "6c876b168f7c780e21aa296c7329ff06d938bf576f4d037934b00a47a4ce8aa7",
+      "bytes": 11611105,
+      "duration_s": 45.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop rambling?",
+          "description": "Decide your last sentence before you start. Say the point, give one example, say the last sentence and stop. When you notice a side road, finish the main road first.\n\nThis video answers: how to stop rambling, why do i ramble when i talk, how to speak concisely, how to stop over explaining.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q26-stop-rambling/video.json"
+    },
+    "unmute-2026-12-31-q27-ramble-interview": {
+      "channel": "unmute",
+      "title": "How do I stop rambling in interviews?",
+      "language": "en",
+      "created": "2026-12-31T10:45:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q27-ramble-interview.mp4",
+      "sha256": "07a44e7377448509fc1e120030d2ac723273c3fc1f4279f7671d8baf691bf54d",
+      "bytes": 12795020,
+      "duration_s": 49.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop rambling in interviews?",
+          "description": "Give the short answer first, then one example, then ask if they would like more. Around one to two minutes is plenty for most story questions.\n\nThis video answers: how to stop rambling in interviews, how long should interview answers be, how long should my interview answers be.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q27-ramble-interview/video.json"
+    },
+    "unmute-2026-12-31-q28-get-to-the-point": {
+      "channel": "unmute",
+      "title": "How do I get to the point faster?",
+      "language": "en",
+      "created": "2026-12-31T10:45:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q28-get-to-the-point.mp4",
+      "sha256": "4c6c7545fdf8043af5fb042389092ddcbaa23dfceb27222285d1c42079ec8be7",
+      "bytes": 11638144,
+      "duration_s": 45.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get to the point faster?",
+          "description": "Say the conclusion or the request in your first sentence, then give only the background the listener needs to act. Write that first sentence down if it helps.\n\nThis video answers: how to stop beating around the bush, bottom line up front, bottom line up front communication, how to speak concisely.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q28-get-to-the-point/video.json"
+    },
+    "unmute-2026-12-31-q29-phone-call-anxiety": {
+      "channel": "unmute",
+      "title": "How do I get over phone call anxiety?",
+      "language": "en",
+      "created": "2026-12-31T10:45:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q29-phone-call-anxiety.mp4",
+      "sha256": "24e34e4a7747ed2dbfd4d93c330b7369e21a13db7859fdd8cdd61f5074287a4d",
+      "bytes": 12178241,
+      "duration_s": 47.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get over phone call anxiety?",
+          "description": "Write your first sentence and the one thing you need, then start with an easy call. Silence on the line is normal. If the fear is strong or spreading, talk to a counsellor or doctor.\n\nThis video answers: how to get over phone call anxiety, phone call anxiety, how to get over fear of phone calls, scared to talk on the phone.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q29-phone-call-anxiety/video.json"
+    },
+    "unmute-2026-12-31-q30-think-on-feet": {
+      "channel": "unmute",
+      "title": "How do I think on my feet?",
+      "language": "en",
+      "created": "2026-12-31T10:45:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q30-think-on-feet.mp4",
+      "sha256": "f990f7ca5b2665739327f68cf689489db384cb841e4aeda6e83500384b973d00",
+      "bytes": 12353071,
+      "duration_s": 48.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I think on my feet?",
+          "description": "Buy a moment by repeating the question, pick one side or one point, give a reason and an example, then stop. Practise with random topics so surprise feels familiar.\n\nThis video answers: how to think on your feet, how to answer on the spot, impromptu speaking practice, how to respond quickly in conversation.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q30-think-on-feet/video.json"
+    },
+    "unmute-2026-12-31-q31-mind-goes-blank": {
+      "channel": "unmute",
+      "title": "What do I say when my mind goes blank?",
+      "language": "en",
+      "created": "2026-12-31T10:45:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q31-mind-goes-blank.mp4",
+      "sha256": "0d3197179acc7723130c554e76ada9bcfe39f8fde188ea8e95d555e1e785f4d2",
+      "bytes": 12036022,
+      "duration_s": 46.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What do I say when my mind goes blank?",
+          "description": "Stop, breathe, and say something honest and short, such as let me come back to that, or repeat your last point. Then look at your next keyword. Most listeners will wait.\n\nThis video answers: what to say when your mind goes blank, mind goes blank while speaking, blanking out during presentation.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q31-mind-goes-blank/video.json"
+    },
+    "unmute-2026-12-31-q32-hate-recorded-voice": {
+      "channel": "unmute",
+      "title": "Why do I hate my voice in recordings?",
+      "language": "en",
+      "created": "2026-12-31T10:45:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q32-hate-recorded-voice.mp4",
+      "sha256": "4fde769b1f4f013f02eeecc73b222172db450d02de118bcc18cca86284344187",
+      "bytes": 12507625,
+      "duration_s": 48.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why do I hate my voice in recordings?",
+          "description": "When you speak, you hear your voice partly through the bones of your head, which makes it seem deeper. A recording is closer to what others hear. It feels strange mostly because it's unfamiliar.\n\nThis video answers: why do I hate my voice in recordings, why does my voice sound different recorded, getting used to your own voice.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q32-hate-recorded-voice/video.json"
+    },
+    "unmute-2026-12-31-q33-voice-shaking": {
+      "channel": "unmute",
+      "title": "How do I stop my voice shaking when speaking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:39+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q33-voice-shaking.mp4",
+      "sha256": "0853ae05c8091a77ec1f92e82fccd61c74a29c7ff5bb6943cbc9b7f2eae6884a",
+      "bytes": 13032559,
+      "duration_s": 50.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop my voice shaking when speaking?",
+          "description": "Breathe out slowly before you start, speak on the out-breath, and begin a little louder and slower. If your voice shakes even when you're relaxed, see a doctor.\n\nThis video answers: how to stop voice shaking when speaking, why does my voice shake when i talk, how to steady your voice.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q33-voice-shaking/video.json"
+    },
+    "unmute-2026-12-31-q34-shaking-presentation": {
+      "channel": "unmute",
+      "title": "How do I stop my voice shaking in a presentation?",
+      "language": "en",
+      "created": "2026-12-31T10:45:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q34-shaking-presentation.mp4",
+      "sha256": "c0ad2d1fc4e5504f1f90e45a0b9eaf862dcaa4ff02ebeef30e8779f9b17539c9",
+      "bytes": 11928033,
+      "duration_s": 46.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop my voice shaking in a presentation?",
+          "description": "Know your first two lines cold, breathe out long before them, stand with both feet down and pause after the opening. The shake often eases after the first minute.\n\nThis video answers: how to stop voice shaking during presentation, shaky voice presentation, breathing before presentation, how to stop voice shaking during public speaking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q34-shaking-presentation/video.json"
+    },
+    "unmute-2026-12-31-q35-calm-before-speech": {
+      "channel": "unmute",
+      "title": "How do I calm down before a speech?",
+      "language": "en",
+      "created": "2026-12-31T10:45:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q35-calm-before-speech.mp4",
+      "sha256": "2de294282e48ac4e138ba4abe8fc78e893ed11c3efaddd0dffe5e3b6e7bca61f",
+      "bytes": 11406688,
+      "duration_s": 44.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I calm down before a speech?",
+          "description": "Make your out-breath longer than your in-breath a few times, loosen your jaw and shoulders, and say your first line once. Aim to be ready, not perfectly calm.\n\nThis video answers: how to calm down before a speech, nervous before public speaking, breathing exercise before speech, pre speech nerves.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q35-calm-before-speech/video.json"
+    },
+    "unmute-2026-12-31-q36-hands-when-speaking": {
+      "channel": "unmute",
+      "title": "What do I do with my hands when speaking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q36-hands-when-speaking.mp4",
+      "sha256": "8b9954a7189570fec585feec2d5bea1ee7cf866b815a924241514fa2931f6f31",
+      "bytes": 11988583,
+      "duration_s": 46.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What do I do with my hands when speaking?",
+          "description": "Rest them loosely at waist height or by your sides, and let them move when you explain size, order or direction. Avoid hiding them, clicking pens or gripping the table.\n\nThis video answers: what to do with your hands when speaking, hand gestures in presentation, body language public speaking, how to stop fidgeting while talking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q36-hands-when-speaking/video.json"
+    },
+    "unmute-2026-12-31-q37-how-long-pause": {
+      "channel": "unmute",
+      "title": "How long should I pause when speaking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q37-how-long-pause.mp4",
+      "sha256": "36035b27a9989c910576410f9e11074b7451fabece546e5a3dbfad641504e6e1",
+      "bytes": 12719955,
+      "duration_s": 49.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How long should I pause when speaking?",
+          "description": "There's no fixed rule. A short beat at a comma, about a second after a sentence, and two or three seconds after a big point is a sensible starting place. Listen back and adjust.\n\nThis video answers: how to pause when speaking, how to use pauses when speaking, power of pause in public speaking, pause in speaking.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q37-how-long-pause/video.json"
+    },
+    "unmute-2026-12-31-q38-speaking-speed": {
+      "channel": "unmute",
+      "title": "What is a good speaking speed for a presentation?",
+      "language": "en",
+      "created": "2026-12-31T10:45:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q38-speaking-speed.mp4",
+      "sha256": "79fba4c593bd4da89759ae9e141426c9bbc7f08ff5f9fbee5f942460dfd36d0e",
+      "bytes": 12153516,
+      "duration_s": 47.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is a good speaking speed for a presentation?",
+          "description": "Roughly 130 to 160 words a minute suits most presentations in English. Go slower for hard ideas or listeners new to the language. Time one minute of your talk and count.\n\nThis video answers: words per minute presentation, ideal speaking rate, good speaking speed for presentation, words per minute presentation speed.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q38-speaking-speed/video.json"
+    },
+    "unmute-2026-12-31-q39-practise-without-audience": {
+      "channel": "unmute",
+      "title": "How do I practise a speech without an audience?",
+      "language": "en",
+      "created": "2026-12-31T10:45:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q39-practise-without-audience.mp4",
+      "sha256": "4440457b83d37e91a3559cbeda777d1365698e0e82b541292c2674349c0e361c",
+      "bytes": 12292817,
+      "duration_s": 47.77,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I practise a speech without an audience?",
+          "description": "Stand up, say it aloud at full voice, time it and record it. Pick one thing to improve on each run. Talk to a chair or a photo if you need someone to look at.\n\nThis video answers: how to practice speech at home, how to practice a presentation by yourself, presentation practice at home.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q39-practise-without-audience/video.json"
+    },
+    "unmute-2026-12-31-q40-memorise-presentation": {
+      "channel": "unmute",
+      "title": "Should I memorise my presentation?",
+      "language": "en",
+      "created": "2026-12-31T10:45:48+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q40-memorise-presentation.mp4",
+      "sha256": "2c9eb3bbc3776b78c071a2c843d7ad8c37eac29bb02a45accc6e7b0a0e78a8d8",
+      "bytes": 12687890,
+      "duration_s": 49.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Should I memorise my presentation?",
+          "description": "Usually not word for word. Learn the opening, the ending and the order of your points, and say the middle in your own words. Keep a small card for numbers.\n\nThis video answers: should i memorise my presentation, how to remember a speech, presentation without notes, how to remember a speech without notes.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q40-memorise-presentation/video.json"
+    },
+    "unmute-2026-12-31-q41-answer-dont-know": {
+      "channel": "unmute",
+      "title": "How do I answer a question I don't know?",
+      "language": "en",
+      "created": "2026-12-31T10:45:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q41-answer-dont-know.mp4",
+      "sha256": "66c4ddb370bf0f884c7d9a0a56a88e56fb915c6296cce9aae92d12b9d44bc502",
+      "bytes": 12732642,
+      "duration_s": 49.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I answer a question I don't know?",
+          "description": "Say you don't know, share what you do know if it helps, and say how and when you'll find out. Then actually follow up. Don't guess and present it as fact.\n\nThis video answers: how to answer a question you don't know, what to say when you don't know the answer, how to answer questions you don't know in a presentation, how to answer a question you don't know in an interview.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q41-answer-dont-know/video.json"
+    },
+    "unmute-2026-12-31-q42-disagree-politely": {
+      "channel": "unmute",
+      "title": "How do I disagree politely in a meeting?",
+      "language": "en",
+      "created": "2026-12-31T10:45:50+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q42-disagree-politely.mp4",
+      "sha256": "402f8a1b9debcebd1e158ad6e8671cd92d31423381bbfe86d1f457dd51fc87aa",
+      "bytes": 13106554,
+      "duration_s": 51.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I disagree politely in a meeting?",
+          "description": "Start with the part you agree with, then give your concern with a reason and suggest something else. Criticise the idea, not the person, and keep your voice level.\n\nThis video answers: how to disagree professionally, how to push back at work, polite ways to say you disagree, how to disagree politely, how to politely push back at work.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q42-disagree-politely/video.json"
+    },
+    "unmute-2026-12-31-q43-daily-update": {
+      "channel": "unmute",
+      "title": "How do I give a daily update without rambling?",
+      "language": "en",
+      "created": "2026-12-31T10:45:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q43-daily-update.mp4",
+      "sha256": "b40b81f640778432b49b21d98738c246f22e1b5f9ef86abf92d507642b5f1952",
+      "bytes": 12655012,
+      "duration_s": 49.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I give a daily update without rambling?",
+          "description": "Three lines work well: what got done, what you'll do today, and what's blocking you. Name the help you need and from whom. Keep the detail for afterwards.\n\nThis video answers: how to give status update in a meeting, status update meeting example, daily standup updates, daily standup update format.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q43-daily-update/video.json"
+    },
+    "unmute-2026-12-31-q44-small-talk": {
+      "channel": "unmute",
+      "title": "How do I make small talk?",
+      "language": "en",
+      "created": "2026-12-31T10:45:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q44-small-talk.mp4",
+      "sha256": "c218b8d9e734989c0a807dce0c265f69e3c119454987542ef7aec7913d2d11fc",
+      "bytes": 11645941,
+      "duration_s": 45.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I make small talk?",
+          "description": "Start with something you both can see, ask an open question, then follow up on one detail of the answer and add a little about yourself. A short chat is a success.\n\nThis video answers: how to make small talk, small talk tips, how to start a conversation, what to talk about with strangers.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q44-small-talk/video.json"
+    },
+    "unmute-2026-12-31-q45-tell-a-story": {
+      "channel": "unmute",
+      "title": "How do I tell a story well?",
+      "language": "en",
+      "created": "2026-12-31T10:45:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q45-tell-a-story.mp4",
+      "sha256": "217c17357f4d8c206bddf50c6211571f43a9c96fbe3ec1d4130b756b49c721e6",
+      "bytes": 12959002,
+      "duration_s": 50.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I tell a story well?",
+          "description": "Begin close to the action, give one clear person who wants something, build up to the moment it changes, then end. Cut details that don't lead there.\n\nThis video answers: how to tell a story well, storytelling tips, how to be a better storyteller, how to tell an interesting story.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q45-tell-a-story/video.json"
+    },
+    "unmute-2026-12-31-q46-wedding-speech": {
+      "channel": "unmute",
+      "title": "How do I give a wedding speech without panic?",
+      "language": "en",
+      "created": "2026-12-31T10:45:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q46-wedding-speech.mp4",
+      "sha256": "2bcfa952e6d9bb7af91a890bb6af85a76fc7f4736abc432253ae4bf2b22eaa82",
+      "bytes": 12091217,
+      "duration_s": 47.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I give a wedding speech without panic?",
+          "description": "Keep it around two or three minutes: how you know them, one true story, one wish, then raise the glass. Say it aloud many times. Some nerves are normal.\n\nThis video answers: how to give a wedding speech, wedding speech nerves, best man speech tips, how to write a short wedding toast.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q46-wedding-speech/video.json"
+    },
+    "unmute-2026-12-31-q47-better-at-debating": {
+      "channel": "unmute",
+      "title": "How do I get better at debating?",
+      "language": "en",
+      "created": "2026-12-31T10:45:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q47-better-at-debating.mp4",
+      "sha256": "161629bfd312d0b2e44691fc2a6684ff03c52b1b9097390669e120ec7c675445",
+      "bytes": 13092859,
+      "duration_s": 51.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get better at debating?",
+          "description": "Argue out loud, both sides. For every point, say the claim, the reason and an example. Listen for the other side's weakest link and answer that first. Time yourself.\n\nThis video answers: how to get better at debating, how to rebut in a debate, debate tips for beginners.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q47-better-at-debating/video.json"
+    },
+    "unmute-2026-12-31-q48-five-minutes-a-day": {
+      "channel": "unmute",
+      "title": "Can I get better at speaking in five minutes a day?",
+      "language": "en",
+      "created": "2026-12-31T10:45:54+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q48-five-minutes-a-day.mp4",
+      "sha256": "93d20d18949c49fadd1ea8b9274cfbac0f9425c8e8d6009f729f374813030f58",
+      "bytes": 11707559,
+      "duration_s": 45.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I get better at speaking in five minutes a day?",
+          "description": "Yes, small daily practice can help if you speak out loud, work on one thing at a time and listen back. Progress is gradual and differs from person to person.\n\nThis video answers: daily speaking practice, daily speaking exercises, practise speaking every day, daily speaking practice app.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q48-five-minutes-a-day/video.json"
+    },
+    "unmute-2026-12-31-q49-speak-louder": {
+      "channel": "unmute",
+      "title": "How do I speak louder without shouting?",
+      "language": "en",
+      "created": "2026-12-31T10:45:54+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q49-speak-louder.mp4",
+      "sha256": "d5a3fed3045840d49941c4adbdabb6578ec67859155b2852f94c331dad0030bd",
+      "bytes": 13279124,
+      "duration_s": 51.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I speak louder without shouting?",
+          "description": "Breathe low, open your mouth, lift your chin level and aim your words at the far wall. Don't squeeze your throat. If it hurts or stays hoarse, see a doctor. Unmute shows a simple volume signal while you record.\n\nThis video answers: how to speak louder without shouting, how to project your voice, voice projection exercises.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q49-speak-louder/video.json"
+    },
+    "unmute-2026-12-31-q50-know-if-improving": {
+      "channel": "unmute",
+      "title": "How do I know if I'm getting better at speaking?",
+      "language": "en",
+      "created": "2026-12-31T10:45:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/unmute/unmute-2026-12-31-q50-know-if-improving.mp4",
+      "sha256": "e2dbdd0c5d949bac93b7623e3f679f81d32aab338c4480d518b2b305eb3ab88a",
+      "bytes": 12279005,
+      "duration_s": 47.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I know if I'm getting better at speaking?",
+          "description": "Record the same kind of task now and again in a few weeks, then compare fillers, pace and pauses. Also notice real life: are you asked to repeat less, and do you speak up more?\n\nThis video answers: public speaking self assessment, how to measure public speaking skills, am i good at public speaking quiz.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#publicspeaking",
+        "#communicationskills",
+        "#interviewtips",
+        "#speakingpractice",
+        "#confidence"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://unmute.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": null
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/unmute/videos/2026-12-31_q50-know-if-improving/video.json"
     },
     "utsavmandal-2026-09-13-a1-donate-reel-screen-9x16": {
       "channel": "utsavmandal",
