@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:56:56+05:30",
+  "updated": "2026-12-31T10:59:45+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -9483,6 +9483,2706 @@
         "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-25_pain-tts-silence-hi/video.json"
+    },
+    "drishan-2026-12-31-q01-read-manga-aloud": {
+      "channel": "drishan",
+      "title": "Is there an app that reads manga out loud?",
+      "language": "en",
+      "created": "2026-12-31T10:38:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q01-read-manga-aloud.mp4",
+      "sha256": "20487bc80e44200485918303b11a8d99a95c4eee358c00cb57e08c246e6d2292",
+      "bytes": 11879141,
+      "duration_s": 46.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is there an app that reads manga out loud?",
+          "description": "Yes. Drishan finds the words on a comic page and speaks them bubble by bubble, with a voice for each character. Open your own pages, a PDF or a CBZ file. It has no comic catalogue.\n\nThis video answers: app that reads manga to you, manga text to speech, manga reader with voice, webtoon read aloud.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q01-read-manga-aloud/video.json"
+    },
+    "drishan-2026-12-31-q02-tts-speech-bubble": {
+      "channel": "drishan",
+      "title": "Can text to speech read a manga speech bubble?",
+      "language": "en",
+      "created": "2026-12-31T10:38:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q02-tts-speech-bubble.mp4",
+      "sha256": "cf58b9129b7fd3168760130fc1a508d6e77b511c940e4c16fe02702887757733",
+      "bytes": 11899707,
+      "duration_s": 47.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can text to speech read a manga speech bubble?",
+          "description": "Ordinary text to speech usually can't, because the bubble is part of a picture. A reader that first finds the words in the image can. Drishan does that for your own pages, PDF or CBZ files.\n\nThis video answers: manga text speech bubble, manga text to speech, comic text to speech, manga text to speech reader, manga speech bubble types.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q02-tts-speech-bubble/video.json"
+    },
+    "drishan-2026-12-31-q03-listen-to-webtoon": {
+      "channel": "drishan",
+      "title": "Can I listen to a webtoon instead of reading it?",
+      "language": "en",
+      "created": "2026-12-31T10:38:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q03-listen-to-webtoon.mp4",
+      "sha256": "af4c70533540484078283be7f219514abdeb94012f5ca172f7e0dfaec1a20f35",
+      "bytes": 11379177,
+      "duration_s": 44.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I listen to a webtoon instead of reading it?",
+          "description": "Yes, for pages you own or are allowed to open. Drishan reads the bubbles of your own pages, PDF or CBZ aloud while each word lights up. It does not supply any webtoons.\n\nThis video answers: webtoon read to me, webtoon text to speech, webtoon audio reader, how to listen webtoon, how to get webtoon to read to you.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q03-listen-to-webtoon/video.json"
+    },
+    "drishan-2026-12-31-q04-manhwa-read-aloud": {
+      "channel": "drishan",
+      "title": "Is there an app that reads manhwa aloud?",
+      "language": "en",
+      "created": "2026-12-31T10:38:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q04-manhwa-read-aloud.mp4",
+      "sha256": "9fe57be5b1fca618a7b6034e4acb78b40ceb1ee0a7f40613f9655edfb43e6737",
+      "bytes": 11385987,
+      "duration_s": 44.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is there an app that reads manhwa aloud?",
+          "description": "Yes. Drishan reads the words on your own manhwa pages aloud, with a voice for each character. You bring the pages, PDF or CBZ. It has no catalogue of titles.\n\nThis video answers: manhwa read aloud, manhwa text to speech, manhwa voice reader, manga read aloud, manga voice reader app.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q04-manhwa-read-aloud/video.json"
+    },
+    "drishan-2026-12-31-q05-manga-reader-with-voices": {
+      "channel": "drishan",
+      "title": "Is there a manga reader with voices?",
+      "language": "en",
+      "created": "2026-12-31T10:38:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q05-manga-reader-with-voices.mp4",
+      "sha256": "4b902d80679972a59b299c7d4febfc1ba58fc98914a9f09a304026dc7b84cf0d",
+      "bytes": 11794933,
+      "duration_s": 46.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is there a manga reader with voices?",
+          "description": "Yes. Drishan is a reader where each character can have a separate voice. Open your own pages, a PDF or a CBZ file. These are computer voices, not the anime cast.\n\nThis video answers: manga reader with voice, manga text to speech, manga reader ai voice, read manga with voice.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q05-manga-reader-with-voices/video.json"
+    },
+    "drishan-2026-12-31-q06-translate-manga-page": {
+      "channel": "drishan",
+      "title": "How do I translate a manga page to English?",
+      "language": "en",
+      "created": "2026-12-31T10:38:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q06-translate-manga-page.mp4",
+      "sha256": "0031a637d3a0cc4891d7b8f4758b2aabbe96ab32ac138c2d3a9bab3fb760d06b",
+      "bytes": 12957834,
+      "duration_s": 50.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I translate a manga page to English?",
+          "description": "Open your own page in a translator that reads the image and writes English back into the bubbles. Drishan does this. Treat machine translation as a helpful draft, not a perfect one.\n\nThis video answers: translate manga page to english, translate manga to english, translate manga page, translate manga to english app, how to translate manga to english.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q06-translate-manga-page/video.json"
+    },
+    "drishan-2026-12-31-q07-translate-manga-iphone": {
+      "channel": "drishan",
+      "title": "How do I translate manga on my iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:38:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q07-translate-manga-iphone.mp4",
+      "sha256": "b277d47bbcac3f75b95a76cef5b2214fa3848e3bba803af89278f5f71a1421a0",
+      "bytes": 12872450,
+      "duration_s": 50.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I translate manga on my iPhone?",
+          "description": "Save your own page or file to the iPhone, open it in Drishan, and choose translate. The new words appear inside the bubbles. It can get names and jokes wrong, so read with that in mind.\n\nThis video answers: translate manga, manga translator iphone, manga translator app ios, how to translate manga to english on iphone.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q07-translate-manga-iphone/video.json"
+    },
+    "drishan-2026-12-31-q08-translate-korean-webtoon": {
+      "channel": "drishan",
+      "title": "How do I translate a Korean webtoon I'm allowed to read?",
+      "language": "en",
+      "created": "2026-12-31T10:38:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q08-translate-korean-webtoon.mp4",
+      "sha256": "adab645c92787ab2943444adabfe4a62035ccd48f2150dd120a68540a4c68416",
+      "bytes": 12777155,
+      "duration_s": 50.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I translate a Korean webtoon I'm allowed to read?",
+          "description": "First check an official English version. If you own or may read the Korean pages, open them in Drishan and translate inside the bubbles. Keep it for your own reading and don't repost the pages.\n\nThis video answers: translate korean webtoon to english, how to read webtoons in korean, translate korean webtoon, korean comic translator, webtoon translator, how to read korean webtoons in english.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q08-translate-korean-webtoon/video.json"
+    },
+    "drishan-2026-12-31-q09-manhwa-in-hindi": {
+      "channel": "drishan",
+      "title": "Can I read manhwa in Hindi?",
+      "language": "en",
+      "created": "2026-12-31T10:38:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q09-manhwa-in-hindi.mp4",
+      "sha256": "bd11d2f40126c8baf429caa1646c366273502da6a7d00940b4a6def0856324c4",
+      "bytes": 13179860,
+      "duration_s": 51.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I read manhwa in Hindi?",
+          "description": "Yes, with your own pages. Drishan translates the words inside the bubbles into Hindi and can read them aloud. It does not give you a library of Hindi manhwa.\n\nThis video answers: manhwa in hindi, read manhwa in hindi, how to read manhwa in hindi.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q09-manhwa-in-hindi/video.json"
+    },
+    "drishan-2026-12-31-q10-hinglish-dubbing-comics": {
+      "channel": "drishan",
+      "title": "What is Hinglish dubbing for comics?",
+      "language": "en",
+      "created": "2026-12-31T10:38:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q10-hinglish-dubbing-comics.mp4",
+      "sha256": "f69f6b638055d57f82082d8d3d278ef2caf9f31368debc689f23d1c92d3b1a6b",
+      "bytes": 12733781,
+      "duration_s": 49.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is Hinglish dubbing for comics?",
+          "description": "It means a comic's lines are rewritten in everyday Hindi mixed with English and spoken aloud, like friends actually talk. Drishan can do this for pages you open yourself.\n\nThis video answers: hinglish comics, comic in hinglish, hinglish voice, hindi comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q10-hinglish-dubbing-comics/video.json"
+    },
+    "drishan-2026-12-31-q11-read-manga-in-marathi": {
+      "channel": "drishan",
+      "title": "How do I read manga in Marathi?",
+      "language": "en",
+      "created": "2026-12-31T10:38:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q11-read-manga-in-marathi.mp4",
+      "sha256": "4e0df914ce44e2b3909f63d8c978402e46821a9095b52269a6b4d3ed756d3338",
+      "bytes": 13885784,
+      "duration_s": 54.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read manga in Marathi?",
+          "description": "Open your own page or file in Drishan and translate it to Marathi. The words go into the bubbles and can be read aloud. Manga panels and bubbles still run right to left.\n\nThis video answers: manga in marathi, how to read manga, manga marathi, marathi comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q11-read-manga-in-marathi/video.json"
+    },
+    "drishan-2026-12-31-q12-manga-panel-order": {
+      "channel": "drishan",
+      "title": "How do I read manga panels in the right order?",
+      "language": "en",
+      "created": "2026-12-31T10:38:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q12-manga-panel-order.mp4",
+      "sha256": "a5b2a032f0b309a5b1c37b1a74247d63414d5985b795f01214755efdc5d630a2",
+      "bytes": 12705059,
+      "duration_s": 50.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read manga panels in the right order?",
+          "description": "Start at the top right. Move right to left along a row, then drop to the next row. Where panels are stacked beside a tall one, finish the column on the right side first. Bubbles follow the same rule.\n\nThis video answers: how to read manga panels in order, how to read manga panels, manga panel order, manga reading direction, how to read manga bubbles.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q12-manga-panel-order/video.json"
+    },
+    "drishan-2026-12-31-q13-manga-right-to-left": {
+      "channel": "drishan",
+      "title": "Is manga read right to left?",
+      "language": "en",
+      "created": "2026-12-31T10:38:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q13-manga-right-to-left.mp4",
+      "sha256": "44bd8738b8f438b5eb1c6079f21560cedcfac38c6dcea5f3de93afa946d591e2",
+      "bytes": 11923721,
+      "duration_s": 47.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is manga read right to left?",
+          "description": "Yes. Japanese manga is normally read right to left, so the book opens from what looks like the back. Korean manhwa and webtoons usually read top to bottom or left to right.\n\nThis video answers: is manga read right to left, how to read manga right to left, is manga backwards, manga reading direction, manga for beginners.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q13-manga-right-to-left/video.json"
+    },
+    "drishan-2026-12-31-q14-read-manga-on-phone": {
+      "channel": "drishan",
+      "title": "How do I read manga on a phone?",
+      "language": "en",
+      "created": "2026-12-31T10:38:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q14-read-manga-on-phone.mp4",
+      "sha256": "d237a393044640db78bca127aac2f3fa03bc3ad99b530f8ec743f31f215b5c5a",
+      "bytes": 11981168,
+      "duration_s": 46.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read manga on a phone?",
+          "description": "Get your manga from an official app or store, or open files you own. Turn the phone sideways or zoom for wide pages. With Drishan you can also listen to your own pages while the words light up.\n\nThis video answers: how to read manga on a phone, how to read manga on phone, manga reader for phone, read comics on mobile, manga reader iphone.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q14-read-manga-on-phone/video.json"
+    },
+    "drishan-2026-12-31-q15-open-cbz-on-iphone": {
+      "channel": "drishan",
+      "title": "How do I open a CBZ file on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:38:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q15-open-cbz-on-iphone.mp4",
+      "sha256": "e780f77bdd81bc79f92dcbff6ea3c96f0f72a74b848003e9291d72014d36d8ad",
+      "bytes": 12772218,
+      "duration_s": 50.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I open a CBZ file on iPhone?",
+          "description": "Use a comic reader that accepts CBZ. In Drishan, open the CBZ file itself and it shows the pages and reads them aloud. Without a reader, you can rename a copy to zip and unpack it.\n\nThis video answers: how to open a cbz file on iphone, open cbz on iphone, cbz reader ios, cbz comic reader.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q15-open-cbz-on-iphone/video.json"
+    },
+    "drishan-2026-12-31-q16-what-is-cbz": {
+      "channel": "drishan",
+      "title": "What is a CBZ file?",
+      "language": "en",
+      "created": "2026-12-31T10:38:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q16-what-is-cbz.mp4",
+      "sha256": "00f6801bdd665f8aac1894f17c54c0060f9fe8009a0618a2211b2d93d7f441bd",
+      "bytes": 12558540,
+      "duration_s": 49.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is a CBZ file?",
+          "description": "A CBZ file is a comic book archive: a zip file of page images, renamed to end in cbz, with pages in name order. CBR is the same idea using a RAR archive.\n\nThis video answers: what is a cbz file, what is cbz, cbz file reader, cbz vs cbr, cbz file format.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q16-what-is-cbz/video.json"
+    },
+    "drishan-2026-12-31-q17-comic-reader-for-ipad": {
+      "channel": "drishan",
+      "title": "What is the best comic reader for iPad?",
+      "language": "en",
+      "created": "2026-12-31T10:39:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q17-comic-reader-for-ipad.mp4",
+      "sha256": "80c00835ca345002679aab036b57a9dc8a1235fc27f79bf2059ead102077faf0",
+      "bytes": 12678896,
+      "duration_s": 50.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is the best comic reader for iPad?",
+          "description": "It depends on what you need. For a bought library, use the store's own reader. For your own PDF or CBZ files with read aloud, character voices and translation in the bubbles, Drishan does that on iPad.\n\nThis video answers: best comic reader for ipad, comic reader for ipad, cbz reader ipad, pdf comic reader ipad.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q17-comic-reader-for-ipad/video.json"
+    },
+    "drishan-2026-12-31-q18-comic-pdf-on-phone": {
+      "channel": "drishan",
+      "title": "Can I read a comic PDF on my phone?",
+      "language": "en",
+      "created": "2026-12-31T10:39:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q18-comic-pdf-on-phone.mp4",
+      "sha256": "e937afda82a62d43d7cfbf06d0feab39f6f1fd9d9e49a7f137a72091ba4f2d32",
+      "bytes": 12300092,
+      "duration_s": 48.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I read a comic PDF on my phone?",
+          "description": "Yes. Any PDF viewer will show it. A comic reader makes it nicer, and Drishan can also read the words on the pages aloud, even when they are only part of a picture.\n\nThis video answers: comic pdf reader, pdf manga reader, pdf comic reader ios, comic book pdf reader, manga pdf reader ipad.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q18-comic-pdf-on-phone/video.json"
+    },
+    "drishan-2026-12-31-q19-read-manga-offline": {
+      "channel": "drishan",
+      "title": "How do I read manga offline?",
+      "language": "en",
+      "created": "2026-12-31T10:39:10+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q19-read-manga-offline.mp4",
+      "sha256": "83fc84a93262465b97e049e0ea8ee460940168f386b209f05a83234bb78e7e47",
+      "bytes": 12457193,
+      "duration_s": 48.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read manga offline?",
+          "description": "Keep the files on the phone itself: your own PDF or CBZ, or downloads an official store allows. I can't promise Drishan's read aloud or translation works without internet, so test it in airplane mode first.\n\nThis video answers: how to read manga offline, app that can read manga offline, manga offline reader, offline manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q19-read-manga-offline/video.json"
+    },
+    "drishan-2026-12-31-q20-manhwa-vs-manga": {
+      "channel": "drishan",
+      "title": "What is the difference between manhwa and manga?",
+      "language": "en",
+      "created": "2026-12-31T10:39:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q20-manhwa-vs-manga.mp4",
+      "sha256": "e8d16081530d63972c24081668b800d3f29edd305d59d70a254a846a0d9062b9",
+      "bytes": 12113114,
+      "duration_s": 47.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is the difference between manhwa and manga?",
+          "description": "Manga comes from Japan, is usually black and white, and reads right to left. Manhwa comes from Korea, is often in full colour as a long vertical strip, and reads left to right or top to bottom.\n\nThis video answers: difference between manhwa and manga, manhwa and manga differences, manhwa vs manga, what is manhwa, is manhwa manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q20-manhwa-vs-manga/video.json"
+    },
+    "drishan-2026-12-31-q21-manga-manhwa-manhua": {
+      "channel": "drishan",
+      "title": "What is the difference between manga, manhwa and manhua?",
+      "language": "en",
+      "created": "2026-12-31T10:39:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q21-manga-manhwa-manhua.mp4",
+      "sha256": "4ab45e799eb7dc0c09e240a44c09d9052ab9b0ba9cbbf7a4e39ea6856fcbfafd",
+      "bytes": 13277278,
+      "duration_s": 51.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is the difference between manga, manhwa and manhua?",
+          "description": "Manga is Japanese, manhwa is Korean and manhua is Chinese. Manga usually reads right to left. Manhwa usually scrolls down. Manhua usually reads left to right, though some from Hong Kong or Taiwan go right to left.\n\nThis video answers: manga vs manhwa vs manhua, manhwa and manga differences, manga manhwa manhua, what is manhua, chinese comics name.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q21-manga-manhwa-manhua/video.json"
+    },
+    "drishan-2026-12-31-q22-learn-japanese-with-manga": {
+      "channel": "drishan",
+      "title": "How can I learn Japanese with manga?",
+      "language": "en",
+      "created": "2026-12-31T10:39:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q22-learn-japanese-with-manga.mp4",
+      "sha256": "3cf985d172dbb0e745f5ee017ef2654d2b4a2877a8c6a918275c919b1c9869e6",
+      "bytes": 12581955,
+      "duration_s": 49.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How can I learn Japanese with manga?",
+          "description": "Learn hiragana and katakana first, then read an easy licensed manga with furigana, the small kana beside kanji. Drishan can put a page into English so you can check yourself.\n\nThis video answers: learn japanese reading manga, learn japanese with manga, japanese reading practice manga, furigana manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q22-learn-japanese-with-manga/video.json"
+    },
+    "drishan-2026-12-31-q23-comics-to-learn-english": {
+      "channel": "drishan",
+      "title": "Can comics help me learn English?",
+      "language": "en",
+      "created": "2026-12-31T10:39:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q23-comics-to-learn-english.mp4",
+      "sha256": "5e62d3b72f3c27a70e9f0262561800b788037be0dcf4fb3e0cc2d4bba843fef4",
+      "bytes": 11934648,
+      "duration_s": 47.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can comics help me learn English?",
+          "description": "They can help with practice. Pictures give clues and speech bubbles are short, everyday talk. Read, listen, then say the line yourself. Comics won't replace speaking with real people or lessons.\n\nThis video answers: learn english with comics, read along english, comics for english learners, read aloud english practice, learn english through comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q23-comics-to-learn-english/video.json"
+    },
+    "drishan-2026-12-31-q24-comics-and-dyslexia": {
+      "channel": "drishan",
+      "title": "Are comics good for dyslexia?",
+      "language": "en",
+      "created": "2026-12-31T10:39:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q24-comics-and-dyslexia.mp4",
+      "sha256": "2f51231a17ea819013542c4af9a6f0bf72928bc5f343924e57736bd6e5af355f",
+      "bytes": 12103526,
+      "duration_s": 47.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Are comics good for dyslexia?",
+          "description": "Many readers find short bubbles and pictures easier to stay with, but it differs from child to child and comics are not a treatment. A special educator or reading specialist can say what helps. Read aloud with highlighting is one aid to try.\n\nThis video answers: are comics good for dyslexia, dyslexia comics, read aloud for dyslexia, books for reluctant readers.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q24-comics-and-dyslexia/video.json"
+    },
+    "drishan-2026-12-31-q25-eyes-hurt-after-manga": {
+      "channel": "drishan",
+      "title": "Why do my eyes hurt after reading manga?",
+      "language": "en",
+      "created": "2026-12-31T10:39:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q25-eyes-hurt-after-manga.mp4",
+      "sha256": "2fb5f9c1e879698d36dcb872e9e773e691b4acc74ad14ec21e2bea0b72864861",
+      "bytes": 12997630,
+      "duration_s": 50.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why do my eyes hurt after reading manga?",
+          "description": "Common reasons are tiny lettering, a bright screen in a dark room, holding it close, and blinking less for long stretches. Rest helps. If pain, blur or headaches keep coming back, see an eye doctor.\n\nThis video answers: tired eyes screen, eye strain from reading, eyes tired after screen.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q25-eyes-hurt-after-manga/video.json"
+    },
+    "drishan-2026-12-31-q26-comics-without-eye-strain": {
+      "channel": "drishan",
+      "title": "How do I read comics without straining my eyes?",
+      "language": "en",
+      "created": "2026-12-31T10:39:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q26-comics-without-eye-strain.mp4",
+      "sha256": "4c0c434b29bc620a3df0d74ffe45c6b2996a7e0ac20137efa548f50b5b4857c4",
+      "bytes": 11130130,
+      "duration_s": 43.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read comics without straining my eyes?",
+          "description": "Read in decent light, match screen brightness to the room, enlarge panels, blink, and every twenty minutes look far away for twenty seconds. Listening to some pages helps too. See an eye doctor for ongoing trouble.\n\nThis video answers: reduce eye strain reading, listen to comics, how to reduce eye strain when reading on phone, does reading reduce eye strain.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q26-comics-without-eye-strain/video.json"
+    },
+    "drishan-2026-12-31-q27-manga-in-bed": {
+      "channel": "drishan",
+      "title": "How do I read manga in bed without the screen?",
+      "language": "en",
+      "created": "2026-12-31T10:39:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q27-manga-in-bed.mp4",
+      "sha256": "03f01a16b833f4b198781dc6c3ad5727eaf123c65540b3d1c7def6ab5c1599c4",
+      "bytes": 11768896,
+      "duration_s": 46.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read manga in bed without the screen?",
+          "description": "You can't quite remove the screen, but you can stop looking at it: play your own pages aloud and close your eyes. Set it face up where it can't fall on you, and check whether your device keeps playing when locked.\n\nThis video answers: listen to manga, manga audio, manga audio reader, listen to manga online.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q27-manga-in-bed/video.json"
+    },
+    "drishan-2026-12-31-q28-comics-while-cooking": {
+      "channel": "drishan",
+      "title": "Can I listen to comics while cooking?",
+      "language": "en",
+      "created": "2026-12-31T10:39:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q28-comics-while-cooking.mp4",
+      "sha256": "3c83a9b2c4c4954d64c92ca8669369a1948908c30eb292dead2a5e0a3de796d3",
+      "bytes": 11174285,
+      "duration_s": 44.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I listen to comics while cooking?",
+          "description": "Yes, with a reader that speaks the page. Drishan reads your own comics aloud. Prop the device away from water and heat, and keep your eyes on the knife and the pan.\n\nThis video answers: comic book read aloud, comic read aloud, comic books read aloud, listen to comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q28-comics-while-cooking/video.json"
+    },
+    "drishan-2026-12-31-q29-comics-on-the-bus": {
+      "channel": "drishan",
+      "title": "Can I listen to comics on the bus?",
+      "language": "en",
+      "created": "2026-12-31T10:39:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q29-comics-on-the-bus.mp4",
+      "sha256": "a907304b4db6887457f28fe9054f56074cda33667cb45a9a7138e0ab923b8bd7",
+      "bytes": 11827244,
+      "duration_s": 46.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I listen to comics on the bus?",
+          "description": "Yes. Put your own comic files on your phone, use earphones, and let a reading app speak them. Listening can suit people who feel sick reading in a moving bus. Test offline use before relying on it.\n\nThis video answers: how to read on bus without getting sick, motion sickness reading, listen to comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q29-comics-on-the-bus/video.json"
+    },
+    "drishan-2026-12-31-q30-screen-reader-and-comics": {
+      "channel": "drishan",
+      "title": "Why can't my screen reader read comics?",
+      "language": "en",
+      "created": "2026-12-31T10:39:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q30-screen-reader-and-comics.mp4",
+      "sha256": "75095eab537c73ccc79d5f2272b0bb3f8b5b75626c9309204f859bd424937cd7",
+      "bytes": 12710089,
+      "duration_s": 49.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why can't my screen reader read comics?",
+          "description": "A screen reader reads real text and descriptions. A comic page is usually one image, with the words drawn into it, so there is nothing to read. An app that recognises the lettering can help, though it can make mistakes and doesn't describe the art fully.\n\nThis video answers: screen reader for comics, voiceover comics, comics for blind people, can screen readers read text on images.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q30-screen-reader-and-comics/video.json"
+    },
+    "drishan-2026-12-31-q31-make-manga-text-bigger": {
+      "channel": "drishan",
+      "title": "How do I make manga text bigger?",
+      "language": "en",
+      "created": "2026-12-31T10:39:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q31-make-manga-text-bigger.mp4",
+      "sha256": "7de547a911778599583cfa21e94eb6988234c06266f6be6683ce97364ea2698b",
+      "bytes": 12101409,
+      "duration_s": 47.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I make manga text bigger?",
+          "description": "Pinch to zoom if your reader allows it, turn the phone sideways, or use a tablet. The lettering is part of the picture, so font settings won't change it. Drishan doesn't redraw it bigger, but it can read it aloud.\n\nThis video answers: translate manga, how to read manga on phone, manga reader for phone.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q31-make-manga-text-bigger/video.json"
+    },
+    "drishan-2026-12-31-q32-remember-long-manga": {
+      "channel": "drishan",
+      "title": "How do I remember what happened in a long manga?",
+      "language": "en",
+      "created": "2026-12-31T10:39:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q32-remember-long-manga.mp4",
+      "sha256": "4d9a2c441e7fb873dfa53390cd258d56a6699e6c621ea787cf0de221ac48a079",
+      "bytes": 11773557,
+      "duration_s": 46.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I remember what happened in a long manga?",
+          "description": "After each sitting, write one line: who did what, and what is unsettled. Keep a short list of characters. Drishan also has a story chat about what you have read, but check the pages if it matters.\n\nThis video answers: remember manga, manga recap, manga recap ai.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q32-remember-long-manga/video.json"
+    },
+    "drishan-2026-12-31-q33-catch-up-after-break": {
+      "channel": "drishan",
+      "title": "How do I catch up on a manga after a long break?",
+      "language": "en",
+      "created": "2026-12-31T10:39:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q33-catch-up-after-break.mp4",
+      "sha256": "27530faad07baaeac3d2be4bb2d1c6ff307d831810d2779d9c631f3e17c7deb8",
+      "bytes": 11834896,
+      "duration_s": 46.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I catch up on a manga after a long break?",
+          "description": "Don't restart from chapter one. Reread the last two or three chapters you finished, check the character list at the front of the volume, then continue. Skip fan pages if you want to avoid spoilers.\n\nThis video answers: how to get back into reading manga, how to get back into manga, manga recap, manga recap ai.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q33-catch-up-after-break/video.json"
+    },
+    "drishan-2026-12-31-q34-ask-about-a-chapter": {
+      "channel": "drishan",
+      "title": "Can I ask questions about a manga chapter?",
+      "language": "en",
+      "created": "2026-12-31T10:39:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q34-ask-about-a-chapter.mp4",
+      "sha256": "56ca80e0b33d15c917fec5c51eb2d262df6573d0c3cc2bfb6e9e5c2e2634099b",
+      "bytes": 11944318,
+      "duration_s": 46.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I ask questions about a manga chapter?",
+          "description": "Yes. Drishan has a story chat about what you have read, so you can ask who someone is or why they did something. It's an AI, so it can be wrong. Check the page for anything important.\n\nThis video answers: manga chat app, ai manga explain, ai manga explainer.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q34-ask-about-a-chapter/video.json"
+    },
+    "drishan-2026-12-31-q35-talk-to-manga-character": {
+      "channel": "drishan",
+      "title": "Can I talk to a manga character?",
+      "language": "en",
+      "created": "2026-12-31T10:39:44+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q35-talk-to-manga-character.mp4",
+      "sha256": "a49aab0b432db8192a8eebce32ccc0b8c2bcd0fa10731ad568784aeccf2b15a0",
+      "bytes": 11797952,
+      "duration_s": 46.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I talk to a manga character?",
+          "description": "You can chat with an AI that plays the character. In Drishan the chat comes from the story you read. It is pretend, not a person, and not the author's official voice.\n\nThis video answers: talk to anime characters, talk to anime characters ai, talk to anime characters app, chat with anime characters app.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q35-talk-to-manga-character/video.json"
+    },
+    "drishan-2026-12-31-q36-stop-getting-spoilers": {
+      "channel": "drishan",
+      "title": "How do I stop getting spoilers?",
+      "language": "en",
+      "created": "2026-12-31T10:39:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q36-stop-getting-spoilers.mp4",
+      "sha256": "e2f8ae7b6b9d2b0dc8785ff613f8864d921b99c1f980b8016930632e1fcd3afd",
+      "bytes": 12753007,
+      "duration_s": 50.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I stop getting spoilers?",
+          "description": "Mute character and title names where your apps allow it, don't search the series, skip comments and thumbnails, and tell friends your chapter number. Drishan has no spoiler blocker. It just helps you catch up on your own pages.\n\nThis video answers: how to avoid manga spoilers, block spoilers, how to avoid spoilers online, how to avoid getting spoilers, how to stop getting spoiled, how to stop getting spoilers.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q36-stop-getting-spoilers/video.json"
+    },
+    "drishan-2026-12-31-q37-share-manga-scene": {
+      "channel": "drishan",
+      "title": "How do I share a favourite manga scene?",
+      "language": "en",
+      "created": "2026-12-31T10:39:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q37-share-manga-scene.mp4",
+      "sha256": "5d1f489af231caf171efac712256f4895d720b65d90bc9ac7bdee661960317a6",
+      "bytes": 11397178,
+      "duration_s": 45.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I share a favourite manga scene?",
+          "description": "Send the official link or name the volume and chapter. If you share a page or clip, use your own art or keep it small and private, and respect the artist's rights. Drishan can make a short voiced clip.\n\nThis video answers: manga panels, manga scenes, share manga, manga video maker.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q37-share-manga-scene/video.json"
+    },
+    "drishan-2026-12-31-q38-comic-scene-to-clip": {
+      "channel": "drishan",
+      "title": "How do I turn a comic scene into a short clip?",
+      "language": "en",
+      "created": "2026-12-31T10:39:51+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q38-comic-scene-to-clip.mp4",
+      "sha256": "6859411d543738f4c210a48ea1a417ef896a299dd3e5b91c18598485d513aee8",
+      "bytes": 12599043,
+      "duration_s": 49.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I turn a comic scene into a short clip?",
+          "description": "Pick a few panels that make one small moment, add voices and captions, and export a vertical video. Use comics you made or have permission to post. Drishan can make a short voiced clip from a scene.\n\nThis video answers: comic to video, comic to video maker, make a short comic.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q38-comic-scene-to-clip/video.json"
+    },
+    "drishan-2026-12-31-q39-scan-own-comics": {
+      "channel": "drishan",
+      "title": "How do I scan my own comic books?",
+      "language": "en",
+      "created": "2026-12-31T10:39:53+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q39-scan-own-comics.mp4",
+      "sha256": "9a513eb029720f66859fc0e1ef2c9a4a817645bccb6e59f66ad9001a0b83ba32",
+      "bytes": 13383918,
+      "duration_s": 52.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I scan my own comic books?",
+          "description": "Lay the book flat in soft daylight, use the document scanner built into your phone's notes or files, keep pages in order and save one PDF. Keep the copy for yourself. Drishan reads the PDF but doesn't scan for you.\n\nThis video answers: how to scan a comic book, scan comic books, how do i scan a book with my phone, app to scan comic books.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q39-scan-own-comics/video.json"
+    },
+    "drishan-2026-12-31-q40-hear-own-comic": {
+      "channel": "drishan",
+      "title": "Can I hear my own comic read aloud?",
+      "language": "en",
+      "created": "2026-12-31T10:39:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q40-hear-own-comic.mp4",
+      "sha256": "7a461f376f713b1da8b8da8682b8fa2440781e41d8921801c3cf9a50f21f17fd",
+      "bytes": 11751021,
+      "duration_s": 46.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can I hear my own comic read aloud?",
+          "description": "Yes. Export your pages as a PDF or CBZ, open the file in Drishan, and it reads the bubbles with a voice per character. Hand lettering that is very stylised may be read wrongly.\n\nThis video answers: comic text to speech, comic read aloud, comic book read aloud.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q40-hear-own-comic/video.json"
+    },
+    "drishan-2026-12-31-q41-test-comic-dialogue": {
+      "channel": "drishan",
+      "title": "How do I test the dialogue in my comic?",
+      "language": "en",
+      "created": "2026-12-31T10:40:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q41-test-comic-dialogue.mp4",
+      "sha256": "e4aabd97b5fa79c2b3787958bfe23deb07f360db33d8edf3690302c677508faa",
+      "bytes": 12580950,
+      "duration_s": 49.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I test the dialogue in my comic?",
+          "description": "Hear it out loud. Read it with a friend, one voice each, or export your pages and let a reader speak them. Where someone stumbles, shorten the line. Then show a person who has never seen the story.\n\nThis video answers: how to write comic dialogue, how to write good comic dialogue, how to write a comic script.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q41-test-comic-dialogue/video.json"
+    },
+    "drishan-2026-12-31-q42-start-reading-manga": {
+      "channel": "drishan",
+      "title": "How do I start reading manga as a beginner?",
+      "language": "en",
+      "created": "2026-12-31T10:40:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q42-start-reading-manga.mp4",
+      "sha256": "74ade821f3e5ea362e05abaac4cbf18736b427d6a925242022755ab7071a2b2e",
+      "bytes": 12469610,
+      "duration_s": 48.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I start reading manga as a beginner?",
+          "description": "Pick a genre you already like, try a short finished series from a library, shop or official app, and read right to left, top to bottom. Stop if it bores you and try another.\n\nThis video answers: manga for beginners, where to start with manga, first manga to read, how to read manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q42-start-reading-manga/video.json"
+    },
+    "drishan-2026-12-31-q43-webtoon-on-computer": {
+      "channel": "drishan",
+      "title": "How do I read a webtoon on a computer?",
+      "language": "en",
+      "created": "2026-12-31T10:40:02+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q43-webtoon-on-computer.mp4",
+      "sha256": "be6e650155a7f65c371b569addcdaad1dec805acb889106806842e6b957eab39",
+      "bytes": 11868517,
+      "duration_s": 46.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read a webtoon on a computer?",
+          "description": "Open the official webtoon site in your browser and scroll. To have pages read aloud, Drishan has a Chrome extension and a Mac app. Use it only on comics you are allowed to read.\n\nThis video answers: how to read webtoon on computer, webtoon read to me, read webtoon on pc, webtoon on mac, how to read webtoon on pc, how to read webtoon on mac.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q43-webtoon-on-computer/video.json"
+    },
+    "drishan-2026-12-31-q44-voice-for-each-character": {
+      "channel": "drishan",
+      "title": "Can an app give each character a different voice?",
+      "language": "en",
+      "created": "2026-12-31T10:40:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q44-voice-for-each-character.mp4",
+      "sha256": "5ec00e3d65294d78e2a376ecc7383a0d328e14271e24cb81730ff06c3fad96fa",
+      "bytes": 11625442,
+      "duration_s": 45.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can an app give each character a different voice?",
+          "description": "Yes. Drishan lets each character have their own voice, which you can change, and it remembers them. They are computer voices, and you should check that the right voice got the right line.\n\nThis video answers: multi voice text to speech, character voices text to speech, ai character voice reader.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q44-voice-for-each-character/video.json"
+    },
+    "drishan-2026-12-31-q45-machine-translated-manga": {
+      "channel": "drishan",
+      "title": "Why is machine translated manga hard to follow?",
+      "language": "en",
+      "created": "2026-12-31T10:40:09+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q45-machine-translated-manga.mp4",
+      "sha256": "0ee39ab3fde60632ceb9aa3887404e1f99e65d8170523baca9501fe2e5131809",
+      "bytes": 12056301,
+      "duration_s": 47.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why is machine translated manga hard to follow?",
+          "description": "Japanese often leaves out who is speaking, names can be read as words, and jokes depend on sounds. Software sees one bubble without much context. Use the art as a guide, and pick an official translation where one exists.\n\nThis video answers: ai manga translation, manga translation, machine translated manga, bad manga translations, manga translation to english.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q45-machine-translated-manga/video.json"
+    },
+    "drishan-2026-12-31-q46-translate-sound-effects": {
+      "channel": "drishan",
+      "title": "How do I translate sound effects in manga?",
+      "language": "en",
+      "created": "2026-12-31T10:40:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q46-translate-sound-effects.mp4",
+      "sha256": "40a52f566b13dd797816edddfbd6ba3d220e32fa22925b516c514a7471353543",
+      "bytes": 13165846,
+      "duration_s": 51.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I translate sound effects in manga?",
+          "description": "Sound effects are drawn into the art, so translators often miss them. Look them up in an online onomatopoeia list, or guess from the action. Drishan translates the bubbles. Don't count on it for drawn sound effects.\n\nThis video answers: japanese onomatopoeia manga, manga sfx meaning, translate manga, manga sound effects, japanese manga sound effects.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q46-translate-sound-effects/video.json"
+    },
+    "drishan-2026-12-31-q47-read-comic-with-child": {
+      "channel": "drishan",
+      "title": "How do I read a comic with my child?",
+      "language": "en",
+      "created": "2026-12-31T10:40:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q47-read-comic-with-child.mp4",
+      "sha256": "05a12e468714caced616bfef2a4ab392667f4523bd2c44c5337f7536a2be900f",
+      "bytes": 12306392,
+      "duration_s": 48.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read a comic with my child?",
+          "description": "Sit side by side, point to the panel you're on, give each of you a character, and stop to ask what happens next. Choose a comic you have checked first. Keep it short and happy.\n\nThis video answers: reading comics together, parent child reading, read comics for kids, comic book read aloud for kids.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q47-read-comic-with-child/video.json"
+    },
+    "drishan-2026-12-31-q48-get-child-to-read": {
+      "channel": "drishan",
+      "title": "How do I get my child to read more?",
+      "language": "en",
+      "created": "2026-12-31T10:40:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q48-get-child-to-read.mp4",
+      "sha256": "94b795ae66158fb6e32b20eee46bdbd2aba0de2cf0e07cfaa98a1a77b47f4bea",
+      "bytes": 13066243,
+      "duration_s": 51.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get my child to read more?",
+          "description": "Let them choose what they read, count comics as reading, read together for ten minutes at a set time, and let them see you read. Ask about the story instead of testing them.\n\nThis video answers: how to get your child to read more, child won't read, get kids reading, comics for reluctant readers, make reading fun for kids.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q48-get-child-to-read/video.json"
+    },
+    "drishan-2026-12-31-q49-read-more-with-no-time": {
+      "channel": "drishan",
+      "title": "How do I read more when I have no time?",
+      "language": "en",
+      "created": "2026-12-31T10:40:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q49-read-more-with-no-time.mp4",
+      "sha256": "08036e5bff5f47795569aaed8b9c7d8102f07a0e5bd464f1ccff41aa50c63ca7",
+      "bytes": 12004766,
+      "duration_s": 47.23,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I read more when I have no time?",
+          "description": "Attach reading to something you already do, keep the next chapter one tap away, and accept five minutes. Listening during dishes or a walk counts too. Don't cut sleep for it.\n\nThis video answers: find time to read, listen while doing chores, how to find more time to read, what to listen to while doing chores.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q49-read-more-with-no-time/video.json"
+    },
+    "drishan-2026-12-31-q50-keep-manga-habit": {
+      "channel": "drishan",
+      "title": "How do I keep a manga reading habit?",
+      "language": "en",
+      "created": "2026-12-31T10:40:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/drishan/drishan-2026-12-31-q50-keep-manga-habit.mp4",
+      "sha256": "899f7ac408cea587824ece1857f49953a543de7fb5770aa796f1d51838abb2f7",
+      "bytes": 12505213,
+      "duration_s": 49.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I keep a manga reading habit?",
+          "description": "Pick one small fixed time, such as one chapter after dinner, keep the next one ready, and note where you stopped. Missing a day is fine. Drop a series that no longer interests you.\n\nThis video answers: reading habit, how many chapters of manga should i read a day, how to read on manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#manga",
+        "#manhwa",
+        "#webtoon",
+        "#comics",
+        "#readaloud"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://drishan.myind.ai"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@drishanai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-31_q50-keep-manga-habit/video.json"
     },
     "droppe-2026-10-25-d1-hi": {
       "channel": "droppe",
