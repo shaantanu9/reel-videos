@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:59:47+05:30",
+  "updated": "2026-12-31T14:01:38+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -63908,6 +63908,72 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_binance-binance-skills-hub-trading-signal-en/video.json"
     },
+    "vyblyst-2026-12-31-bklit-bklit-ui-en": {
+      "channel": "vyblyst",
+      "title": "bklit-ui (open source): Animated React charts you copy into your app",
+      "language": "en",
+      "created": "2026-12-31T14:00:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-bklit-bklit-ui-en.mp4",
+      "sha256": "d4ab53fe8ad79f8a878dfbe66db28753ea170310bea5724b29476d9ae6147c16",
+      "bytes": 12948349,
+      "duration_s": 42.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Which chart do you need most? 📊\n\nbklit-ui is an open-source library of animated chart components for React and React Native (beta). It's for developers who want to copy charts into their app and customize them.\n\nWhat it does\n• Line, candlestick, Sankey, even globe charts\n• Ready-made dashboard sections: SaaS analytics, finance\n\nSetup in short\n1. Open a React project that uses Tailwind CSS, such as a Next.js or Vite app.\n2. If you use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart\n3. If you don't use shadcn/ui, run: npx @bklit/add line-chart\n4. Without Tailwind CSS, install the beta package instead: npm install @bklit/ui@beta, then follow the npm package guide.\n\nComment BKLITUI and I'll DM you the link and the full steps.\n\nhttps://github.com/bklit/bklit-ui\nMore: vyblyst.com\n\n#reactjs #typescript #shadcn #dataviz #webdev"
+        },
+        "youtube": {
+          "title": "bklit-ui (open source): Animated React charts you copy into your app",
+          "description": "bklit-ui is an open-source library of animated chart components for React and React Native (beta). It's for developers who want to copy charts into their app and customize them.\n\nGet it: https://github.com/bklit/bklit-ui\nWebsite: https://bklit.com\nOn VybLyst: https://vyblyst.com/saas/bklit-ui\n\nWhat it does\n• Line, candlestick, Sankey, even globe charts\n• Ready-made dashboard sections: SaaS analytics, finance\n\nHow to set it up\n1. Open a React project that uses Tailwind CSS, such as a Next.js or Vite app.\n2. If you use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart\n3. If you don't use shadcn/ui, run: npx @bklit/add line-chart\n4. Without Tailwind CSS, install the beta package instead: npm install @bklit/ui@beta, then follow the npm package guide.\n5. Add the chart to a page and start your app.\n6. Open Studio on bklit.com/studio to tweak styling and animation, then copy the generated React code.\n7. To match your brand, follow the Theming guide.\n\nYou know it worked when: Your app runs without errors and an animated line chart appears on the page.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add an animated line chart from bklit-ui to my React project. Repo: https://github.com/bklit/bklit-ui. First, check my OS, my framework, and whether I use Tailwind CSS and shadcn/ui. Read the repo README before running anything. If I use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart. If I use Tailwind without shadcn/ui, run: npx @bklit/add line-chart. If I don't use Tailwind, use the beta package: npm install @bklit/ui@beta, and follow its npm package guide. Then show the chart on a test page with sample data. Verify it works by running the app and confirming the chart renders without errors. Explain each step briefly, and ask me before changing existing files.\n\nGood to know\n• 2,359 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #typescript #shadcn",
+          "tags": "bklit ui, bklit-ui github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#reactjs",
+        "#typescript",
+        "#shadcn",
+        "#dataviz",
+        "#webdev"
+      ],
+      "alt_text": "Vertical video with captions about bklit-ui. They're animated React charts you copy into your own app and customize.",
+      "links": {
+        "source": "https://github.com/bklit/bklit-ui",
+        "homepage": "https://bklit.com",
+        "listing": "https://vyblyst.com/saas/bklit-ui"
+      },
+      "engagement": {
+        "keyword": "BKLITUI",
+        "pinned_comment": "Comment BKLITUI for the link. Which chart do you need most: line, bar or pie?",
+        "dm_reply": "Thanks for commenting! Here's bklit-ui: https://github.com/bklit/bklit-ui\nAnimated React charts you can copy and customize.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_bklit-bklit-ui-en/video.json"
+    },
     "vyblyst-2026-12-31-blader-humanizer-en": {
       "channel": "vyblyst",
       "title": "Humanizer skill for AI agents: Make your AI-sounding drafts read like you",
@@ -64301,6 +64367,136 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_callstackincubator-agent-skills-en/video.json"
+    },
+    "vyblyst-2026-12-31-callstackincubator-agent-skills-react-native-best-practices": {
+      "channel": "vyblyst",
+      "title": "react-native-best-practices skill: Make your AI measure before it optimizes React Native",
+      "language": "en",
+      "created": "2026-12-31T14:00:06+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-callstackincubator-agent-skills-react-native-best-practices.mp4",
+      "sha256": "c6b3429001489fb2c4ba336e91185f3032b1bf2b621957d934854857f31e386e",
+      "bytes": 12640037,
+      "duration_s": 38.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "What lags most: lists, startup, or animations?\n\nIt is an agent skill: a set of instructions your AI coding agent loads to work on React Native performance. It is for developers dealing with jank, slow startup, large bundles or memory leaks.\n\nWhat it does\n• Hunt memory leaks in JS and native\n• Startup timed on cold starts only\n• No improvement in the numbers? Revert it\n\nSetup in short\n1. Open a terminal in your React Native project.\n2. Run: npx skills add callstackincubator/agent-skills --skill react-native-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use react-native-best-practices on one specific slow interaction.\n\nComment REACTNATIVEB and I'll DM you the link and the full steps.\n\nhttps://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nMore: vyblyst.com\n\n#reactnative #mobiledev #aiagents #opensource #javascript"
+        },
+        "youtube": {
+          "title": "react-native-best-practices skill: Make your AI measure before it optimizes React Native",
+          "description": "It is an agent skill: a set of instructions your AI coding agent loads to work on React Native performance. It is for developers dealing with jank, slow startup, large bundles or memory leaks.\n\nGet it: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nOn VybLyst: https://vyblyst.com/saas/callstackincubator-agent-skills\n\nWhat it does\n• Hunt memory leaks in JS and native\n• Startup timed on cold starts only\n• No improvement in the numbers? Revert it\n\nHow to set it up\n1. Open a terminal in your React Native project.\n2. Run: npx skills add callstackincubator/agent-skills --skill react-native-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use react-native-best-practices on one specific slow interaction.\n5. Have it record baseline numbers before changing any code.\n6. Review any shell command before you run it.\n7. Re-measure after each fix, and revert it if the numbers did not improve.\n\nYou know it worked when: Your agent can load the skill and asks for, or records, a baseline measurement before suggesting a fix.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the react-native-best-practices agent skill in my React Native project. Skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices . First check my OS and that this is a React Native project. Then install it with: npx skills add callstackincubator/agent-skills --skill react-native-best-practices . Verify it works by confirming the skill files are present and that you can load them. Then ask me which screen or interaction feels slow, measure a baseline before changing anything, suggest one targeted fix, and re-measure. Revert the fix if the numbers do not improve. Explain each step briefly and ask before running shell commands.\n\nGood to know\n• 1,763 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactnative #mobiledev #aiagents",
+          "tags": "react native best practices skill, callstackincubator agent-skills, claude code react, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#reactnative",
+        "#mobiledev",
+        "#aiagents",
+        "#opensource",
+        "#javascript"
+      ],
+      "alt_text": "Vertical video with captions about react-native-best-practices. It tells your AI to measure before optimizing.",
+      "links": {
+        "source": "https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices",
+        "listing": "https://vyblyst.com/saas/callstackincubator-agent-skills"
+      },
+      "engagement": {
+        "keyword": "REACTNATIVEB",
+        "pinned_comment": "Comment REACTNATIVEB for the link. And what lags most: lists, startup, or animations?",
+        "dm_reply": "Thanks! Here's the skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nIt guides your AI agent to measure before optimizing React Native.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_callstackincubator-agent-skills-react-native-best-practices/video.json"
+    },
+    "vyblyst-2026-12-31-callstackincubator-agent-skills-upgrading-react-native-en": {
+      "channel": "vyblyst",
+      "title": "upgrading-react-native skill for AI agents: Still upgrading React Native by hand?",
+      "language": "en",
+      "created": "2026-12-31T14:00:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-callstackincubator-agent-skills-upgrading-react-native-en.mp4",
+      "sha256": "6044481a98dccb1593474d96932e9665abb7ebf9b714f6dfe519079a8fa9800e",
+      "bytes": 12740751,
+      "duration_s": 38.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Have React Native upgrades broken your build? Yes or no?\n\nupgrading-react-native is an agent skill, a set of instructions your AI coding agent loads to upgrade a React Native app. It is for developers moving an app to a newer React Native version, with or without Expo.\n\nWhat it does\n• It checks your third-party packages\n• See which template files changed\n• Both iOS and Android must build\n\nSetup in short\n1. Open a terminal in your project and run: npx skills add callstackincubator/agent-skills --skill upgrading-react-native\n2. Open the project in your AI coding agent and ask it to upgrade React Native using this skill.\n3. Have it detect your current version and the latest one, then confirm your target version.\n4. Have it fetch the Upgrade Helper template diff and review the changed files.\n\nComment UPGRADINGREA and I'll DM you the link and the full steps.\n\nhttps://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nMore: vyblyst.com\n\n#ReactNative #AIAgents #MobileDev #OpenSource #JavaScript"
+        },
+        "youtube": {
+          "title": "upgrading-react-native skill for AI agents: Still upgrading React Native by hand?",
+          "description": "upgrading-react-native is an agent skill, a set of instructions your AI coding agent loads to upgrade a React Native app. It is for developers moving an app to a newer React Native version, with or without Expo.\n\nGet it: https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nOn VybLyst: https://vyblyst.com/saas/callstackincubator-agent-skills\n\nWhat it does\n• It checks your third-party packages\n• See which template files changed\n• Both iOS and Android must build\n\nHow to set it up\n1. Open a terminal in your project and run: npx skills add callstackincubator/agent-skills --skill upgrading-react-native\n2. Open the project in your AI coding agent and ask it to upgrade React Native using this skill.\n3. Have it detect your current version and the latest one, then confirm your target version.\n4. Have it fetch the Upgrade Helper template diff and review the changed files.\n5. Let it assess third-party packages, then update package.json and native iOS and Android configuration.\n6. If your app uses Expo, have it apply the Expo SDK steps.\n7. Install dependencies, run pod install for iOS, and build both platforms.\n\nYou know it worked when: It worked when both your Android and iOS apps build successfully on the new React Native version.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me upgrade my React Native app using the upgrading-react-native agent skill from https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native. First check my OS and project setup, including whether I use Expo or a monorepo. Install the skill with: npx skills add callstackincubator/agent-skills --skill upgrading-react-native. Then follow its workflow: detect my current React Native version, confirm the target version with me, fetch the template diff, assess my third-party dependencies, and apply the changes, including native iOS and Android configuration. Verify it works by building both the Android and iOS apps successfully. Explain each step briefly, and ask me before making risky changes.\n\nGood to know\n• 1,763 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ReactNative #AIAgents #MobileDev",
+          "tags": "upgrading react native skill, callstackincubator agent-skills, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#ReactNative",
+        "#AIAgents",
+        "#MobileDev",
+        "#OpenSource",
+        "#JavaScript"
+      ],
+      "alt_text": "Vertical video with captions about upgrading-react-native. It teaches your AI agent how to upgrade React Native.",
+      "links": {
+        "source": "https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native",
+        "listing": "https://vyblyst.com/saas/callstackincubator-agent-skills"
+      },
+      "engagement": {
+        "keyword": "UPGRADINGREA",
+        "pinned_comment": "Comment UPGRADINGREA for the link. Has an RN upgrade ever broken your build: yes or no?",
+        "dm_reply": "Thanks! Here's the skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nIt guides your AI agent through a React Native upgrade, from template diff to build checks.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_callstackincubator-agent-skills-upgrading-react-native-en/video.json"
     },
     "vyblyst-2026-12-31-career-ops-hq-career-ops-en": {
       "channel": "vyblyst",
@@ -65020,6 +65216,71 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_cloudflare-skills-web-perf-en/video.json"
+    },
+    "vyblyst-2026-12-31-cloudflare-skills-wrangler-en": {
+      "channel": "vyblyst",
+      "title": "wrangler skill for AI agents: Your local Worker can touch real data",
+      "language": "en",
+      "created": "2026-12-31T14:00:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-cloudflare-skills-wrangler-en.mp4",
+      "sha256": "9575da65a96d937b369840406ced9432661df291987659e6287e2dc5709023f4",
+      "bytes": 13524853,
+      "duration_s": 37.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Do you use Wrangler? Yes or no?\n\nwrangler is an agent skill: a text file of instructions that your AI coding agent loads. It's for developers with existing Cloudflare projects that use a Wrangler config file.\n\nWhat it does\n• A working default doesn't prove staging is set up\n• Dashboard changes checked, so deploys don't overwrite your routes\n• Before test writes, it checks for real resources\n\nSetup in short\n1. Open your existing project that has wrangler.jsonc, wrangler.json or wrangler.toml.\n2. Run: npx skills add cloudflare/skills --skill wrangler\n3. Open your AI coding agent in that project.\n4. Ask it to inspect your Wrangler version, config and package scripts using the wrangler skill.\n\nComment WRANGLER and I'll DM you the link and the full steps.\n\nhttps://github.com/cloudflare/skills/tree/main/skills/wrangler\nMore: vyblyst.com\n\n#cloudflare #cloudflareworkers #wrangler #aiagents #webdev"
+        },
+        "youtube": {
+          "title": "wrangler skill for AI agents: Your local Worker can touch real data",
+          "description": "wrangler is an agent skill: a text file of instructions that your AI coding agent loads. It's for developers with existing Cloudflare projects that use a Wrangler config file.\n\nGet it: https://github.com/cloudflare/skills/tree/main/skills/wrangler\nOn VybLyst: https://vyblyst.com/saas/cloudflare-skills\n\nWhat it does\n• A working default doesn't prove staging is set up\n• Dashboard changes checked, so deploys don't overwrite your routes\n• Before test writes, it checks for real resources\n\nHow to set it up\n1. Open your existing project that has wrangler.jsonc, wrangler.json or wrangler.toml.\n2. Run: npx skills add cloudflare/skills --skill wrangler\n3. Open your AI coding agent in that project.\n4. Ask it to inspect your Wrangler version, config and package scripts using the wrangler skill.\n5. Confirm the target account, Worker and environment before any command that changes them.\n6. Check whether your local bindings reach real resources before testing writes.\n7. For new projects, use Cloudflare's cf CLI instead. Run cf migrate on an existing one only if you approve it.\n\nYou know it worked when: Your agent reports your Wrangler version, config file, environments and local or remote bindings without changing anything.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the wrangler agent skill from https://github.com/cloudflare/skills/tree/main/skills/wrangler in this project. First, check my OS, package manager and whether the project has a wrangler.jsonc, wrangler.json or wrangler.toml file. If it has a cloudflare.config.ts or no Cloudflare config, stop and tell me, because cf is recommended there. Otherwise, install the skill with: npx skills add cloudflare/skills --skill wrangler. Verify it works by loading the skill and reporting my installed Wrangler version, config file, environments and which bindings are local or remote. Do not deploy, migrate, change remote resources or ask me to paste secrets. Explain each step briefly.\n\nGood to know\n• 3,826 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#cloudflare #cloudflareworkers #wrangler",
+          "tags": "wrangler skill, cloudflare skills, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#cloudflare",
+        "#cloudflareworkers",
+        "#wrangler",
+        "#aiagents",
+        "#webdev"
+      ],
+      "alt_text": "Vertical video with captions about wrangler. Running a Worker locally doesn't always mean you're safe from real data.",
+      "links": {
+        "source": "https://github.com/cloudflare/skills/tree/main/skills/wrangler",
+        "listing": "https://vyblyst.com/saas/cloudflare-skills"
+      },
+      "engagement": {
+        "keyword": "WRANGLER",
+        "pinned_comment": "Comment WRANGLER for the link. Also: do you use Wrangler, yes or no?",
+        "dm_reply": "Thanks! Here's the wrangler skill: https://github.com/cloudflare/skills/tree/main/skills/wrangler\nIt helps your agent handle existing Wrangler projects carefully.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_cloudflare-skills-wrangler-en/video.json"
     },
     "vyblyst-2026-12-31-cocoindex-io-cocoindex-code-ccc-en": {
       "channel": "vyblyst",
@@ -66262,6 +66523,71 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_dpearson2699-swift-ios-skills-en/video.json"
     },
+    "vyblyst-2026-12-31-dsadd4-agentfiguregallery-agent-figure-gallery-en": {
+      "channel": "vyblyst",
+      "title": "agent-figure-gallery skill for AI agents: Teach your coding agent your chart taste",
+      "language": "en",
+      "created": "2026-12-31T14:00:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-dsadd4-agentfiguregallery-agent-figure-gallery-en.mp4",
+      "sha256": "113c94c972f98e4b6402c5f36195a2b4f1fccf3b5ded87296278e5c790f42021",
+      "bytes": 11140627,
+      "duration_s": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Which plot problem annoys you most?\n\nagent-figure-gallery is an agent skill that helps your coding agent find figure references, remember your taste and check rendered plots. It's for developers, researchers and makers who create scientific figures with an AI coding agent.\n\nWhat it does\n• Browse 16k+ figure references and pick favorites\n• It checks for clipped text and overlapping labels\n• Best part: each like or reject updates your style guide\n\nSetup in short\n1. Clone the repo: git clone https://github.com/Dsadd4/AgentFigureGallery\n2. Add the skill: npx skills add Dsadd4/AgentFigureGallery --skill agent-figure-gallery\n3. Set AGENT_FIGURE_GALLERY_ROOT to the folder where you cloned the repo.\n4. Follow the repo's instructions to install the agentfiguregallery command.\n\nComment AGENTFIGUREG and I'll DM you the link and the full steps.\n\nhttps://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery\nMore: vyblyst.com\n\n#DataVisualization #Matplotlib #AIAgents #ClaudeCode #Python"
+        },
+        "youtube": {
+          "title": "agent-figure-gallery skill for AI agents: Teach your coding agent your chart taste",
+          "description": "agent-figure-gallery is an agent skill that helps your coding agent find figure references, remember your taste and check rendered plots. It's for developers, researchers and makers who create scientific figures with an AI coding agent.\n\nGet it: https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery\nOn VybLyst: https://vyblyst.com/saas/agentfiguregallery\n\nWhat it does\n• Browse 16k+ figure references and pick favorites\n• It checks for clipped text and overlapping labels\n• Best part: each like or reject updates your style guide\n\nHow to set it up\n1. Clone the repo: git clone https://github.com/Dsadd4/AgentFigureGallery\n2. Add the skill: npx skills add Dsadd4/AgentFigureGallery --skill agent-figure-gallery\n3. Set AGENT_FIGURE_GALLERY_ROOT to the folder where you cloned the repo.\n4. Follow the repo's instructions to install the agentfiguregallery command.\n5. Find references: agentfiguregallery query --task \"[your task]\"\n6. Pick styles in the browser: agentfiguregallery gallery --plot-type [type] --task \"[your task]\" --serve\n7. After plotting, check the image: agentfiguregallery inspect [your-figure]\n\nYou know it worked when: It worked if a reference query returns figure results for your task without errors.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the agent-figure-gallery skill for me from https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery. Check my OS first, and check that Git, Node and Python are available. Clone https://github.com/Dsadd4/AgentFigureGallery, then run: npx skills add Dsadd4/AgentFigureGallery --skill agent-figure-gallery. Set AGENT_FIGURE_GALLERY_ROOT to the cloned folder. Read the repo's own instructions to install the agentfiguregallery command, and don't guess any commands. Ask before changing my shell settings. Verify it works by running a reference query for a plot task I choose. Explain each step briefly.\n\nGood to know\n• 861 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#DataVisualization #Matplotlib #AIAgents",
+          "tags": "agent figure gallery skill, agentfiguregallery github, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#DataVisualization",
+        "#Matplotlib",
+        "#AIAgents",
+        "#ClaudeCode",
+        "#Python"
+      ],
+      "alt_text": "Vertical video with captions about agent-figure-gallery. It remembers which charts you hate.",
+      "links": {
+        "source": "https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery",
+        "listing": "https://vyblyst.com/saas/agentfiguregallery"
+      },
+      "engagement": {
+        "keyword": "AGENTFIGUREG",
+        "pinned_comment": "Comment AGENTFIGUREG for the link. Also, one word: what ruins your plots most?",
+        "dm_reply": "Thanks! Here's agent-figure-gallery: https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery\nIt helps your coding agent learn your figure taste.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_dsadd4-agentfiguregallery-agent-figure-gallery-en/video.json"
+    },
     "vyblyst-2026-12-31-duyunzhoudyz-dyz-gongwen-skills-gongwen-en": {
       "channel": "vyblyst",
       "title": "gongwen skill for AI agents: Vague writing task? This agent skill picks the route",
@@ -66457,6 +66783,71 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_emily2040-seedance-2-0-en/video.json"
+    },
+    "vyblyst-2026-12-31-expo-skills-eas-hosting-en": {
+      "channel": "vyblyst",
+      "title": "eas-hosting skill for AI agents: Your coding agent can ship Expo websites",
+      "language": "en",
+      "created": "2026-12-31T14:00:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-expo-skills-eas-hosting-en.mp4",
+      "sha256": "1371b268f542561d3b55cfd2289b3475da391bcfe4c11d20d23b5888e48df8ad",
+      "bytes": 12340678,
+      "duration_s": 38.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Deploying web or API first?\n\neas-hosting is an agent skill that teaches AI coding agents to deploy Expo websites and Expo Router API routes to EAS Hosting. It's for Expo developers shipping to the web, not for native builds or store releases.\n\nWhat it does\n• Keep API keys off the client\n• A preview link before production\n• One deploy command ships website and API routes\n\nSetup in short\n1. Check pricing at https://expo.dev/pricing, because EAS Hosting is a paid service with free-tier limits.\n2. In your Expo project, install the skill: npx skills add expo/skills --skill eas-hosting\n3. Log in: npx --yes eas-cli@latest login\n4. If you have API routes, test them locally with: npx expo serve\n\nComment EASHOSTING and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nMore: vyblyst.com\n\n#expo #reactnative #aiagents #claudecode #webdev"
+        },
+        "youtube": {
+          "title": "eas-hosting skill for AI agents: Your coding agent can ship Expo websites",
+          "description": "eas-hosting is an agent skill that teaches AI coding agents to deploy Expo websites and Expo Router API routes to EAS Hosting. It's for Expo developers shipping to the web, not for native builds or store releases.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• Keep API keys off the client\n• A preview link before production\n• One deploy command ships website and API routes\n\nHow to set it up\n1. Check pricing at https://expo.dev/pricing, because EAS Hosting is a paid service with free-tier limits.\n2. In your Expo project, install the skill: npx skills add expo/skills --skill eas-hosting\n3. Log in: npx --yes eas-cli@latest login\n4. If you have API routes, test them locally with: npx expo serve\n5. Add production secrets with npx --yes eas-cli@latest env:create or the Expo dashboard.\n6. Export the web bundle: npx expo export -p web\n7. Deploy a preview: npx --yes eas-cli@latest deploy\n8. When the preview looks right, deploy to production: npx --yes eas-cli@latest deploy --prod\n\nYou know it worked when: The preview URL opens your website, and any API route on it returns the response you expect.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me deploy my Expo website and any Expo Router API routes to EAS Hosting using the eas-hosting agent skill: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\n\nFirst, check my operating system and confirm this is an Expo project. Remind me that EAS Hosting is a paid service with free-tier limits. Install the skill with: npx skills add expo/skills --skill eas-hosting\n\nThen follow the skill to log in, set up server-side secrets without exposing them in client code, export the web bundle and deploy a preview. Ask me before deploying to production. Verify it works by opening the preview URL and testing an API route if I have one. Explain each step briefly, and stop to ask if anything fails.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #aiagents",
+          "tags": "eas hosting skill, expo skills, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#expo",
+        "#reactnative",
+        "#aiagents",
+        "#claudecode",
+        "#webdev"
+      ],
+      "alt_text": "Vertical video with captions about eas-hosting. It's a text file that teaches your AI agent to deploy Expo websites.",
+      "links": {
+        "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting",
+        "listing": "https://vyblyst.com/saas/expo-skills"
+      },
+      "engagement": {
+        "keyword": "EASHOSTING",
+        "pinned_comment": "Comment EASHOSTING for the link. And tell me: web or API first?",
+        "dm_reply": "Thanks! Here's EAS Hosting: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nIt teaches your AI agent to deploy Expo websites and API routes. Hosting costs can apply.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_expo-skills-eas-hosting-en/video.json"
     },
     "vyblyst-2026-12-31-expo-skills-expo-dom-en": {
       "channel": "vyblyst",
@@ -71289,6 +71680,71 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_leonxlnx-taste-skill-en/video.json"
     },
+    "vyblyst-2026-12-31-limin112-min-skill-en": {
+      "channel": "vyblyst",
+      "title": "min-skill for Claude Code: Claude Code skills that can remake your videos",
+      "language": "en",
+      "created": "2026-12-31T14:00:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-limin112-min-skill-en.mp4",
+      "sha256": "08fa30e5ec46d357a75d8f83ddb1d909acfe8935f85a67f9fc9eaf89754967c4",
+      "bytes": 9399817,
+      "duration_s": 35.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Which would you try first: HDR, explainer or remake?\n\nmin-skill is one maker's collection of Claude Code skills and command-line tools, with several skills for video work. It suits developers and creators who want to ask for a task in plain words and pick only what they need.\n\nWhat it does\n• Turn video into HDR so highlights glow on HDR screens\n• One idea becomes a narrated, subtitled explainer\n• Remake a clip: same camera moves, a whole new world\n\nSetup in short\n1. Clone the repo: git clone https://github.com/limin112/min-skill.git /tmp/min-skill\n2. Create the skills folder in your home directory: mkdir -p ~/.claude/skills\n3. Copy one skill: cp -r /tmp/min-skill/skills/explain-video ~/.claude/skills/explain-video\n4. Open that skill's README and check its dependencies and known limits.\n\nComment MINSKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/limin112/min-skill\nMore: vyblyst.com\n\n#ClaudeCode #AItools #GitHub #VideoEditing #AIvideo"
+        },
+        "youtube": {
+          "title": "min-skill for Claude Code: Claude Code skills that can remake your videos",
+          "description": "min-skill is one maker's collection of Claude Code skills and command-line tools, with several skills for video work. It suits developers and creators who want to ask for a task in plain words and pick only what they need.\n\nGet it: https://github.com/limin112/min-skill\nOn VybLyst: https://vyblyst.com/saas/min-skill\n\nWhat it does\n• Turn video into HDR so highlights glow on HDR screens\n• One idea becomes a narrated, subtitled explainer\n• Remake a clip: same camera moves, a whole new world\n\nHow to set it up\n1. Clone the repo: git clone https://github.com/limin112/min-skill.git /tmp/min-skill\n2. Create the skills folder in your home directory: mkdir -p ~/.claude/skills\n3. Copy one skill: cp -r /tmp/min-skill/skills/explain-video ~/.claude/skills/explain-video\n4. Open that skill's README and check its dependencies and known limits.\n5. Restart Claude Code.\n6. Ask in plain words, for example: make me an explainer video about your topic.\n\nYou know it worked when: After restarting Claude Code, a plain request such as an explainer video triggers the skill you copied.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up one skill from min-skill: https://github.com/limin112/min-skill. First check my OS and confirm that git and Claude Code are available. Ask which skill I want, such as explain-video, hdr-video or video-remake. Then clone with: git clone https://github.com/limin112/min-skill.git /tmp/min-skill and copy only that folder from /tmp/min-skill/skills/ into ~/.claude/skills/, adjusting paths for my OS. Read the skill's README and tell me its dependencies, costs and limits before installing anything else. Verify it works by having me restart Claude Code and try a small request. Explain each step briefly.\n\nGood to know\n• 875 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AItools #GitHub",
+          "tags": "min skill, min-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#ClaudeCode",
+        "#AItools",
+        "#GitHub",
+        "#VideoEditing",
+        "#AIvideo"
+      ],
+      "alt_text": "Vertical video with captions about min-skill. No commands to memorize: you just ask Claude Code.",
+      "links": {
+        "source": "https://github.com/limin112/min-skill",
+        "listing": "https://vyblyst.com/saas/min-skill"
+      },
+      "engagement": {
+        "keyword": "MINSKILL",
+        "pinned_comment": "Comment MINSKILL for the link, and tell us: HDR, explainer or remake?",
+        "dm_reply": "Thanks! Here's min-skill: https://github.com/limin112/min-skill\nPick just the skill you need, like video remake or HDR.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_limin112-min-skill-en/video.json"
+    },
     "vyblyst-2026-12-31-liustack-modlens-en": {
       "channel": "vyblyst",
       "title": "modlens skill for Claude Code: Give your text-only model sight",
@@ -71420,6 +71876,71 @@
         "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_mattpocock-skills-en/video.json"
+    },
+    "vyblyst-2026-12-31-mcollina-skills-en": {
+      "channel": "vyblyst",
+      "title": "mcollina skills for AI agents: Node.js best practices for your AI assistant",
+      "language": "en",
+      "created": "2026-12-31T14:00:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-mcollina-skills-en.mp4",
+      "sha256": "54e5d051c1b75c10bb40a3f49709a8d56c19d7fd8bbc2e84b80448e07c49a2b9",
+      "bytes": 10679525,
+      "duration_s": 36.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Which do you use more: JavaScript or TypeScript?\n\nskills is Matteo Collina's collection of skills for modern Node.js development. It is for developers who build with AI assistance.\n\nWhat it does\n• Benchmark skills across AI models\n• An AGENTS.md guide for your repo\n• Help wiping out `any` types\n\nSetup in short\n1. Open https://github.com/mcollina/skills.\n2. Read the Available Skills table in the README.\n3. Pick the skill that matches your task, such as node, fastify or typescript-magician.\n4. Find that skill's files in the repo and read them before using them.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/mcollina/skills\nMore: vyblyst.com\n\n#nodejs #typescript #opensource #aicoding #fastify"
+        },
+        "youtube": {
+          "title": "mcollina skills for AI agents: Node.js best practices for your AI assistant",
+          "description": "skills is Matteo Collina's collection of skills for modern Node.js development. It is for developers who build with AI assistance.\n\nGet it: https://github.com/mcollina/skills\nOn VybLyst: https://vyblyst.com/saas/mcollina-skills\n\nWhat it does\n• Benchmark skills across AI models\n• An AGENTS.md guide for your repo\n• Help wiping out `any` types\n\nHow to set it up\n1. Open https://github.com/mcollina/skills.\n2. Read the Available Skills table in the README.\n3. Pick the skill that matches your task, such as node, fastify or typescript-magician.\n4. Find that skill's files in the repo and read them before using them.\n5. Add the skill to your AI assistant, following your assistant's own instructions for skills.\n6. Give your assistant a small task that matches the skill and review the result.\n\nYou know it worked when: Your assistant can find the chosen skill and uses it on a matching task.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up skills from https://github.com/mcollina/skills for my AI coding assistant. First, check my OS and ask which assistant I use. Read the repository and its README before doing anything. The README summary lists no install command, so do not guess one: confirm the correct method from the repository files and my assistant's official documentation. Ask me which skills I need, such as node, fastify or typescript-magician. Install only those. Verify it works by confirming the assistant can see each skill and by running one small matching task. Explain each step briefly.\n\nGood to know\n• 2,008 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#nodejs #typescript #opensource",
+          "tags": "skills, mcollina skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#nodejs",
+        "#typescript",
+        "#opensource",
+        "#aicoding",
+        "#fastify"
+      ],
+      "alt_text": "Vertical video with captions about skills. It's Node.js best practices, packaged for your AI.",
+      "links": {
+        "source": "https://github.com/mcollina/skills",
+        "listing": "https://vyblyst.com/saas/mcollina-skills"
+      },
+      "engagement": {
+        "keyword": "SKILLS",
+        "pinned_comment": "Comment SKILLS for the link, and tell me: JavaScript or TypeScript?",
+        "dm_reply": "Thanks! Here's the repo: https://github.com/mcollina/skills\nIt packages Node.js best practices for AI-assisted development.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_mcollina-skills-en/video.json"
     },
     "vyblyst-2026-12-31-microsoft-skills-azure-ai-openai-dotnet-en": {
       "channel": "vyblyst",
@@ -74287,6 +74808,72 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_openai-skills-speech-en/video.json"
+    },
+    "vyblyst-2026-12-31-openartifactsai-open-artifacts-en": {
+      "channel": "vyblyst",
+      "title": "Open Artifacts (open source): Edit what your coding agent makes",
+      "language": "en",
+      "created": "2026-12-31T14:00:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-openartifactsai-open-artifacts-en.mp4",
+      "sha256": "2c9777502fec9ec385ce19291022d534c3e629be916d4167446ab7fde4c671e7",
+      "bytes": 13578809,
+      "duration_s": 41.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Slides, designs or docs: which first?\n\nOpen Artifacts lets your coding agent make slides, designs, docs, dashboards and more as plain files you can edit and comment on. It's for developers and makers who already use an agent such as Claude Code, Codex or Cursor.\n\nWhat it does\n• Slides, dashboards, whiteboards, even short animated films\n• Fix titles, move notes, export to PowerPoint\n• Comment on the page. Your agent gets the notes.\n\nSetup in short\n1. Install Node.js 22.18 or newer, plus Git.\n2. For Claude Code, run: claude plugin marketplace add openartifactsai/open-artifacts-claude-code\n3. Then run: claude plugin install open-artifacts@open-artifacts\n4. For another agent app, follow its row in the README's Quick start table.\n\nComment OPENARTIFACT and I'll DM you the link and the full steps.\n\nhttps://github.com/openartifactsai/open-artifacts\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #codex #cursor"
+        },
+        "youtube": {
+          "title": "Open Artifacts (open source): Edit what your coding agent makes",
+          "description": "Open Artifacts lets your coding agent make slides, designs, docs, dashboards and more as plain files you can edit and comment on. It's for developers and makers who already use an agent such as Claude Code, Codex or Cursor.\n\nGet it: https://github.com/openartifactsai/open-artifacts\nWebsite: https://open-artifacts.ai\nOn VybLyst: https://vyblyst.com/saas/open-artifacts\n\nWhat it does\n• Slides, dashboards, whiteboards, even short animated films\n• Fix titles, move notes, export to PowerPoint\n• Comment on the page. Your agent gets the notes.\n\nHow to set it up\n1. Install Node.js 22.18 or newer, plus Git.\n2. For Claude Code, run: claude plugin marketplace add openartifactsai/open-artifacts-claude-code\n3. Then run: claude plugin install open-artifacts@open-artifacts\n4. For another agent app, follow its row in the README's Quick start table.\n5. Start a new agent session and type: /open-artifacts slides a 6-slide pitch\n6. Open the local page, fix a title and leave a comment.\n7. Press \"Send to agent\" to send your comments back.\n\nYou know it worked when: It works when your deck opens in a local page where you can edit a title and send a comment back to your agent.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Open Artifacts from https://github.com/openartifactsai/open-artifacts. My goal is to have my coding agent make a slide deck that I can edit and comment on locally. Check my OS first, then check that Node.js 22.18 or newer and Git are installed. For Claude Code, run `claude plugin marketplace add openartifactsai/open-artifacts-claude-code`, then `claude plugin install open-artifacts@open-artifacts`. If I use another agent app, follow that app's instructions in the README. Verify it works by making a 6-slide pitch with /open-artifacts and confirming the local page opens. Explain each step briefly.\n\nGood to know\n• 2,365 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.42.0 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+          "tags": "open artifacts, open-artifacts github, ai powerpoint, ai agent github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#opensource",
+        "#aiagents",
+        "#claudecode",
+        "#codex",
+        "#cursor"
+      ],
+      "alt_text": "Vertical video with captions about Open Artifacts. You comment on the page, and your coding agent gets the notes.",
+      "links": {
+        "source": "https://github.com/openartifactsai/open-artifacts",
+        "homepage": "https://open-artifacts.ai",
+        "listing": "https://vyblyst.com/saas/open-artifacts"
+      },
+      "engagement": {
+        "keyword": "OPENARTIFACT",
+        "pinned_comment": "Comment OPENARTIFACT for the link. Slides, designs or docs: which first?",
+        "dm_reply": "Thanks! Here's the repo: https://github.com/openartifactsai/open-artifacts\nYou can edit and comment on what your coding agent makes.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_openartifactsai-open-artifacts-en/video.json"
     },
     "vyblyst-2026-12-31-openmontageinc-openmontage-en": {
       "channel": "vyblyst",
@@ -78791,6 +79378,71 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_simon-he95-markstream-vue-markstream-custom-components-en/video.json"
     },
+    "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-install-en": {
+      "channel": "vyblyst",
+      "title": "markstream-install skill for AI agents: Teach your AI which packages to skip",
+      "language": "en",
+      "created": "2026-12-31T14:00:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-install-en.mp4",
+      "sha256": "f8f301a999197c4d38068f5b726a687dbfbaa8d3ade8d8dfcbf2b6421ca80807",
+      "bytes": 13292603,
+      "duration_s": 37.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Has your AI ever broken your CSS while adding a library? Yes or no?\n\nmarkstream-install is an agent skill, a text file of instructions your AI coding agent loads. It is for developers who want to add Markstream to an app or fix a broken Markstream install.\n\nWhat it does\n• The right package for your app, like Vue or React\n• Only the extras your features need\n• Your CSS order is right: resets first, Markstream after\n\nSetup in short\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-install\n2. Ask your AI agent to use markstream-install to add Markstream to your app.\n3. Have it check package.json, app entry files and your CSS setup, then choose the matching framework package.\n4. Tell it which features you need, so it installs only those peer packages.\n\nComment MARKSTREAMIN and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nMore: vyblyst.com\n\n#AIcoding #AgentSkills #VueJS #ReactJS #Markdown"
+        },
+        "youtube": {
+          "title": "markstream-install skill for AI agents: Teach your AI which packages to skip",
+          "description": "markstream-install is an agent skill, a text file of instructions your AI coding agent loads. It is for developers who want to add Markstream to an app or fix a broken Markstream install.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• The right package for your app, like Vue or React\n• Only the extras your features need\n• Your CSS order is right: resets first, Markstream after\n\nHow to set it up\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-install\n2. Ask your AI agent to use markstream-install to add Markstream to your app.\n3. Have it check package.json, app entry files and your CSS setup, then choose the matching framework package.\n4. Tell it which features you need, so it installs only those peer packages.\n5. Check that reset styles load before Markstream styles and the package CSS is imported explicitly.\n6. Let it add a small working render example.\n7. Run your project's build, typecheck or test command.\n\nYou know it worked when: Your build or test passes and the example renders Markdown with the expected styles.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the markstream-install agent skill in my project and use it to add Markstream. Skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nCheck my OS first. Install it with: npx skills add Simon-He95/markstream-vue --skill markstream-install\nThen read the skill and its references/scenarios.md. Detect my framework and CSS stack, choose the matching Markstream package, and ask which features I need before installing any optional peers. Put reset styles before Markstream styles and add the smallest working render example. Keep the safe HTML and Mermaid defaults. Verify it works by running the smallest relevant build, typecheck or test. Explain each step briefly, and report which peers you installed and where the CSS lives.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIcoding #AgentSkills #VueJS",
+          "tags": "markstream install skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#AIcoding",
+        "#AgentSkills",
+        "#VueJS",
+        "#ReactJS",
+        "#Markdown"
+      ],
+      "alt_text": "Vertical video with captions about markstream-install. It's a text file that teaches your AI which packages to skip.",
+      "links": {
+        "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install",
+        "listing": "https://vyblyst.com/saas/markstream-vue"
+      },
+      "engagement": {
+        "keyword": "MARKSTREAMIN",
+        "pinned_comment": "Comment MARKSTREAMIN for the link. Has AI ever broken your CSS: yes or no?",
+        "dm_reply": "Thanks! Here's markstream-install: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nIt helps your AI install only the peers you need. More: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_simon-he95-markstream-vue-markstream-install-en/video.json"
+    },
     "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-migration-en": {
       "channel": "vyblyst",
       "title": "markstream-migration skill for AI agents: Swap your Markdown renderer without guessing",
@@ -78985,6 +79637,71 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_simon-he95-markstream-vue-markstream-react-en/video.json"
+    },
+    "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-svelte-en": {
+      "channel": "vyblyst",
+      "title": "markstream-svelte skill for AI agents: Teach your coding agent streaming Markdown in Svelte 5",
+      "language": "en",
+      "created": "2026-12-31T14:00:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-svelte-en.mp4",
+      "sha256": "e81981738d1f1fa343a1b8b7350120f04727b3c88f0229e0f0af53e901ed2a69",
+      "bytes": 13299132,
+      "duration_s": 38.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Building AI chat in Svelte: yes or no?\n\nmarkstream-svelte is an agent skill, a text file of instructions that helps an AI coding agent add streaming Markdown to an app. It's for developers using Svelte 5 or SvelteKit who are comfortable with a beta package.\n\nWhat it does\n• Your agent adds only the extras you ask for\n• Browser-only workers stay on the client side\n• Live replies stream smoothly. Old history skips pacing\n\nSetup in short\n1. Confirm your app uses Svelte 5. Svelte 4 is unsupported.\n2. Install the skill: npx skills add Simon-He95/markstream-vue --skill markstream-svelte\n3. Ask your coding agent to add the markstream-svelte package and only the optional peers you need.\n4. Import the CSS after your resets, and add KaTeX CSS if you render math.\n\nComment MARKSTREAMSV and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-svelte\nMore: vyblyst.com\n\n#svelte #sveltekit #markdown #aiagents #llm"
+        },
+        "youtube": {
+          "title": "markstream-svelte skill for AI agents: Teach your coding agent streaming Markdown in Svelte 5",
+          "description": "markstream-svelte is an agent skill, a text file of instructions that helps an AI coding agent add streaming Markdown to an app. It's for developers using Svelte 5 or SvelteKit who are comfortable with a beta package.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-svelte\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Your agent adds only the extras you ask for\n• Browser-only workers stay on the client side\n• Live replies stream smoothly. Old history skips pacing\n\nHow to set it up\n1. Confirm your app uses Svelte 5. Svelte 4 is unsupported.\n2. Install the skill: npx skills add Simon-He95/markstream-vue --skill markstream-svelte\n3. Ask your coding agent to add the markstream-svelte package and only the optional peers you need.\n4. Import the CSS after your resets, and add KaTeX CSS if you render math.\n5. For streaming chat, pass content and start with the built-in smooth streaming.\n6. In SvelteKit, keep browser-only workers and heavy peers behind client boundaries.\n7. Verify with svelte-check, a build, or an end-to-end test.\n\nYou know it worked when: svelte-check and the build pass, and a streamed Markdown reply renders correctly in your app.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add streaming Markdown to my app using the markstream-svelte agent skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-svelte\nCheck my OS first, and confirm my app uses Svelte 5. If it uses Svelte 4, stop and tell me to upgrade. The package is beta, so ask me to accept that before continuing. Install the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-svelte\nThen follow it: add the package and only the peers I request, import the CSS after resets, set up smooth streaming, and keep browser-only code on the client. Verify it works by running svelte-check and a build. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#svelte #sveltekit #markdown",
+          "tags": "markstream svelte skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#svelte",
+        "#sveltekit",
+        "#markdown",
+        "#aiagents",
+        "#llm"
+      ],
+      "alt_text": "Vertical video with captions about markstream-svelte. It's a cheat sheet your AI coding agent loads.",
+      "links": {
+        "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-svelte",
+        "listing": "https://vyblyst.com/saas/markstream-vue"
+      },
+      "engagement": {
+        "keyword": "MARKSTREAMSV",
+        "pinned_comment": "Comment MARKSTREAMSV for the link. Building AI chat in Svelte: yes or no?",
+        "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-svelte\nIt guides your coding agent through streaming Markdown in Svelte 5 (beta package).\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_simon-he95-markstream-vue-markstream-svelte-en/video.json"
     },
     "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-vue-en": {
       "channel": "vyblyst",
@@ -79763,6 +80480,71 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_tencent-ai-infra-guard-aig-agent-redteam-en/video.json"
+    },
+    "vyblyst-2026-12-31-tencentedgeone-edgeone-makers-tools-en": {
+      "channel": "vyblyst",
+      "title": "edgeone-makers-tools skill for Claude Code: Let your coding agent deploy your app",
+      "language": "en",
+      "created": "2026-12-31T14:00:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-tencentedgeone-edgeone-makers-tools-en.mp4",
+      "sha256": "033e3741875231455aa03b31ed0d703f77415252537f7bc6909aeed4b85ece99",
+      "bytes": 14184953,
+      "duration_s": 40.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Where do you deploy today? One word.\n\nIt is the official AI agent skill for developing and deploying projects on EdgeOne Makers. It is for developers who use coding agents such as Claude Code, Cursor, Codex or CodeBuddy.\n\nWhat it does\n• Ask it to deploy and get a preview link\n• Build an AI chat agent on EdgeOne\n• Leaving Vercel? Nothing changes until you confirm\n\nSetup in short\n1. Check that Node.js 16 or newer is installed.\n2. Create or sign in to an EdgeOne account (China site or Global site).\n3. In your project, run: npx skills add TencentEdgeOne/edgeone-makers-tools\n4. Confirm the edgeone-makers-tools folder is in your agent's skills directory, for example .claude/skills/ or .cursor/skills/.\n\nComment EDGEONEMAKER and I'll DM you the link and the full steps.\n\nhttps://github.com/TencentEdgeOne/edgeone-makers-tools\nMore: vyblyst.com\n\n#AIAgents #ClaudeCode #Cursor #WebDev #OpenSource"
+        },
+        "youtube": {
+          "title": "edgeone-makers-tools skill for Claude Code: Let your coding agent deploy your app",
+          "description": "It is the official AI agent skill for developing and deploying projects on EdgeOne Makers. It is for developers who use coding agents such as Claude Code, Cursor, Codex or CodeBuddy.\n\nGet it: https://github.com/TencentEdgeOne/edgeone-makers-tools\nOn VybLyst: https://vyblyst.com/saas/edgeone-makers-tools\n\nWhat it does\n• Ask it to deploy and get a preview link\n• Build an AI chat agent on EdgeOne\n• Leaving Vercel? Nothing changes until you confirm\n\nHow to set it up\n1. Check that Node.js 16 or newer is installed.\n2. Create or sign in to an EdgeOne account (China site or Global site).\n3. In your project, run: npx skills add TencentEdgeOne/edgeone-makers-tools\n4. Confirm the edgeone-makers-tools folder is in your agent's skills directory, for example .claude/skills/ or .cursor/skills/.\n5. Open your coding agent in the project.\n6. Ask it: Deploy my project to EdgeOne\n7. For a Vercel project, ask: Migrate this Vercel project to EdgeOne Makers and verify a preview. Review the plan before confirming.\n\nYou know it worked when: The edgeone-makers-tools folder with SKILL.md is in your agent's skills directory, and a test deploy gives you a preview URL.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the EdgeOne Makers agent skill and use it on my current project. Repo: https://github.com/TencentEdgeOne/edgeone-makers-tools. First, check my operating system and confirm Node.js 16 or newer is installed. Then install the skill with: npx skills add TencentEdgeOne/edgeone-makers-tools. Verify it works by finding the edgeone-makers-tools folder and its SKILL.md in your skills directory. Remind me that I need an EdgeOne account (China or Global site). Then read my project, tell me which framework it uses, and propose how to deploy it to EdgeOne Makers. Ask for my confirmation before changing files or deploying. After deploying, give me the preview URL. Explain each step briefly, and stop to tell me if anything fails.\n\nGood to know\n• 1,798 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ClaudeCode #Cursor",
+          "tags": "edgeone makers tools skill, edgeone-makers-tools github, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#AIAgents",
+        "#ClaudeCode",
+        "#Cursor",
+        "#WebDev",
+        "#OpenSource"
+      ],
+      "alt_text": "Vertical video with captions about edgeone-makers-tools. One skill in your list, a whole platform inside.",
+      "links": {
+        "source": "https://github.com/TencentEdgeOne/edgeone-makers-tools",
+        "listing": "https://vyblyst.com/saas/edgeone-makers-tools"
+      },
+      "engagement": {
+        "keyword": "EDGEONEMAKER",
+        "pinned_comment": "Comment EDGEONEMAKER for the link, and tell me in one word: where do you deploy today?",
+        "dm_reply": "Thanks! Here's the repo: https://github.com/TencentEdgeOne/edgeone-makers-tools\nIt teaches your coding agent to build and deploy on EdgeOne Makers.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_tencentedgeone-edgeone-makers-tools-en/video.json"
     },
     "vyblyst-2026-12-31-trailofbits-skills-audit-context-building-en": {
       "channel": "vyblyst",
@@ -80679,6 +81461,72 @@
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_vincentwei1021-video-shotcraft-en/video.json"
     },
+    "vyblyst-2026-12-31-vostride-vostride-en": {
+      "channel": "vyblyst",
+      "title": "vostride (open source): An AI QA engineer with memory",
+      "language": "en",
+      "created": "2026-12-31T14:00:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-vostride-vostride-en.mp4",
+      "sha256": "5fd21d44fd9ee017bc1ef053946c4e3a8cb1d05858b447a1dd17327f90ca1000",
+      "bytes": 15892335,
+      "duration_s": 43.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Do you still test your app by hand? Yes or no?\n\nvostride's agent-qa is an AI QA tool that tests user journeys you describe in plain language on web, Android or iOS. It is for developers and software teams who want test evidence and a memory they can review.\n\nWhat it does\n• Describe a journey in plain words, web or mobile\n• Test fails? See the step and screenshot\n• It remembers lessons as files you can review\n\nSetup in short\n1. Check that you have Node.js 24 or newer.\n2. Open a terminal in your project folder.\n3. Install it: npm install -D agent-qa\n4. Initialise it: npx agent-qa init\n\nComment VOSTRIDE and I'll DM you the link and the full steps.\n\nhttps://github.com/vostride/vostride\nMore: vyblyst.com\n\n#testing #qa #aiagents #webdev #mobiledev"
+        },
+        "youtube": {
+          "title": "vostride (open source): An AI QA engineer with memory",
+          "description": "vostride's agent-qa is an AI QA tool that tests user journeys you describe in plain language on web, Android or iOS. It is for developers and software teams who want test evidence and a memory they can review.\n\nGet it: https://github.com/vostride/vostride\nWebsite: https://vostride.com\nOn VybLyst: https://vyblyst.com/saas/vostride\n\nWhat it does\n• Describe a journey in plain words, web or mobile\n• Test fails? See the step and screenshot\n• It remembers lessons as files you can review\n\nHow to set it up\n1. Check that you have Node.js 24 or newer.\n2. Open a terminal in your project folder.\n3. Install it: npm install -D agent-qa\n4. Initialise it: npx agent-qa init\n5. Follow the quickstart in the docs to connect a model.\n6. Run the demo from the quickstart.\n7. Optional: set it up with your coding agent through MCP and skills.\n\nYou know it worked when: The demo runs: the checkout test passes and the test on the deliberate cart-total bug fails.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up agent-qa from https://github.com/vostride/vostride in my project. It is an AI QA tool that tests user journeys described in plain language on web, Android or iOS. First check my operating system and confirm I have Node.js 24 or newer. Then, in my project folder, run: npm install -D agent-qa, followed by: npx agent-qa init. Next, follow the official quickstart in the repository or docs to connect a model and run the demo. Do not invent commands or flags; read the docs first. Ask me before adding any API key, and never print it. Explain each step briefly. Verify it works by running the demo and showing me the results and evidence. Note that the project is early stage, so tell me about any errors clearly.\n\nGood to know\n• 849 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.3.16 (2026-12-28)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#testing #qa #aiagents",
+          "tags": "vostride, vostride github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#testing",
+        "#qa",
+        "#aiagents",
+        "#webdev",
+        "#mobiledev"
+      ],
+      "alt_text": "Vertical video with captions about vostride. It's an AI QA engineer with memory.",
+      "links": {
+        "source": "https://github.com/vostride/vostride",
+        "homepage": "https://vostride.com",
+        "listing": "https://vyblyst.com/saas/vostride"
+      },
+      "engagement": {
+        "keyword": "VOSTRIDE",
+        "pinned_comment": "Comment VOSTRIDE for the link, and tell me: do you still test by hand, yes or no?",
+        "dm_reply": "Thanks for commenting! Here's vostride: https://github.com/vostride/vostride\nWhy: you describe tests in plain words, and it keeps the evidence.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_vostride-vostride-en/video.json"
+    },
     "vyblyst-2026-12-31-vshulcz-deja-vu-en": {
       "channel": "vyblyst",
       "title": "deja-vu (open source): Your coding agent already saved that fix",
@@ -81399,6 +82247,71 @@
         "youtube": "ready"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_zeropointrepo-youtube-skills-en/video.json"
+    },
+    "vyblyst-2026-12-31-zhuyansen-new-term-radar-new-term-radar-en": {
+      "channel": "vyblyst",
+      "title": "new-term-radar skill for AI agents: Turn fresh AI names into a keyword to-do list",
+      "language": "en",
+      "created": "2026-12-31T14:00:15+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-zhuyansen-new-term-radar-new-term-radar-en.mp4",
+      "sha256": "ae97b652b46056eeb41189ec0cfd135f550f5ae65fb13208568b46de7073614c",
+      "bytes": 14079572,
+      "duration_s": 38.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "instagram": {
+          "text": "Do you track new AI keywords? Yes or no?\n\nnew-term-radar is an agent skill that finds new AI model, product and repo names and sizes the search terms behind them. It's for developers, makers and SEO folks deciding what page or tool to build.\n\nWhat it does\n• AI names from the last 24 hours on X, GitHub\n• Does page one have room for you?\n• A verdict: prioritize, watch, or skip\n\nSetup in short\n1. Install the skill: npx skills add zhuyansen/new-term-radar --skill new-term-radar\n2. Make sure you have uv, or Python 3.10 or newer with pip.\n3. Set up a key: an AISA_API_KEY alone covers everything. The README lists GLASSER_API_KEY as first choice for paid data, with a model endpoint alongside it.\n4. Run every command from one folder, by default ~/new-term-radar, so snapshots carry over.\n\nComment NEWTERMRADAR and I'll DM you the link and the full steps.\n\nhttps://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nMore: vyblyst.com\n\n#AItools #SEO #KeywordResearch #ClaudeCode #AgentSkills"
+        },
+        "youtube": {
+          "title": "new-term-radar skill for AI agents: Turn fresh AI names into a keyword to-do list",
+          "description": "new-term-radar is an agent skill that finds new AI model, product and repo names and sizes the search terms behind them. It's for developers, makers and SEO folks deciding what page or tool to build.\n\nGet it: https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nOn VybLyst: https://vyblyst.com/saas/new-term-radar\n\nWhat it does\n• AI names from the last 24 hours on X, GitHub\n• Does page one have room for you?\n• A verdict: prioritize, watch, or skip\n\nHow to set it up\n1. Install the skill: npx skills add zhuyansen/new-term-radar --skill new-term-radar\n2. Make sure you have uv, or Python 3.10 or newer with pip.\n3. Set up a key: an AISA_API_KEY alone covers everything. The README lists GLASSER_API_KEY as first choice for paid data, with a model endpoint alongside it.\n4. Run every command from one folder, by default ~/new-term-radar, so snapshots carry over.\n5. Ask your agent for today's new AI keywords. Check the quoted cost and say yes only if you accept it.\n6. The full run uses: uvx new-term-radar==0.8.0 daily --out report.md (about 0.80 USD with the example config, without markets).\n7. Expect little from the first daily run, because it mainly builds snapshots. Don't run it twice in a row.\n\nYou know it worked when: After your first approved daily run, report.md and report.json appear in your working folder.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the new-term-radar agent skill from https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar. First check my OS, and whether I have uv or Python 3.10 or newer. Install the skill with: npx skills add zhuyansen/new-term-radar --skill new-term-radar. Then read its SKILL instructions and tell me which API keys I need. Never print my keys. Create the working folder ~/new-term-radar if it is missing. Before any paid command, tell me the estimated cost in USD and the time, and wait for my yes. Verify it works by running the free command uvx new-term-radar==0.8.0 --help. Explain each step briefly.\n\nGood to know\n• 2,313 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AItools #SEO #KeywordResearch",
+          "tags": "new term radar skill, new-term-radar github, claude code seo, claude code seo skill, claude code seo audit, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+        }
+      },
+      "hashtags": [
+        "#AItools",
+        "#SEO",
+        "#KeywordResearch",
+        "#ClaudeCode",
+        "#AgentSkills"
+      ],
+      "alt_text": "Vertical video with captions about new-term-radar. It turns fresh AI names into a keyword to-do list.",
+      "links": {
+        "source": "https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar",
+        "listing": "https://vyblyst.com/saas/new-term-radar"
+      },
+      "engagement": {
+        "keyword": "NEWTERMRADAR",
+        "pinned_comment": "Comment NEWTERMRADAR for the link. Do you track new AI keywords: yes or no?",
+        "dm_reply": "Thanks! Here's new-term-radar: https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nIt turns fresh AI names into keyword decisions (data APIs are paid).\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+      },
+      "post_to": {
+        "instagram": null,
+        "youtube": "@vyblyst"
+      },
+      "collaborators": {
+        "instagram": [],
+        "youtube": [
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "instagram": "ready",
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_zhuyansen-new-term-radar-new-term-radar-en/video.json"
     },
     "workpulse-2026-12-23-workpulse-backup-tall": {
       "channel": "workpulse",
