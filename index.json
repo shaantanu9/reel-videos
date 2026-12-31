@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:19:42+05:30",
+  "updated": "2026-12-31T10:47:15+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -171,6 +171,29 @@
           "daily_cap": 2,
           "times": [
             "12:00",
+            "18:00"
+          ]
+        }
+      }
+    },
+    "relog": {
+      "name": "Relog",
+      "language": "en",
+      "timezone": "Asia/Kolkata",
+      "collaborators": [],
+      "post_to": {
+        "instagram": {
+          "handle": null,
+          "daily_cap": 2,
+          "times": [
+            "10:00",
+            "19:00"
+          ]
+        },
+        "youtube": {
+          "handle": null,
+          "daily_cap": 1,
+          "times": [
             "18:00"
           ]
         }
@@ -6133,7 +6156,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-10_series-ep1-en/video.json"
     },
@@ -6393,7 +6416,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-17_drishan-read-it-aloud-promo-9x16/video.json"
     },
@@ -6547,7 +6570,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-11-27_drishan-preview-iphone/video.json"
     },
@@ -6646,7 +6669,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/drishan/videos/2026-12-14_web-drishan-myind-ai/video.json"
     },
@@ -24778,7 +24801,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_myind-close-your-eyes-en-mimo/video.json"
     },
@@ -24929,7 +24952,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp03-saved-links-gone-en/video.json"
     },
@@ -25183,7 +25206,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-07_myind-stickman-ad-final/video.json"
     },
@@ -26044,7 +26067,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f22-gst-receipts-hi-kokoro/video.json"
     },
@@ -26095,7 +26118,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f23-airport-booking-hi-kokoro/video.json"
     },
@@ -26196,7 +26219,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f26-trip-full-hi-kokoro/video.json"
     },
@@ -26247,7 +26270,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f27-office-deleted-hi-kokoro/video.json"
     },
@@ -26298,7 +26321,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f28-shop-invoice-hi-kokoro/video.json"
     },
@@ -26450,7 +26473,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f35-ai-wants-files-hi-kokoro/video.json"
     },
@@ -26501,7 +26524,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-study-lease-hi-kokoro/video.json"
     },
@@ -29972,6 +29995,2652 @@
         "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-24_myind-mac-views-wide/video.json"
+    },
+    "myind-2026-12-31-q01-search-inside-files": {
+      "channel": "myind",
+      "title": "How do I search inside PDFs and screenshots on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:30:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q01-search-inside-files.mp4",
+      "sha256": "ebc8557c544944df1205855671623ed7af88ec8434510767229f27ecf1fe7e1e",
+      "bytes": 13219540,
+      "duration_s": 53.4,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I search inside PDFs and screenshots on iPhone?",
+          "description": "Search for words inside the file, not its name. Myind reads the text in your PDFs, notes, screenshots and photos on the phone, so you can type what you remember, such as \"rent receipts\".\n\nThis video answers: find pdf on iphone, search pdf on iphone, search text in photos iphone, find saved pdf on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q01-search-inside-files/video.json"
+    },
+    "myind-2026-12-31-q02-where-downloads-go": {
+      "channel": "myind",
+      "title": "Where do downloaded files go on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:30:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q02-where-downloads-go.mp4",
+      "sha256": "e1304691dd056a96fcf08718574227129878a47c7650214ab22f03d24b831918",
+      "bytes": 12775532,
+      "duration_s": 51.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Where do downloaded files go on iPhone?",
+          "description": "Most downloads land in the Downloads folder inside the Files app, on your iPhone or in iCloud Drive. Pictures you save usually go to Photos instead. Myind can then search inside the files you add to it.\n\nThis video answers: where do downloads go on iPhone, find downloaded file iphone, where are downloads on iphone, iphone downloads folder.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q02-where-downloads-go/video.json"
+    },
+    "myind-2026-12-31-q03-find-saved-pdf": {
+      "channel": "myind",
+      "title": "How do I find a saved PDF on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:30:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q03-find-saved-pdf.mp4",
+      "sha256": "57f68b6436307df0179f40660c89b4b34782069cc3cdb0a8227f7d7dfac074a4",
+      "bytes": 12634254,
+      "duration_s": 51.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a saved PDF on iPhone?",
+          "description": "Open the Files app and check Recents, or type in its search bar. If you saved the PDF into an app such as Books, look inside that app. Myind can search the words inside PDFs you add.\n\nThis video answers: where to find saved pdf on iphone, find saved pdf on iphone, where do saved pdfs go iphone, search pdf on iphone, where are pdfs saved on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q03-find-saved-pdf/video.json"
+    },
+    "myind-2026-12-31-q04-search-text-in-photos": {
+      "channel": "myind",
+      "title": "How do I search text in photos on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:30:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q04-search-text-in-photos.mp4",
+      "sha256": "4a2b9f7a7bf6d3d44348fb6c300aec0766c4d523942b4f5628d99549143e5509",
+      "bytes": 12834658,
+      "duration_s": 51.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I search text in photos on iPhone?",
+          "description": "In the Photos app, use search and type a word you can see in the picture. To copy it, touch and hold the text. Myind also reads words in photos and screenshots you add, typos forgiven.\n\nThis video answers: search text in photos iphone, find text in photos, search photos by words, copy text from photo iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q04-search-text-in-photos/video.json"
+    },
+    "myind-2026-12-31-q05-storage-full-first": {
+      "channel": "myind",
+      "title": "My iPhone storage is full. What do I delete first?",
+      "language": "en",
+      "created": "2026-12-31T10:31:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q05-storage-full-first.mp4",
+      "sha256": "b4cb5e75608ba32b04cf9e5ecef0d5e68b75399d2f673a8aa7f1ce9d37ecc4d7",
+      "bytes": 13279960,
+      "duration_s": 53.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "My iPhone storage is full. What do I delete first?",
+          "description": "Open Settings, General, iPhone Storage and start with the biggest items, usually videos, photos and apps you don't use. Then empty Recently Deleted. Myind shows big files, duplicates and blurry shots.\n\nThis video answers: iphone storage full, what to delete on iphone, free up space iphone, iphone storage almost full.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q05-storage-full-first/video.json"
+    },
+    "myind-2026-12-31-q06-full-despite-icloud": {
+      "channel": "myind",
+      "title": "Why is my iPhone storage full when I have iCloud?",
+      "language": "en",
+      "created": "2026-12-31T10:31:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q06-full-despite-icloud.mp4",
+      "sha256": "b3ea6a2f25ef6c504337016fe97b6b94245db408c645a8cec11e2057463be5a8",
+      "bytes": 13485815,
+      "duration_s": 54.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why is my iPhone storage full when I have iCloud?",
+          "description": "iCloud space and iPhone space are two different things. iCloud syncs your files, it doesn't automatically clear the phone. Turn on Optimize iPhone Storage for Photos and check what else is large.\n\nThis video answers: storage full but I have iCloud, iphone storage full but i have icloud, icloud storage vs iphone storage, optimize iphone storage, why is my phone full.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q06-full-despite-icloud/video.json"
+    },
+    "myind-2026-12-31-q07-full-after-deleting": {
+      "channel": "myind",
+      "title": "Why is iPhone storage full after I deleted everything?",
+      "language": "en",
+      "created": "2026-12-31T10:31:05+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q07-full-after-deleting.mp4",
+      "sha256": "9131e0f10364855f85065cb938ff5c39fde97d0b75dc72076a2bfb0146819e4d",
+      "bytes": 12490232,
+      "duration_s": 50.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why is iPhone storage full after I deleted everything?",
+          "description": "Deleted photos and files wait in Recently Deleted for up to 30 days and still take space. Empty those folders, give the phone time to recount, restart it, and check apps and messages in iPhone Storage.\n\nThis video answers: my iphone storage is full but i deleted everything, storage full after deleting photos, recently deleted iphone, iphone storage not updating.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q07-full-after-deleting/video.json"
+    },
+    "myind-2026-12-31-q08-what-is-system-data": {
+      "channel": "myind",
+      "title": "What is system data on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q08-what-is-system-data.mp4",
+      "sha256": "2f6946d9cea2ad90673c6300a64d7e32de2bc43c810b1a7360af218cad7594a1",
+      "bytes": 13476681,
+      "duration_s": 54.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is system data on iPhone?",
+          "description": "System Data is caches, logs, voices and other files the phone manages for itself. It grows and shrinks. A restart, an update and clearing Safari data may help. Myind cannot clear it, but can show your own big files.\n\nThis video answers: what is system data on iPhone, system data iphone, how to clear system data iphone, system data taking up storage, iphone other storage.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q08-what-is-system-data/video.json"
+    },
+    "myind-2026-12-31-q09-delete-duplicate-photos": {
+      "channel": "myind",
+      "title": "How do I delete duplicate photos on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:09+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q09-delete-duplicate-photos.mp4",
+      "sha256": "923441e1650f838fb997ec016721210061e4568ee73831d6542e247c504909a6",
+      "bytes": 12775059,
+      "duration_s": 51.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I delete duplicate photos on iPhone?",
+          "description": "In Photos, open Collections, then Utilities, then Duplicates, and tap Merge. The extra copies go to Recently Deleted. Myind also finds duplicate files among what you add to it.\n\nThis video answers: delete duplicate photos on iPhone, delete duplicate photos iphone, remove duplicate pictures, merge duplicates iphone photos.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q09-delete-duplicate-photos/video.json"
+    },
+    "myind-2026-12-31-q10-delete-blurry-photos": {
+      "channel": "myind",
+      "title": "How do I delete blurry photos on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:11+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q10-delete-blurry-photos.mp4",
+      "sha256": "8fc34033c8a1e07508d82f5efaee092a60584d9c0d2fa6ae762fba4615434a41",
+      "bytes": 12811793,
+      "duration_s": 51.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I delete blurry photos on iPhone?",
+          "description": "iPhone's Photos app has no one-tap blurry filter, so select them by hand, a trip at a time. Myind finds blurry photos in the library you let it read, and you decide what goes.\n\nThis video answers: how to delete all blurry photos on iphone, delete blurry photos iphone, clean up photo library, find blurry photos iphone, clean up photo library iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q10-delete-blurry-photos/video.json"
+    },
+    "myind-2026-12-31-q11-too-many-screenshots": {
+      "channel": "myind",
+      "title": "How do I clean up too many screenshots?",
+      "language": "en",
+      "created": "2026-12-31T10:31:12+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q11-too-many-screenshots.mp4",
+      "sha256": "9657bc8f2b95d9656dedf1a0c5bfb81cc4797659ab25837e53fee2fe36679a84",
+      "bytes": 13342972,
+      "duration_s": 53.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I clean up too many screenshots?",
+          "description": "Open the Screenshots group in Photos, keep the few you need, then select and delete the rest. Myind can read the words in screenshots you add, so the ones you keep stay findable.\n\nThis video answers: too many screenshots, delete all screenshots iphone, organize screenshots, clean up screenshots.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q11-too-many-screenshots/video.json"
+    },
+    "myind-2026-12-31-q12-why-so-many-screenshots": {
+      "channel": "myind",
+      "title": "Why do I take so many screenshots?",
+      "language": "en",
+      "created": "2026-12-31T10:31:13+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q12-why-so-many-screenshots.mp4",
+      "sha256": "f902a433ef7945d427044ec51124a2f07d82447ec3aa55e2ff9f09790878302f",
+      "bytes": 12443353,
+      "duration_s": 50.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Why do I take so many screenshots?",
+          "description": "Usually because a screenshot feels faster than saving properly, so it becomes your to-remember box. The trouble is finding things later. Keep fewer, give them a home, and let Myind search their words.\n\nThis video answers: why do I take so many screenshots, too many screenshots, how to find old screenshots on iphone, taking too many screenshots.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q12-why-so-many-screenshots/video.json"
+    },
+    "myind-2026-12-31-q13-how-to-scan": {
+      "channel": "myind",
+      "title": "How do I scan documents on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:14+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q13-how-to-scan.mp4",
+      "sha256": "2c2f670071542c4e47cfa7f2b21d32a1d9227f665ca36965a90ae898d8aa6f3b",
+      "bytes": 12501983,
+      "duration_s": 50.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I scan documents on iPhone?",
+          "description": "Open Notes, start a note, tap the attachment button and choose Scan Documents. The Files app can scan too, from its menu button. Lay the page flat in good light. Myind also scans to searchable PDF.\n\nThis video answers: how to scan documents on iPhone, how to scan documents iphone, iphone document scanner, scan paper with phone, scan in notes app.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q13-how-to-scan/video.json"
+    },
+    "myind-2026-12-31-q14-scan-save-as-pdf": {
+      "channel": "myind",
+      "title": "How do I scan a document and save it as a PDF?",
+      "language": "en",
+      "created": "2026-12-31T10:31:16+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q14-scan-save-as-pdf.mp4",
+      "sha256": "482fbb20c45a2e5394654c58b0d4a457ab07adb04b45fd72b8f267a3f81a5a4a",
+      "bytes": 13456545,
+      "duration_s": 54.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I scan a document and save it as a PDF?",
+          "description": "In the Files app, open the folder you want, tap the menu button and choose Scan Documents. Take the pages and save, and it is stored as a PDF there. Myind can scan to a searchable PDF as well.\n\nThis video answers: scan a document and save as PDF, how to scan documents on iphone and save as pdf, scan to pdf iphone, save scan as pdf.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q14-scan-save-as-pdf/video.json"
+    },
+    "myind-2026-12-31-q15-searchable-scanned-pdf": {
+      "channel": "myind",
+      "title": "How do I make a scanned PDF searchable?",
+      "language": "en",
+      "created": "2026-12-31T10:31:17+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q15-searchable-scanned-pdf.mp4",
+      "sha256": "e0a318a8442eda6b35326ed0bc97700a631b2f76ea6ead33d1742eed4b38a018",
+      "bytes": 13102808,
+      "duration_s": 52.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I make a scanned PDF searchable?",
+          "description": "A scan is only a picture until text recognition reads it. Scan it again with a tool that recognises text, such as Myind's scan to searchable PDF, or select text using Live Text where your iPhone offers it.\n\nThis video answers: make a scanned PDF searchable, make scanned pdf searchable, ocr pdf on iphone, search text in scanned pdf, scanned pdf not searchable.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q15-searchable-scanned-pdf/video.json"
+    },
+    "myind-2026-12-31-q16-organize-files": {
+      "channel": "myind",
+      "title": "How do I organize files on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:18+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q16-organize-files.mp4",
+      "sha256": "48616a01f6025a1e3ca9a2339b110e7f2d93238713e0136b795ce5bba705d152",
+      "bytes": 14201537,
+      "duration_s": 56.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I organize files on iPhone?",
+          "description": "In the Files app, make a few broad folders such as Home, Money, Work and IDs, then move things in. Don't build fifty. Myind lets you find files by the words inside when filing fails.\n\nThis video answers: how to organize files on iPhone, organize files on iphone, files app folders, best way to organize iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q16-organize-files/video.json"
+    },
+    "myind-2026-12-31-q17-best-way-to-name-files": {
+      "channel": "myind",
+      "title": "What is the best way to name files?",
+      "language": "en",
+      "created": "2026-12-31T10:31:19+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q17-best-way-to-name-files.mp4",
+      "sha256": "fc8ebb01e4326a2273cd366b86d57ca79bbe0e091bcaef779fdfeb90dd82fe12",
+      "bytes": 14610069,
+      "duration_s": 59.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "What is the best way to name files?",
+          "description": "Put the date first as year, month, day, then what it is, then who it is for. Keep the same order every time. If old files are badly named, Myind can find them by the words inside.\n\nThis video answers: best way to name files, file naming convention, how to name documents, best way to organize files on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q17-best-way-to-name-files/video.json"
+    },
+    "myind-2026-12-31-q18-find-large-files": {
+      "channel": "myind",
+      "title": "How do I find large files on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:20+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q18-find-large-files.mp4",
+      "sha256": "b0bbaff1597a803b603daa488176453d746dda98f9882ca2f1c5edd9300b6fa9",
+      "bytes": 13231465,
+      "duration_s": 53.43,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find large files on iPhone?",
+          "description": "In the Files app, open a folder, tap the menu button and sort by size. Settings, General, iPhone Storage shows big apps. Myind can list big files among those you add to it.\n\nThis video answers: find large files on iPhone, sort files by size iphone, find pdf files on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q18-find-large-files/video.json"
+    },
+    "myind-2026-12-31-q19-videos-taking-space": {
+      "channel": "myind",
+      "title": "Which videos take the most space on my phone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:21+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q19-videos-taking-space.mp4",
+      "sha256": "4182410d0905a5bb7daa9fd348e506ed841c98e0f9b78f4e354b3636a474ccae",
+      "bytes": 12481379,
+      "duration_s": 49.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Which videos take the most space on my phone?",
+          "description": "Long videos and high quality ones, like 4K, are usually the heaviest. Open a video's info in Photos to see its size. Myind lists the biggest videos among those you add to it.\n\nThis video answers: how to see which videos take up the most space, large videos on iphone, check video size iphone, how to see which photos and videos take up the most space on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q19-videos-taking-space/video.json"
+    },
+    "myind-2026-12-31-q20-backup-without-icloud": {
+      "channel": "myind",
+      "title": "How do I back up an iPhone without iCloud?",
+      "language": "en",
+      "created": "2026-12-31T10:31:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q20-backup-without-icloud.mp4",
+      "sha256": "6e92ec5cee6710ef7fc97c3d798460d66661ba4ddc3a4382a8976e22a8cf34e4",
+      "bytes": 12724658,
+      "duration_s": 51.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I back up an iPhone without iCloud?",
+          "description": "Connect the iPhone to a Mac with a cable, select it in Finder and choose Back Up Now. On Windows, use Apple's own app. Myind can back up your files to your own GitHub, but that is not a whole phone backup.\n\nThis video answers: back up iPhone without iCloud, back up iphone without icloud storage, backup iphone to mac, iphone backup to computer, backup iphone no icloud.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q20-backup-without-icloud/video.json"
+    },
+    "myind-2026-12-31-q21-backup-photos-without-icloud": {
+      "channel": "myind",
+      "title": "How do I back up photos without iCloud?",
+      "language": "en",
+      "created": "2026-12-31T10:31:22+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q21-backup-photos-without-icloud.mp4",
+      "sha256": "76e01a549493f5524d88a7ff60f38be5e345e65ba6249ecc91761d55bb98558d",
+      "bytes": 13072988,
+      "duration_s": 52.7,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I back up photos without iCloud?",
+          "description": "Plug the iPhone into a computer and import the photos, using Photos or Image Capture on a Mac. Keep two copies. Myind can also back up photos you choose to your own GitHub, within GitHub's limits.\n\nThis video answers: back up photos without iCloud, copy iphone photos to computer, save photos to mac.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q21-backup-photos-without-icloud/video.json"
+    },
+    "myind-2026-12-31-q22-delete-after-backup": {
+      "channel": "myind",
+      "title": "Is it safe to delete photos after a backup?",
+      "language": "en",
+      "created": "2026-12-31T10:31:23+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q22-delete-after-backup.mp4",
+      "sha256": "abeaba3518165384e90e3a4b580cf488ea03a82df5c82bd457f634aa79733f19",
+      "bytes": 12746709,
+      "duration_s": 51.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is it safe to delete photos after a backup?",
+          "description": "Only after you have opened the copies and checked them, and ideally kept two. A synced library is not a backup, because deleting on the phone deletes there too. Myind's Free up removes only files it confirms are in your backup.\n\nThis video answers: is it safe to delete photos from iphone after backup, delete photos from iphone after backup, keep photos safe, can i delete photos from iphone after backup.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q22-delete-after-backup/video.json"
+    },
+    "myind-2026-12-31-q23-get-deleted-file-back": {
+      "channel": "myind",
+      "title": "How do I get back a file I deleted?",
+      "language": "en",
+      "created": "2026-12-31T10:31:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q23-get-deleted-file-back.mp4",
+      "sha256": "b5f8d41ab2a6360ee8b55b07377351902b900ada4a9824422c9ea6b6625f990e",
+      "bytes": 12815238,
+      "duration_s": 51.53,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I get back a file I deleted?",
+          "description": "Look in Recently Deleted first, in the Files app for files and in Photos for pictures. Items stay about 30 days. After that, try a backup or an old email. Myind can only restore what it backed up.\n\nThis video answers: how to get back a deleted file on iPhone, recover deleted file iphone, recently deleted files app, restore deleted photos iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q23-get-deleted-file-back/video.json"
+    },
+    "myind-2026-12-31-q24-never-miss-a-bill": {
+      "channel": "myind",
+      "title": "How do I never miss a bill payment?",
+      "language": "en",
+      "created": "2026-12-31T10:31:24+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q24-never-miss-a-bill.mp4",
+      "sha256": "22b2b3493c35edf0373a41de9dd66a349831d04906e68809d0c2b959b881cd4e",
+      "bytes": 11023802,
+      "duration_s": 44.47,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I never miss a bill payment?",
+          "description": "Set up automatic payment where you trust it, and put a reminder a few days before each due date. Keep bills in one place. Myind reads due dates from your bills and reminds you. It does not pay anything.\n\nThis video answers: never miss a bill payment, bill reminder, forgot to pay electricity bill, due date reminder.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q24-never-miss-a-bill/video.json"
+    },
+    "myind-2026-12-31-q25-free-bill-reminder": {
+      "channel": "myind",
+      "title": "Is there a free bill reminder app for iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:25+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q25-free-bill-reminder.mp4",
+      "sha256": "e1b5efe547987f6bb2bc60540bb9deb9c62777047d9cf17b052a8af697c76e63",
+      "bytes": 12084987,
+      "duration_s": 48.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is there a free bill reminder app for iPhone?",
+          "description": "Yes. Myind is free, with no account and no ads, and reads due dates from your bills. The built-in Reminders app also works if you type the dates yourself. Neither one pays the bill for you.\n\nThis video answers: free bill reminder app for iPhone, bill reminder app free, bill due date app, remind me to pay bills.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q25-free-bill-reminder/video.json"
+    },
+    "myind-2026-12-31-q26-track-warranty": {
+      "channel": "myind",
+      "title": "How do I track a warranty?",
+      "language": "en",
+      "created": "2026-12-31T10:31:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q26-track-warranty.mp4",
+      "sha256": "f194b734ffc1d87a4052853e2f1e71f6bf5df7ace23e03afc2fe943afba6ae3b",
+      "bytes": 13109715,
+      "duration_s": 52.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I track a warranty?",
+          "description": "Photograph the bill and warranty card the day you buy, note the end date, and set a reminder a month before. Keep the original too. Myind can track warranties from the papers you add.\n\nThis video answers: warranty reminder app, when does my warranty expire, track warranty app, warranty card save app.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q26-track-warranty/video.json"
+    },
+    "myind-2026-12-31-q27-where-to-keep-receipts": {
+      "channel": "myind",
+      "title": "Where should I keep receipts?",
+      "language": "en",
+      "created": "2026-12-31T10:31:26+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q27-where-to-keep-receipts.mp4",
+      "sha256": "cc2ed0c90e011168fc955c4a41e38d559bcefd2e6d63b50cadf0578b3a278ef9",
+      "bytes": 13825401,
+      "duration_s": 55.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Where should I keep receipts?",
+          "description": "Keep the originals you might need in one envelope or box, and scan each one the day you get it, because thermal paper fades. Myind can scan to searchable PDF and find receipts by their words.\n\nThis video answers: where to keep receipts, organize receipts, receipt storage ideas, scan receipts on phone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q27-where-to-keep-receipts/video.json"
+    },
+    "myind-2026-12-31-q28-find-old-receipt": {
+      "channel": "myind",
+      "title": "How do I find an old receipt?",
+      "language": "en",
+      "created": "2026-12-31T10:31:27+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q28-find-old-receipt.mp4",
+      "sha256": "8efc60e35418033b3b8342dc20fe1b827847ba915cad7f51183117a1c308a6da",
+      "bytes": 12549419,
+      "duration_s": 50.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find an old receipt?",
+          "description": "Search for words you remember, like the shop or the item, in your photos, email and files. A bank statement can give you the date. Myind searches inside the receipts you have added to it.\n\nThis video answers: how to find old receipt, how to find a lost receipt, how to find old receipts online.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q28-find-old-receipt/video.json"
+    },
+    "myind-2026-12-31-q29-keep-id-handy": {
+      "channel": "myind",
+      "title": "How do I keep my ID documents handy on my phone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:28+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q29-keep-id-handy.mp4",
+      "sha256": "46e16d1721c6006db88c3009fe33811ed3facdb1af16f626b69d68f62e48ef5d",
+      "bytes": 13395081,
+      "duration_s": 53.67,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I keep my ID documents handy on my phone?",
+          "description": "Scan both sides, keep them in one clearly named folder behind your phone passcode, and use your government's official digital wallet where one is accepted. A scan is not the original, so carry that when it's required.\n\nThis video answers: save id card on iphone, scan id card pdf, save documents on my phone, how to scan id card.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q29-keep-id-handy/video.json"
+    },
+    "myind-2026-12-31-q30-keep-files-private": {
+      "channel": "myind",
+      "title": "How do I keep private files private on iPhone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q30-keep-files-private.mp4",
+      "sha256": "23a32a1b49b495c1ab15ad71572c96188902717dc9a9e14a5c212dd47739d3fd",
+      "bytes": 11888710,
+      "duration_s": 48.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I keep private files private on iPhone?",
+          "description": "Use a strong passcode, keep sensitive photos in the Hidden album, lock private notes, and require Face ID for apps that hold them. Myind needs no account, collects nothing, and has a private vault behind Face ID.\n\nThis video answers: lock photos on iphone, lock app with face id, lock photos app with face id.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q30-keep-files-private/video.json"
+    },
+    "myind-2026-12-31-q31-upload-to-ai-app": {
+      "channel": "myind",
+      "title": "Is it safe to upload documents to an AI app?",
+      "language": "en",
+      "created": "2026-12-31T10:31:29+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q31-upload-to-ai-app.mp4",
+      "sha256": "1d5612901589cbc221fa2db4f2f13951f3e83aa8ecbf18a966eb4f5d09afbf7a",
+      "bytes": 11677942,
+      "duration_s": 47.13,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Is it safe to upload documents to an AI app?",
+          "description": "It depends on where the file goes. Check whether it is sent to a server, stored, used for training, and whether you can delete it. Myind reads your files on your phone and needs no account.\n\nThis video answers: is it safe to upload documents to chatgpt, is it safe to upload sensitive documents to chatgpt, is it safe to upload private documents to chatgpt.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q31-upload-to-ai-app/video.json"
+    },
+    "myind-2026-12-31-q32-ai-search-without-cloud": {
+      "channel": "myind",
+      "title": "Can AI search my files without the cloud?",
+      "language": "en",
+      "created": "2026-12-31T10:31:30+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q32-ai-search-without-cloud.mp4",
+      "sha256": "efdc8d50e2125223e0564acac19c2f2576cc692b28ebe1ec82469162962dc043",
+      "bytes": 13473550,
+      "duration_s": 54.63,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "Can AI search my files without the cloud?",
+          "description": "Yes, some apps search on the device itself. Test one by switching on Airplane Mode and searching. Myind reads and searches your added files on your iPhone or Mac, with no account.\n\nThis video answers: ai search files, ai local file search, ai search local files.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q32-ai-search-without-cloud/video.json"
+    },
+    "myind-2026-12-31-q33-quiz-from-pdf": {
+      "channel": "myind",
+      "title": "How do I make a quiz from a PDF?",
+      "language": "en",
+      "created": "2026-12-31T10:31:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q33-quiz-from-pdf.mp4",
+      "sha256": "bfd9e0ee80229b7ae71d300aca544518e9a52222f38dbb6aed377b0634f95780",
+      "bytes": 13960714,
+      "duration_s": 56.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I make a quiz from a PDF?",
+          "description": "Turn each heading into a question and answer it without looking. To save the typing, Myind can make a quiz from files you add. Check its questions against the pages.\n\nThis video answers: how to make quiz from pdf, make quiz from pdf, pdf to quiz app, make test from pdf, create study quiz from notes, how to make a quiz from a PDF.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q33-quiz-from-pdf/video.json"
+    },
+    "myind-2026-12-31-q34-flashcards-from-notes": {
+      "channel": "myind",
+      "title": "How do I make flashcards from my notes?",
+      "language": "en",
+      "created": "2026-12-31T10:31:31+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q34-flashcards-from-notes.mp4",
+      "sha256": "408972b5b0ec1ab16af65c62e4706087a555efd8dd4879f939bcdb031ebe4735",
+      "bytes": 11712117,
+      "duration_s": 47.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I make flashcards from my notes?",
+          "description": "Put one question on the front and one short answer on the back, in your own words, and test yourself on several days. Myind can make flashcards from files you add.\n\nThis video answers: how to make flashcards from notes, make flashcards from notes, notes to flashcards app, flashcards from pdf.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q34-flashcards-from-notes/video.json"
+    },
+    "myind-2026-12-31-q35-study-long-pdf": {
+      "channel": "myind",
+      "title": "How do I study from a long PDF?",
+      "language": "en",
+      "created": "2026-12-31T10:31:32+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q35-study-long-pdf.mp4",
+      "sha256": "8a7eec412c8b6844935e4f460fa353d056d4d68afd6ac7ab70da6a39d30b5278",
+      "bytes": 13090512,
+      "duration_s": 52.83,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I study from a long PDF?",
+          "description": "Don't start at page one and crawl. Skim the contents and headings, pick the parts you need, search inside for key words, then close it and recall. Myind can search inside and make quizzes.\n\nThis video answers: how to study long pdf, how to study pdf, how to study from pdf notes.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q35-study-long-pdf/video.json"
+    },
+    "myind-2026-12-31-q36-forgot-file-name": {
+      "channel": "myind",
+      "title": "How do I find a file when I forgot its name?",
+      "language": "en",
+      "created": "2026-12-31T10:31:33+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q36-forgot-file-name.mp4",
+      "sha256": "8683d8af7d03d786ea5ada782609ba3082196b6b68768b0bb70e154f1f495406",
+      "bytes": 11669102,
+      "duration_s": 47.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a file when I forgot its name?",
+          "description": "Search for a word you know is inside it, or sort by date in the Files app's Recents. Myind reads the words inside added files, so a remembered phrase or a small typo is enough.\n\nThis video answers: how to find a file you forgot the name of, search file by content, find file by content.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q36-forgot-file-name/video.json"
+    },
+    "myind-2026-12-31-q37-find-whiteboard-photo": {
+      "channel": "myind",
+      "title": "How do I find a photo of a whiteboard?",
+      "language": "en",
+      "created": "2026-12-31T10:31:34+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q37-find-whiteboard-photo.mp4",
+      "sha256": "bc8edd13236bfc1948d788c405c6d942310ef1fc0207140968d51ec33a366dc5",
+      "bytes": 12441153,
+      "duration_s": 50.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a photo of a whiteboard?",
+          "description": "In Photos, search a word written on the board, or scroll to the date of the meeting. Neat writing is easier to read than scrawl. Myind also reads words in photos you add.\n\nThis video answers: find text in photos, search text in photos, find text in photos iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q37-find-whiteboard-photo/video.json"
+    },
+    "myind-2026-12-31-q38-find-wifi-password-photo": {
+      "channel": "myind",
+      "title": "How do I find a Wi-Fi password I took a photo of?",
+      "language": "en",
+      "created": "2026-12-31T10:31:35+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q38-find-wifi-password-photo.mp4",
+      "sha256": "68f81bc7ce608a81cb6c62fed14b7c084179eacbb0a03d492c14bf9d786ad1b0",
+      "bytes": 12435607,
+      "duration_s": 50.07,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a Wi-Fi password I took a photo of?",
+          "description": "Search Photos for words like password or Wi-Fi, then touch and hold the text to copy it. If your iPhone already joined that network, the Passwords app may show it. Myind reads photos you add.\n\nThis video answers: wifi password on iphone, search text in photos, saved wifi password iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q38-find-wifi-password-photo/video.json"
+    },
+    "myind-2026-12-31-q39-find-old-link": {
+      "channel": "myind",
+      "title": "How do I find a link I saved months ago?",
+      "language": "en",
+      "created": "2026-12-31T10:31:36+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q39-find-old-link.mp4",
+      "sha256": "b5ac60e1c6669e33b55915b516dfef7e58772f441129e286e8cc8828f46240c6",
+      "bytes": 14242624,
+      "duration_s": 57.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a link I saved months ago?",
+          "description": "Search where you usually drop links. Safari has bookmark and history search, and Messages can search for web links. Myind keeps saved links and sums up the web pages, so you can search them.\n\nThis video answers: search links in messages, saved links iphone, find saved links on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q39-find-old-link/video.json"
+    },
+    "myind-2026-12-31-q40-save-links-to-find": {
+      "channel": "myind",
+      "title": "How do I save links so I can find them again?",
+      "language": "en",
+      "created": "2026-12-31T10:31:37+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q40-save-links-to-find.mp4",
+      "sha256": "2966ce681c226938bac93f2b0a06283fd5e9be0ae7209fc825a3ace335a1cf01",
+      "bytes": 13847338,
+      "duration_s": 55.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I save links so I can find them again?",
+          "description": "Save each link in one place and add a few words about why you wanted it. Delete what you no longer need. Myind keeps your links and sums up web pages, so you can search in plain words.\n\nThis video answers: how to save links, bookmark manager iphone, how to save links on iphone, find saved links on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q40-save-links-to-find/video.json"
+    },
+    "myind-2026-12-31-q41-clean-downloads-mac": {
+      "channel": "myind",
+      "title": "How do I clean the Downloads folder on a Mac?",
+      "language": "en",
+      "created": "2026-12-31T10:31:38+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q41-clean-downloads-mac.mp4",
+      "sha256": "e7154a1333dd69cd5ae31d31e83e9cf88307206119d6dd6aabe1a9bc3ee3f5ac",
+      "bytes": 14122509,
+      "duration_s": 56.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I clean the Downloads folder on a Mac?",
+          "description": "Open Downloads in Finder, switch to list view and sort by size or date added. Delete old installers and repeats, then empty the Trash. Myind, on Apple silicon Macs, can search what's inside files you add.\n\nThis video answers: how to clean up downloads folder on mac, clean downloads folder mac, how to delete old downloads on mac, how to organize downloads on mac, how to clean Downloads folder on Mac.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q41-clean-downloads-mac/video.json"
+    },
+    "myind-2026-12-31-q43-search-all-mac-files": {
+      "channel": "myind",
+      "title": "How do I search all my files on a Mac?",
+      "language": "en",
+      "created": "2026-12-31T10:31:40+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q43-search-all-mac-files.mp4",
+      "sha256": "cccac650d184cb65e854b9af57992f9060929dd971a49023c44160ec6648650c",
+      "bytes": 12104909,
+      "duration_s": 48.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I search all my files on a Mac?",
+          "description": "Press Command and Space to open Spotlight, or use the search box in a Finder window and choose to search the whole Mac. Myind, on Apple silicon Macs, searches inside the files you add.\n\nThis video answers: how to search all files on a Mac, search all files on mac, spotlight search mac, find file on macbook.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q43-search-all-mac-files/video.json"
+    },
+    "myind-2026-12-31-q44-organize-medical-reports": {
+      "channel": "myind",
+      "title": "How do I organize medical reports?",
+      "language": "en",
+      "created": "2026-12-31T10:31:41+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q44-organize-medical-reports.mp4",
+      "sha256": "4375fd6a77fbef82f8dede4bd095212d961804917c596e4b2475f4373b9bdbf9",
+      "bytes": 13687612,
+      "duration_s": 54.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I organize medical reports?",
+          "description": "Make one folder for each person, name every report with the date and test, and carry the list to appointments. Ask your doctor what the results mean. Myind can scan and search reports you add.\n\nThis video answers: how to organize medical records, scan medical reports, organize medical records, scan medical records.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q44-organize-medical-reports/video.json"
+    },
+    "myind-2026-12-31-q45-organize-tax-papers": {
+      "channel": "myind",
+      "title": "How do I organize papers for tax time?",
+      "language": "en",
+      "created": "2026-12-31T10:31:42+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q45-organize-tax-papers.mp4",
+      "sha256": "0a37f697e60516934ff601ae3ccd3df9d981195d84f2540785b48f55d1f775e7",
+      "bytes": 13486805,
+      "duration_s": 54.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I organize papers for tax time?",
+          "description": "Keep one folder per financial year with sections for income, deductions and receipts, and add papers as they arrive. Ask an accountant what you must keep. Myind can find words inside the ones you add.\n\nThis video answers: how to organize tax documents, tax documents folder, tax paperwork checklist.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q45-organize-tax-papers/video.json"
+    },
+    "myind-2026-12-31-q46-find-rent-agreement": {
+      "channel": "myind",
+      "title": "How do I find a rent agreement on my phone?",
+      "language": "en",
+      "created": "2026-12-31T10:31:45+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q46-find-rent-agreement.mp4",
+      "sha256": "725b4d30a6a02d9e15226c919c33b8873da3fc5a71b5359177940620ea60be7f",
+      "bytes": 12116556,
+      "duration_s": 48.8,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I find a rent agreement on my phone?",
+          "description": "Search your files, email and chats for words such as tenant, deposit, or your street name. Ask the landlord or agent for a copy if it's gone. Myind searches inside the files you add.\n\nThis video answers: lost rental agreement, how to find rent agreement, find pdf on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q46-find-rent-agreement/video.json"
+    },
+    "myind-2026-12-31-q47-paperless-home": {
+      "channel": "myind",
+      "title": "How do I move to a paperless home?",
+      "language": "en",
+      "created": "2026-12-31T10:31:46+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q47-paperless-home.mp4",
+      "sha256": "5a967bfd73f0cf2cb8957a9e8654706321894fdb909b9e15e9f3070a449d81a0",
+      "bytes": 13600017,
+      "duration_s": 54.93,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I move to a paperless home?",
+          "description": "Start with new papers so the pile stops growing, then scan a little of the old each week. Keep originals of legal and ID documents. Myind scans to searchable PDF and finds them by words.\n\nThis video answers: how to go paperless at home, paperless home, scan all documents, declutter paper.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q47-paperless-home/video.json"
+    },
+    "myind-2026-12-31-q48-sort-10000-photos": {
+      "channel": "myind",
+      "title": "How do I sort 10,000 photos?",
+      "language": "en",
+      "created": "2026-12-31T10:31:47+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q48-sort-10000-photos.mp4",
+      "sha256": "f5bfe3314af2417dc90f776f3705ed04669a1f7818f588cec337b2b8a1f5a78b",
+      "bytes": 13712172,
+      "duration_s": 55.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I sort 10,000 photos?",
+          "description": "Don't sort one by one. Clear duplicates, screenshots and blurry shots first, then make albums by event, a little each day. Myind can find look-alikes and blurry shots in the photos you let it read.\n\nThis video answers: how to organize thousands of photos, organize thousands of photos, clean up photo library iphone, organize camera roll, how to organize thousands of photos on iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q48-sort-10000-photos/video.json"
+    },
+    "myind-2026-12-31-q49-organize-college-notes": {
+      "channel": "myind",
+      "title": "How do I organize college notes?",
+      "language": "en",
+      "created": "2026-12-31T10:31:49+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q49-organize-college-notes.mp4",
+      "sha256": "7639874542fe39bb49041c87b0199b55dd044af0fdd30c0f826f4cf243f23d3c",
+      "bytes": 13547226,
+      "duration_s": 54.37,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I organize college notes?",
+          "description": "One folder per subject, every file named with date and topic, and ten minutes on Friday to tidy. Myind reads inside the notes you add, so you can also find them by any phrase.\n\nThis video answers: how to organize college notes, how to organize class notes, how to organize lecture notes, best way to organize college notes.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q49-organize-college-notes/video.json"
+    },
+    "myind-2026-12-31-q50-back-up-to-github": {
+      "channel": "myind",
+      "title": "How do I back up my files to GitHub?",
+      "language": "en",
+      "created": "2026-12-31T10:31:52+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/myind/myind-2026-12-31-q50-back-up-to-github.mp4",
+      "sha256": "79b2be29fc6ecd2337c10234777f7ba43c5b6405421feb098deb5665f42d2f2d",
+      "bytes": 13734177,
+      "duration_s": 55.3,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "How do I back up my files to GitHub?",
+          "description": "Make a private repository and upload your files, keeping within GitHub's size limits and never adding passwords. Myind can do it from your phone into your own private repository. It is not a full phone backup.\n\nThis video answers: how to backup files to github, github backup, backup files to github.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+        }
+      },
+      "hashtags": [
+        "#shorts",
+        "#iphonetips",
+        "#iphonestorage",
+        "#filemanager",
+        "#declutter",
+        "#productivity"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://www.myind.ai/app"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@myindai"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          },
+          {
+            "channel": "shodkk",
+            "handle": "@shodkkorg"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "hold"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-12-31_q50-back-up-to-github/video.json"
     },
     "openreply-2026-12-14-gh-openreply": {
       "channel": "openreply",
@@ -39103,7 +41772,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v06-family-vansha-mr/video.json"
     },
@@ -39854,7 +42523,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v11-samaj-directory-hi/video.json"
     },
@@ -39905,7 +42574,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v11-samaj-directory-mr/video.json"
     },
@@ -39956,7 +42625,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v12-new-city-hi/video.json"
     },
@@ -40007,7 +42676,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v12-new-city-mr/video.json"
     },
@@ -40058,7 +42727,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v13-hospital-night-hi/video.json"
     },
@@ -40109,7 +42778,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-27_v13-hospital-night-mr/video.json"
     },
@@ -40760,7 +43429,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp05-loft-books-hi/video.json"
     },
@@ -40811,7 +43480,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp05-loft-books-mr/video.json"
     },
@@ -40862,7 +43531,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp06-lost-message-hi/video.json"
     },
