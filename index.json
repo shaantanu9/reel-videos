@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:46:03+05:30",
+  "updated": "2027-01-02T10:37:43+05:30",
   "library": "https://github.com/shaantanu9/reel-library",
   "channels": {
     "chat-organiser": {
@@ -31003,7 +31003,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp05-storage-full-first-steps-en/video.json"
     },
@@ -31104,7 +31104,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-03_pp17-free-private-backup-en/video.json"
     },
@@ -32372,7 +32372,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/myind/videos/2026-11-08_myind-f29-grandkids-vault-hi-kokoro/video.json"
     },
@@ -52036,7 +52036,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp06-lost-message-mr/video.json"
     },
@@ -52087,7 +52087,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp07-who-is-uncle-hi/video.json"
     },
@@ -52138,7 +52138,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp07-who-is-uncle-mr/video.json"
     },
@@ -52689,7 +52689,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp13-new-city-hi/video.json"
     },
@@ -52740,7 +52740,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp13-new-city-mr/video.json"
     },
@@ -52841,7 +52841,7 @@
         ]
       },
       "status": {
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_pp17-new-city-clear-mr/video.json"
     },
@@ -52894,6 +52894,854 @@
         "youtube": "hold"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-10-31_shodkk-explainer-mr/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-01": {
+      "channel": "shodkk",
+      "title": "जय सावता जय ज्योतिबा! 🔥 Mali Samaj Song | Marathi DJ Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:03+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-01.mp4",
+      "sha256": "3badf4ff6f6592ed0458ffaa6c056346af77822edd82cdf455b0bafa689f2954",
+      "bytes": 45744898,
+      "duration_s": 29.73,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "जय सावता जय ज्योतिबा! 🔥 Mali Samaj Song | Marathi DJ Song #Shorts",
+          "description": "जय सावता, जय ज्योतिबा! श्रमाचा मान, ज्ञानाचा प्रकाश, माळी समाजाचा उंच विकास 🎶\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-01/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-02": {
+      "channel": "shodkk",
+      "title": "संत सावता माळी श्रमातच भक्ती 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-02.mp4",
+      "sha256": "470bb428a73e9130657844ee2e0a2d5c730f8335841312ed61d8935d779a3cfc",
+      "bytes": 43733858,
+      "duration_s": 28.57,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "संत सावता माळी श्रमातच भक्ती 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+          "description": "संत सावता माळी — श्रमातच भक्ती, मातीशी नातं.\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-02/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-03": {
+      "channel": "shodkk",
+      "title": "सावित्रीच्या धैर्याने अक्षरांना पंख 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:04+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-03.mp4",
+      "sha256": "9f2c9de3b61b188497c9e0cd03bd28edecd2aefdda81ee6c73db6aec4663f85b",
+      "bytes": 48009448,
+      "duration_s": 31.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "सावित्रीच्या धैर्याने अक्षरांना पंख 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+          "description": "सावित्रीच्या धैर्याने अक्षरांना पंख मिळाले.\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-03/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-04": {
+      "channel": "shodkk",
+      "title": "भिडे वाड्याचं दार उघडलं १८४८ 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:06+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-04.mp4",
+      "sha256": "0aa17c6bd9668fd327512d4b9b41b36f8c0316886077c0be0e6f686116af8094",
+      "bytes": 44909473,
+      "duration_s": 29.27,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "भिडे वाड्याचं दार उघडलं १८४८ 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+          "description": "भिडे वाड्याचं दार उघडलं — शिक्षणाचा नाद घराघरात.\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "posted"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-04/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-05": {
+      "channel": "shodkk",
+      "title": "कुणाची ही माती? आपली ही माती! 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:07+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-05.mp4",
+      "sha256": "7feb699693a3eff414ae16bcd26cc4f59f76150cd6e6058ab44b79a586e4a080",
+      "bytes": 35254958,
+      "duration_s": 23.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "कुणाची ही माती? आपली ही माती! 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+          "description": "कुणाची ही माती? आपली ही माती! 🔥\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-05/video.json"
+    },
+    "shodkk-2026-11-23-song-jay-savta-06": {
+      "channel": "shodkk",
+      "title": "आईच्या हातात कष्ट, लेकीच्या हातात लेखणी 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:08+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-jay-savta-06.mp4",
+      "sha256": "b3e892fa90e1260cd456dc31b7ee9df2032105488a4c3a72e7936695fb9afe68",
+      "bytes": 44505154,
+      "duration_s": 29.03,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "आईच्या हातात कष्ट, लेकीच्या हातात लेखणी 🔥 जय सावता जय ज्योतिबा | Mali Samaj Song #Shorts",
+          "description": "आईच्या हातात कष्ट, लेकीच्या हातात लेखणी.\n🎧 पूर्ण गाणं: https://youtu.be/tLQ9b97zmdI\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"जय सावता जय ज्योतिबा\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #माळीसमाज #SantSavataMali",
+          "tags": "माळी समाज गाणं,mali samaj song,mali samaj dj song,संत सावता माळी,sant savata mali song,जय सावता जय ज्योतिबा,mahatma phule song,सावित्रीबाई फुले,mali samaj pride,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#माळीसमाज",
+        "#SantSavataMali"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-jay-savta-06/video.json"
+    },
+    "shodkk-2026-11-23-song-savitri-01": {
+      "channel": "shodkk",
+      "title": "स्त्री शिकली कोणामुळे? 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-savitri-01.mp4",
+      "sha256": "6677f1109c1fda0aa41f474c709f394cef6abc2e16b62ab9eaf6168b93431ebd",
+      "bytes": 46050201,
+      "duration_s": 29.97,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "स्त्री शिकली कोणामुळे? 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+          "description": "स्त्री शिकली कोणा मुळे? सावित्री तुझ्या कष्टा मुळे! 🎶\n🎧 पूर्ण गाणं: https://youtu.be/PVIwU_qtmQU\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"सावित्री तुझ्या कष्टा मुळे\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #सावित्रीबाईफुले #SavitribaiPhule",
+          "tags": "सावित्रीबाई फुले,savitribai phule song,स्त्री शिकली कोणा मुळे,सावित्री तुझ्या कष्टा मुळे,mahatma phule song,phule dj song,सत्यशोधक समाज,भिडे वाडा,mali samaj song,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#सावित्रीबाईफुले",
+        "#SavitribaiPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-savitri-01/video.json"
+    },
+    "shodkk-2026-11-23-song-savitri-02": {
+      "channel": "shodkk",
+      "title": "१८४८ भिडे वाडा पहिली मुलींची शाळा 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:55+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-savitri-02.mp4",
+      "sha256": "abdacf7b42642eb5e0f02fa8d5c63c19a4d34ade81fe91581f3f17becf2f6517",
+      "bytes": 39820180,
+      "duration_s": 26.0,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "१८४८ भिडे वाडा पहिली मुलींची शाळा 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+          "description": "१८४८, पुणे, भिडे वाडा — मुलींची पहिली शाळा आणि सावित्रीबाईंचं धैर्य.\n🎧 पूर्ण गाणं: https://youtu.be/PVIwU_qtmQU\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"सावित्री तुझ्या कष्टा मुळे\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #सावित्रीबाईफुले #SavitribaiPhule",
+          "tags": "सावित्रीबाई फुले,savitribai phule song,स्त्री शिकली कोणा मुळे,सावित्री तुझ्या कष्टा मुळे,mahatma phule song,phule dj song,सत्यशोधक समाज,भिडे वाडा,mali samaj song,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#सावित्रीबाईफुले",
+        "#SavitribaiPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-savitri-02/video.json"
+    },
+    "shodkk-2026-11-23-song-savitri-03": {
+      "channel": "shodkk",
+      "title": "शेतकऱ्याचा आसूड गुलामगिरी सत्यशोधक 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:56+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-savitri-03.mp4",
+      "sha256": "5a04a67755b5ab8943067e1069a4f5570a3a19432d7012ae0a9775952e4bc127",
+      "bytes": 43223060,
+      "duration_s": 28.2,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "शेतकऱ्याचा आसूड गुलामगिरी सत्यशोधक 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+          "description": "शेतकऱ्याचा आसूड, गुलामगिरी, सत्यशोधक समाज — जोतीरावांचा रॅप.\n🎧 पूर्ण गाणं: https://youtu.be/PVIwU_qtmQU\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"सावित्री तुझ्या कष्टा मुळे\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #सावित्रीबाईफुले #SavitribaiPhule",
+          "tags": "सावित्रीबाई फुले,savitribai phule song,स्त्री शिकली कोणा मुळे,सावित्री तुझ्या कष्टा मुळे,mahatma phule song,phule dj song,सत्यशोधक समाज,भिडे वाडा,mali samaj song,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#सावित्रीबाईफुले",
+        "#SavitribaiPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-savitri-03/video.json"
+    },
+    "shodkk-2026-11-23-song-savitri-04": {
+      "channel": "shodkk",
+      "title": "घराबाहेर काढलं, तरी दिवा विझला नाही 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-savitri-04.mp4",
+      "sha256": "d8542538474728f4adba9e4da1ecb424e2a35dd85d01f9743f13878ba86f96c2",
+      "bytes": 41471412,
+      "duration_s": 27.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "घराबाहेर काढलं, तरी दिवा विझला नाही 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+          "description": "घराबाहेर काढलं, तरी हृदयातला दिवा विझला नाही.\n🎧 पूर्ण गाणं: https://youtu.be/PVIwU_qtmQU\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"सावित्री तुझ्या कष्टा मुळे\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #सावित्रीबाईफुले #SavitribaiPhule",
+          "tags": "सावित्रीबाई फुले,savitribai phule song,स्त्री शिकली कोणा मुळे,सावित्री तुझ्या कष्टा मुळे,mahatma phule song,phule dj song,सत्यशोधक समाज,भिडे वाडा,mali samaj song,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#सावित्रीबाईफुले",
+        "#SavitribaiPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-savitri-04/video.json"
+    },
+    "shodkk-2026-11-23-song-savitri-05": {
+      "channel": "shodkk",
+      "title": "शिकूया लढूया जिंकूया 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:57+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-savitri-05.mp4",
+      "sha256": "dea0a56379bd33e4a00b562286a18641ecb98511680f4355c9b56f9a13bf6e67",
+      "bytes": 38822201,
+      "duration_s": 25.33,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "शिकूया लढूया जिंकूया 🔥 सावित्री तुझ्या कष्टा मुळे | Savitribai Phule Song #Shorts",
+          "description": "शिकूया, लढूया, जिंकूया — हाच फुले यांचा संदेश!\n🎧 पूर्ण गाणं: https://youtu.be/PVIwU_qtmQU\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"सावित्री तुझ्या कष्टा मुळे\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #सावित्रीबाईफुले #SavitribaiPhule",
+          "tags": "सावित्रीबाई फुले,savitribai phule song,स्त्री शिकली कोणा मुळे,सावित्री तुझ्या कष्टा मुळे,mahatma phule song,phule dj song,सत्यशोधक समाज,भिडे वाडा,mali samaj song,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#सावित्रीबाईफुले",
+        "#SavitribaiPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-savitri-05/video.json"
+    },
+    "shodkk-2026-11-23-song-shikshak-din-01": {
+      "channel": "shodkk",
+      "title": "शिक्षक दिन कधी? फुले जयंतीला! 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:58+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-shikshak-din-01.mp4",
+      "sha256": "009a7141a85f085e97bbb7400151c14f1b2147f06c1627c90d4a2f83aae1d838",
+      "bytes": 40296938,
+      "duration_s": 26.1,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "शिक्षक दिन कधी? फुले जयंतीला! 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+          "description": "शिक्षक दिन कधी? फुले जयंतीला! (११ एप्रिल) 🎶\n🎧 पूर्ण गाणं: https://youtu.be/stCHkNHVyyo\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"शिक्षक दिन फुले जयंतीला\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #फुलेजयंती #MahatmaPhule",
+          "tags": "फुले जयंती,phule jayanti song,mahatma phule song,शिक्षक दिन,shikshak din song,phule jayanti dj song,जय ज्योती जय क्रांती,savitribai phule song,11 april phule jayanti,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#फुलेजयंती",
+        "#MahatmaPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-shikshak-din-01/video.json"
+    },
+    "shodkk-2026-11-23-song-shikshak-din-02": {
+      "channel": "shodkk",
+      "title": "गुरूला गुरू बनवलं कुणी? 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:32:59+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-shikshak-din-02.mp4",
+      "sha256": "ca9ac859e408f04ba2385fd645587a496a2817ad14cbb067ee002e5fb0709e85",
+      "bytes": 42656450,
+      "duration_s": 27.87,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "गुरूला गुरू बनवलं कुणी? 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+          "description": "गुरूला गुरू बनवलं कुणी? ज्यांनी शाळेची दारं उघडली.\n🎧 पूर्ण गाणं: https://youtu.be/stCHkNHVyyo\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"शिक्षक दिन फुले जयंतीला\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #फुलेजयंती #MahatmaPhule",
+          "tags": "फुले जयंती,phule jayanti song,mahatma phule song,शिक्षक दिन,shikshak din song,phule jayanti dj song,जय ज्योती जय क्रांती,savitribai phule song,11 april phule jayanti,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#फुलेजयंती",
+        "#MahatmaPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-shikshak-din-02/video.json"
+    },
+    "shodkk-2026-11-23-song-shikshak-din-03": {
+      "channel": "shodkk",
+      "title": "एक बाई एक पुस्तक एक शाळा 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:00+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-shikshak-din-03.mp4",
+      "sha256": "89fc9adde2c4b5ad42e228a023973b78720540027a6aab6840d55cb5e399f30f",
+      "bytes": 44630890,
+      "duration_s": 29.17,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "एक बाई एक पुस्तक एक शाळा 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+          "description": "एक बाई, एक पुस्तक, एक शाळा, एक स्वप्न — सावित्रीबाई.\n🎧 पूर्ण गाणं: https://youtu.be/stCHkNHVyyo\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"शिक्षक दिन फुले जयंतीला\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #फुलेजयंती #MahatmaPhule",
+          "tags": "फुले जयंती,phule jayanti song,mahatma phule song,शिक्षक दिन,shikshak din song,phule jayanti dj song,जय ज्योती जय क्रांती,savitribai phule song,11 april phule jayanti,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#फुलेजयंती",
+        "#MahatmaPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-shikshak-din-03/video.json"
+    },
+    "shodkk-2026-11-23-song-shikshak-din-04": {
+      "channel": "shodkk",
+      "title": "११ एप्रिल फुले जयंतीला शाळा सजली 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-shikshak-din-04.mp4",
+      "sha256": "787421f1aee96df3259c3913c3f092ea6c702e0fb757599e6039d4c297274399",
+      "bytes": 39349591,
+      "duration_s": 25.6,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "११ एप्रिल फुले जयंतीला शाळा सजली 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+          "description": "११ एप्रिल, फुले जयंतीला शाळा सजली — ढोल, ताशा, रांगोळी.\n🎧 पूर्ण गाणं: https://youtu.be/stCHkNHVyyo\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"शिक्षक दिन फुले जयंतीला\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #फुलेजयंती #MahatmaPhule",
+          "tags": "फुले जयंती,phule jayanti song,mahatma phule song,शिक्षक दिन,shikshak din song,phule jayanti dj song,जय ज्योती जय क्रांती,savitribai phule song,11 april phule jayanti,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#फुलेजयंती",
+        "#MahatmaPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-shikshak-din-04/video.json"
+    },
+    "shodkk-2026-11-23-song-shikshak-din-05": {
+      "channel": "shodkk",
+      "title": "डीजे वाजला, शाळा नाचली! 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+      "language": "mr",
+      "created": "2027-01-02T10:33:01+05:30",
+      "url": "https://github.com/shaantanu9/reel-videos/releases/download/shodkk/shodkk-2026-11-23-song-shikshak-din-05.mp4",
+      "sha256": "9bd38eb31a9b6ed00a735c2c3f16e8a85b84e68863d1f89f826f25eeada9724c",
+      "bytes": 40649165,
+      "duration_s": 26.5,
+      "width": 1080,
+      "height": 1920,
+      "captions": {
+        "youtube": {
+          "title": "डीजे वाजला, शाळा नाचली! 🔥 शिक्षक दिन करा साजरा | Phule Jayanti Song #Shorts",
+          "description": "डीजे वाजला, शाळा नाचली — शिक्षक दिन करा साजरा फुले जयंतीला! 🔥\n🎧 पूर्ण गाणं: https://youtu.be/stCHkNHVyyo\n🌐 https://shodkk.org — माळी समाजाचं आपलं डिजिटल घर\n\n🎵 \"शिक्षक दिन फुले जयंतीला\" · Artist: shodkk.org · Lyrics, music & production: Shantanu Bombatkar · ℗ 2026 shodkk.org\nℹ️ Made with AI tools (Suno); lyrics original. Images are artistic depictions, not photographs.\n\n#Shorts #फुलेजयंती #MahatmaPhule",
+          "tags": "फुले जयंती,phule jayanti song,mahatma phule song,शिक्षक दिन,shikshak din song,phule jayanti dj song,जय ज्योती जय क्रांती,savitribai phule song,11 april phule jayanti,marathi dj song,shodkk,shodkk.org,shorts",
+          "category": "10"
+        }
+      },
+      "hashtags": [
+        "#Shorts",
+        "#फुलेजयंती",
+        "#MahatmaPhule"
+      ],
+      "alt_text": "",
+      "links": {
+        "website": "https://shodkk.org"
+      },
+      "engagement": {},
+      "post_to": {
+        "youtube": "@shodkkorg"
+      },
+      "collaborators": {
+        "youtube": [
+          {
+            "channel": "vyblyst",
+            "handle": "@vyblyst"
+          },
+          {
+            "channel": "myind",
+            "handle": "@myindai"
+          },
+          {
+            "channel": "drishan",
+            "handle": "@drishanai"
+          }
+        ]
+      },
+      "status": {
+        "youtube": "ready"
+      },
+      "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/shodkk/videos/2026-11-23_song-shikshak-din-05/video.json"
     },
     "shodkk-2026-12-27-shodkk-explainer-mr-16x9": {
       "channel": "shodkk",
@@ -65149,7 +65997,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_browser-use-video-use-en/video.json"
     },
@@ -65934,7 +66782,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_citrolabs-ego-lite-ego-browser-en/video.json"
     },
@@ -66587,7 +67435,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_composiohq-composio-en/video.json"
     },
@@ -70698,7 +71546,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_googlechrome-modern-web-guidance-en/video.json"
     },
@@ -70763,7 +71611,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_googleworkspace-cli-gws-calendar-en/video.json"
     },
@@ -72851,7 +73699,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_hypit-ai-hypit-en/video.json"
     },
@@ -77230,7 +78078,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_op7418-guizang-ppt-skill-en/video.json"
     },
@@ -77490,7 +78338,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_openai-skills-en/video.json"
     },
@@ -86460,7 +87308,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_vincentwei1021-video-shotcraft-en/video.json"
     },
@@ -86724,7 +87572,7 @@
       },
       "status": {
         "instagram": "ready",
-        "youtube": "ready"
+        "youtube": "posted"
       },
       "record_url": "https://github.com/shaantanu9/reel-library/blob/main/channels/vyblyst/videos/2026-12-31_wheresryan22-anatomy-en/video.json"
     },
